@@ -1,16 +1,16 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-11-28T12:35:29+01:00",
+ "generatedAt": "2026-11-29T05:52:23+01:00",
  "deals": [
   {
-   "brand": "Arcobräu",
+   "brand": "Bayreuther",
    "format": "Kiste",
-   "note": "Preis aus dem EDEKA-Prospekt für Weingarten; regional unterschiedlich",
+   "note": "Preis aus dem REWE-Prospekt für Heidelberg/Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 15.99,
-   "product": "Arcobräu Mooser Liesl",
-   "retailer": "EDEKA",
+   "price": 14.99,
+   "product": "Bayreuther Aktien Zwick'l Kellerbier",
+   "retailer": "REWE",
    "states": [
     "STU",
     "KA",
@@ -18,38 +18,14 @@
     "TUE"
    ],
    "types": [
-    "Helles"
+    "Kellerbier"
    ],
    "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "volumeL": 0.5,
-   "id": "arcobraeu-edeka-20-kw48"
-  },
-  {
-   "brand": "Beck's",
-   "format": "Kiste",
-   "note": "Mit der Netto-Plus-App 9,99 €",
-   "pack": "Flasche",
-   "price": 10.99,
-   "product": "Beck's Pils",
-   "retailer": "Netto Marken-Discount",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Pils"
-   ],
-   "units": 20,
-   "url": "https://www.marktguru.de/c/bier",
-   "validFrom": "2026-11-22",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "becks-netto-20-kw48"
+   "id": "bayreuther-zwickl-rewe-20-kw49"
   },
   {
    "brand": "Beck's",
@@ -102,37 +78,13 @@
    "id": "becks-netto-dose-kw49"
   },
   {
-   "brand": "Benediktiner",
-   "format": "Kiste",
-   "note": "Preis aus dem REWE-Prospekt für Weingarten; regional unterschiedlich",
-   "pack": "Flasche",
-   "price": 14.99,
-   "product": "Benediktiner Hell",
-   "retailer": "REWE",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Helles"
-   ],
-   "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "benediktiner-rewe-20-kw48"
-  },
-  {
    "brand": "Bitburger",
    "format": "Kiste",
-   "note": "Preis aus dem Marktkauf-Prospekt für Weingarten; regional unterschiedlich",
+   "note": "Aus dem Penny-Wochenprospekt (kaufda Heidelberg); Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 9.99,
+   "price": 10.99,
    "product": "Bitburger Premium Pils",
-   "retailer": "Marktkauf",
+   "retailer": "Penny",
    "states": [
     "STU",
     "KA",
@@ -143,19 +95,20 @@
     "Pils"
    ],
    "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-06",
    "volumeL": 0.5,
-   "id": "bitburger-marktkauf-20-kw48"
+   "id": "bitburger-penny-20-kw49"
   },
   {
    "brand": "Bud",
    "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt für Heidelberg/Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 12.99,
+   "price": 15.99,
    "product": "Bud Lagerbier",
-   "retailer": "Kaufland",
+   "retailer": "REWE",
    "states": [
     "STU",
     "KA",
@@ -166,19 +119,20 @@
     "Lager"
    ],
    "units": 24,
-   "url": "https://www.marktguru.de/c/bier",
-   "validFrom": "2026-11-22",
-   "validTo": "2026-11-28",
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "volumeL": 0.3,
-   "id": "bud-kaufland-24x03-kw48"
+   "id": "bud-rewe-24x03-kw49"
   },
   {
-   "brand": "Budweiser Budvar",
+   "brand": "Erdinger",
    "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt für Heidelberg/Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 14.99,
-   "product": "Budweiser Budvar Original",
-   "retailer": "Kaufland",
+   "price": 13.99,
+   "product": "Erdinger Weißbier",
+   "retailer": "REWE",
    "states": [
     "STU",
     "KA",
@@ -186,68 +140,22 @@
     "TUE"
    ],
    "types": [
-    "Lager"
+    "Weizen"
    ],
    "units": 20,
-   "url": "https://www.marktguru.de/c/bier",
-   "validFrom": "2026-11-25",
-   "validTo": "2026-11-28",
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "volumeL": 0.5,
-   "id": "budvar-kaufland-20-kw48"
+   "id": "erdinger-rewe-20-kw49"
   },
   {
-   "brand": "Budweiser Budvar",
-   "format": "Kiste",
-   "price": 12.99,
-   "product": "Budweiser Budvar Original Lagerbier",
-   "retailer": "Netto Marken-Discount",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Lager"
-   ],
-   "units": 20,
-   "url": "https://www.marktguru.de/c/bier",
-   "validFrom": "2026-11-27",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "budvar-netto-20-kw48"
-  },
-  {
-   "brand": "Chiemseer",
-   "format": "Kiste",
-   "note": "Preis aus dem EDEKA-Prospekt für Weingarten; regional unterschiedlich",
-   "pack": "Flasche",
-   "price": 14.99,
-   "product": "Chiemseer Hell",
-   "regular": 19.99,
-   "retailer": "EDEKA",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Helles"
-   ],
-   "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "chiemseer-edeka-20-kw48"
-  },
-  {
-   "brand": "Corona",
+   "brand": "Estrella Damm",
    "format": "Tray",
-   "price": 5.49,
-   "product": "Corona Extra Sixpack",
-   "retailer": "Lidl",
+   "note": "Preis aus dem REWE-Prospekt für Heidelberg/Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
+   "price": 4.99,
+   "product": "Estrella Damm Sixpack",
+   "retailer": "REWE",
    "states": [
     "STU",
     "KA",
@@ -258,82 +166,11 @@
     "Lager"
    ],
    "units": 6,
-   "url": "https://www.marktguru.de/rc/lidl/bier",
-   "validFrom": "2026-11-22",
-   "validTo": "2026-11-28",
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "volumeL": 0.33,
-   "id": "corona-lidl-6x033-kw48"
-  },
-  {
-   "brand": "Flensburger",
-   "format": "Kiste",
-   "pack": "Flasche",
-   "price": 12.99,
-   "product": "Flensburger Winterbock",
-   "retailer": "Netto Marken-Discount",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Export"
-   ],
-   "units": 20,
-   "url": "https://www.marktguru.de/rc/netto-marken-discount/bier",
-   "validFrom": "2026-11-22",
-   "validTo": "2026-11-28",
-   "volumeL": 0.33,
-   "id": "flensburger-winterbock-netto-20-kw48"
-  },
-  {
-   "brand": "Franziskaner",
-   "format": "Kiste",
-   "note": "Preis aus dem EDEKA-Prospekt für Weingarten; regional unterschiedlich",
-   "pack": "Flasche",
-   "price": 12.99,
-   "product": "Franziskaner Weißbier Naturtrüb",
-   "retailer": "EDEKA",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Weizen"
-   ],
-   "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "franziskaner-edeka-20-kw48"
-  },
-  {
-   "brand": "Franziskaner",
-   "format": "Kiste",
-   "note": "Preis aus dem Marktkauf-Prospekt für Weingarten; regional unterschiedlich",
-   "pack": "Flasche",
-   "price": 12.99,
-   "product": "Franziskaner Weißbier Naturtrüb",
-   "retailer": "Marktkauf",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Weizen"
-   ],
-   "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "franziskaner-marktkauf-20-kw48"
+   "id": "estrella-rewe-6x033-kw49"
   },
   {
    "brand": "Hasseröder",
@@ -362,12 +199,12 @@
    "id": "hasseroeder-netto-2x20-kw49"
   },
   {
-   "brand": "Jever",
+   "brand": "Hasseröder",
    "format": "Kiste",
-   "note": "Preis aus dem REWE-Prospekt für Weingarten; regional unterschiedlich",
+   "note": "Preis aus dem REWE-Prospekt für Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 11.99,
-   "product": "Jever Pilsener",
+   "price": 8.99,
+   "product": "Hasseröder Premium Pils",
    "retailer": "REWE",
    "states": [
     "STU",
@@ -379,44 +216,19 @@
     "Pils"
    ],
    "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "url": "https://www.meinprospekt.de/mannheim/angebote/bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "volumeL": 0.5,
-   "id": "jever-rewe-20-kw48"
+   "id": "hasseroeder-rewe-20-kw49"
   },
   {
-   "brand": "Mönchshof",
+   "brand": "Oberdorfer",
    "format": "Kiste",
-   "note": "Preis aus dem EDEKA-Prospekt für Weingarten; regional unterschiedlich",
+   "note": "Preis aus dem REWE-Prospekt für Heidelberg/Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 12.66,
-   "product": "Kulmbacher Mönchshof Spezialitäten",
-   "regular": 17.99,
-   "retailer": "EDEKA",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Kellerbier"
-   ],
-   "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "moenchshof-edeka-20-kw48"
-  },
-  {
-   "brand": "Mönchshof",
-   "format": "Kiste",
-   "note": "Preis aus dem REWE-Prospekt für Weingarten; regional unterschiedlich",
-   "pack": "Flasche",
-   "price": 13.99,
-   "product": "Kulmbacher Mönchshof Brauspezialitäten",
+   "price": 14.99,
+   "product": "Oberdorfer Helles",
    "retailer": "REWE",
    "states": [
     "STU",
@@ -425,71 +237,21 @@
     "TUE"
    ],
    "types": [
-    "Kellerbier",
-    "Alkoholfrei"
+    "Helles"
    ],
    "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "volumeL": 0.5,
-   "id": "moenchshof-rewe-20-kw48"
-  },
-  {
-   "brand": "Oettinger",
-   "format": "Kiste",
-   "note": "Preis aus dem REWE-Prospekt für Weingarten; regional unterschiedlich",
-   "pack": "Flasche",
-   "price": 6.99,
-   "product": "Oettinger Pils",
-   "retailer": "REWE",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Pils"
-   ],
-   "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "oettinger-rewe-20-kw48"
+   "id": "oberdorfer-rewe-20-kw49"
   },
   {
    "brand": "Paulaner",
-   "format": "Kiste",
-   "pack": "Flasche",
-   "price": 13.99,
-   "product": "Paulaner Hefe-Weißbier Naturtrüb, auch alkoholfrei",
-   "retailer": "Kaufland",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Weizen",
-    "Alkoholfrei"
-   ],
-   "units": 20,
-   "url": "https://www.marktguru.de/c/bier",
-   "validFrom": "2026-11-25",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "paulaner-kaufland-20-kw48"
-  },
-  {
-   "brand": "Paulaner",
-   "format": "Kiste",
-   "note": "Preis aus dem REWE-Prospekt für Weingarten; regional unterschiedlich",
-   "pack": "Flasche",
-   "price": 13.99,
-   "product": "Paulaner Weißbier",
+   "format": "Tray",
+   "note": "Preis aus dem REWE-Prospekt für Heidelberg/Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
+   "price": 4.49,
+   "product": "Paulaner Weißbier Sixpack",
    "retailer": "REWE",
    "states": [
     "STU",
@@ -500,43 +262,20 @@
    "types": [
     "Weizen"
    ],
-   "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "paulaner-weissbier-rewe-20-kw48"
+   "units": 6,
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.33,
+   "id": "paulaner-weissbier-rewe-6x033-kw49"
   },
   {
-   "brand": "Radeberger",
+   "brand": "Rothaus",
    "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt für Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 9.99,
-   "product": "Radeberger Pilsner",
-   "retailer": "Netto Marken-Discount",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Pils"
-   ],
-   "units": 20,
-   "url": "https://www.marktguru.de/rc/netto-marken-discount/bier",
-   "validFrom": "2026-11-22",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "radeberger-netto-20-kw48"
-  },
-  {
-   "brand": "Schwaben Bräu",
-   "format": "Kiste",
-   "note": "Preis aus dem REWE-Prospekt für Weingarten; regional unterschiedlich",
-   "pack": "Flasche",
-   "price": 13.99,
-   "product": "Schwaben Bräu Bügelspezialitäten",
+   "price": 14.99,
+   "product": "Rothaus Tannenzäpfle",
    "retailer": "REWE",
    "states": [
     "STU",
@@ -545,23 +284,23 @@
     "TUE"
    ],
    "types": [
-    "Export",
-    "Helles"
+    "Pils"
    ],
-   "units": 20,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "schwabenbraeu-rewe-20-kw48"
+   "units": 24,
+   "url": "https://www.meinprospekt.de/mannheim/angebote/bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.33,
+   "id": "rothaus-tannenzaepfle-rewe-24-kw49"
   },
   {
    "brand": "Tyskie",
    "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt für Heidelberg/Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 11.99,
-   "product": "Tyskie Premium Pils",
-   "retailer": "Kaufland",
+   "price": 13.99,
+   "product": "Tyskie Pils",
+   "retailer": "REWE",
    "states": [
     "STU",
     "KA",
@@ -572,41 +311,20 @@
     "Pils"
    ],
    "units": 20,
-   "url": "https://www.marktguru.de/c/bier",
-   "validFrom": "2026-11-22",
-   "validTo": "2026-11-28",
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
    "volumeL": 0.5,
-   "id": "tyskie-kaufland-20-kw48"
-  },
-  {
-   "brand": "Tyskie",
-   "format": "Tray",
-   "price": 5.29,
-   "product": "Tyskie Pils Sixpack",
-   "retailer": "Netto Marken-Discount",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Pils"
-   ],
-   "units": 6,
-   "url": "https://www.marktguru.de/c/bier",
-   "validFrom": "2026-11-22",
-   "validTo": "2026-11-28",
-   "volumeL": 0.5,
-   "id": "tyskie-netto-6x05-kw48"
+   "id": "tyskie-rewe-20-kw49"
   },
   {
    "brand": "Veltins",
    "format": "Kiste",
-   "note": "Gebinde aus dem Literpreis abgeleitet (ca. 7,9 l); regional unterschiedlich",
+   "note": "Preis aus dem REWE-Prospekt für Heidelberg/Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 13.99,
-   "product": "Veltins Helles Pülleken",
+   "price": 10.99,
+   "product": "Veltins Pilsener",
+   "regular": 17.99,
    "retailer": "REWE",
    "states": [
     "STU",
@@ -615,14 +333,14 @@
     "TUE"
    ],
    "types": [
-    "Helles"
+    "Pils"
    ],
-   "units": 24,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
-   "volumeL": 0.33,
-   "id": "veltins-puelleken-rewe-24-kw48"
+   "units": 20,
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.5,
+   "id": "veltins-rewe-20-kw49"
   },
   {
    "brand": "Warsteiner",
@@ -650,13 +368,13 @@
    "id": "warsteiner-netto-20-kw49"
   },
   {
-   "brand": "Warsteiner",
-   "format": "Tray",
-   "note": "Gebinde aus dem Literpreis abgeleitet; regional unterschiedlich",
+   "brand": "Welde",
+   "format": "Kiste",
+   "note": "Aus dem Penny-Wochenprospekt (kaufda Heidelberg); Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
-   "price": 3.99,
-   "product": "Warsteiner Natur Radler Sixpack",
-   "retailer": "REWE",
+   "price": 15.99,
+   "product": "Welde No. 1 Premium Pils",
+   "retailer": "Penny",
    "states": [
     "STU",
     "KA",
@@ -664,14 +382,14 @@
     "TUE"
    ],
    "types": [
-    "Radler"
+    "Pils"
    ],
-   "units": 6,
-   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
-   "validFrom": "2026-11-23",
-   "validTo": "2026-11-28",
+   "units": 24,
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-06",
    "volumeL": 0.33,
-   "id": "warsteiner-radler-rewe-6-kw48"
+   "id": "welde-penny-24-kw49"
   }
  ],
  "promos": [
@@ -696,21 +414,25 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "28. November 2026",
+  "label": "29. November 2026",
   "sources": [
    {
-    "name": "marktguru.de",
-    "url": "https://www.marktguru.de/c/bier"
+    "name": "kaufda.de (Heidelberg)",
+    "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
    },
    {
-    "name": "kaufda.de (Weingarten)",
-    "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier"
+    "name": "meinprospekt.de (Mannheim)",
+    "url": "https://www.meinprospekt.de/mannheim/angebote/bier"
+   },
+   {
+    "name": "kaufda.de (Ettlingen)",
+    "url": "https://www.kaufda.de/Ettlingen/Angebote/Bier"
    },
    {
     "name": "discounto.de",
     "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/"
    }
   ],
-  "week": "KW 48 · Prospekte 22.11.–05.12."
+  "week": "KW 49 · Prospekte 30.11.–06.12."
  }
 }
