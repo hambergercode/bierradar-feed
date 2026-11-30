@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T05:43:44+01:00",
+ "generatedAt": "2026-11-30T05:43:51+01:00",
  "deals": [
   {
    "id": "augustiner-hell-interspar-20-kw48",
@@ -174,6 +174,36 @@
    "url": "https://www.marktguru.at/b/edelweiss"
   },
   {
+   "id": "egger-lidl-05-kw49",
+   "brand": "Egger",
+   "product": "Egger Märzen, Radler oder Zisch 0,5 l",
+   "types": [
+    "Märzen",
+    "Radler"
+   ],
+   "retailer": "Lidl",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.59,
+   "regular": 1.09,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "note": "Preis exkl. Pfand",
+   "url": "https://www.marktguru.at/rc/lidl/bier"
+  },
+  {
    "id": "egger-lidl-20-kw49",
    "brand": "Egger",
    "product": "Egger Märzen",
@@ -201,6 +231,62 @@
    ],
    "pack": "Flasche",
    "url": "https://www.marktguru.at/rc/lidl/bier"
+  },
+  {
+   "id": "egger-lidl-6-kw49",
+   "brand": "Egger",
+   "product": "Egger Märzen oder Zisch 6 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Lidl",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.5,
+   "price": 3.54,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "note": "Preis exkl. Pfand",
+   "url": "https://www.marktguru.at/rc/lidl/bier"
+  },
+  {
+   "id": "egger-penny-033-kw49",
+   "brand": "Egger",
+   "product": "Egger Märzen 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.54,
+   "regular": 1.09,
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-09",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/b/egger"
   },
   {
    "id": "egger-spar-05-kw48",
@@ -585,6 +671,64 @@
    "pack": "Dose",
    "container": "Dose",
    "condition": "ab 24 Dosen"
+  },
+  {
+   "id": "goesser-penny-20-kw49",
+   "brand": "Gösser",
+   "product": "Gösser Märzen Kiste 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-09",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Preis exkl. Pfand",
+   "url": "https://www.marktguru.at/rc/penny/bier"
+  },
+  {
+   "id": "goesser-penny-6-kw49",
+   "brand": "Gösser",
+   "product": "Gösser Naturradler oder Naturgold alkoholfrei 6 × 0,5 l",
+   "types": [
+    "Radler",
+    "Alkoholfrei"
+   ],
+   "retailer": "Penny",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.5,
+   "price": 4.2,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-09",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "note": "Preis exkl. Pfand",
+   "url": "https://www.marktguru.at/rc/penny/bier"
   },
   {
    "id": "heineken-interspar-05-kw48",
@@ -1140,6 +1284,34 @@
    "url": "https://www.marktguru.at/rc/billa-plus/bier"
   },
   {
+   "id": "puntigamer-penny-05-kw49",
+   "brand": "Puntigamer",
+   "product": "Puntigamer „Das Bierige Bier“ 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.77,
+   "regular": 1.55,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-09",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/b/puntigamer"
+  },
+  {
    "id": "schwechater-mpreis-05-kw48",
    "brand": "Schwechater",
    "product": "Schwechater Bier verschiedene Sorten 0,5 l Dose",
@@ -1424,6 +1596,36 @@
    "url": "https://www.marktguru.at/b/stiegl"
   },
   {
+   "id": "stiegl-penny-05-kw49",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu 0,5 l Flasche",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.89,
+   "regular": 1.59,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-09",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "container": "Flasche",
+   "url": "https://www.marktguru.at/b/stiegl"
+  },
+  {
    "id": "tegernseer-hell-interspar-20-kw48",
    "brand": "Tegernseer",
    "product": "Tegernseer Hell Kiste 20 × 0,5 l",
@@ -1571,6 +1773,34 @@
    "pack": "Flasche",
    "note": "Extrem Aktion; gültig in Wien, Niederösterreich und im nördlichen Burgenland; auch im 6er-Träger; nicht an Sonn- und Feiertagen",
    "url": "https://www.billa.at/unsere-aktionen/aktionen"
+  },
+  {
+   "id": "wieselburger-penny-033-kw49",
+   "brand": "Wieselburger",
+   "product": "Wieselburger Gold 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.69,
+   "regular": 1.29,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-09",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/penny/bier"
   },
   {
    "id": "wieselburger-penny-05-kw48",
@@ -1757,7 +1987,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "Rabattpickerl aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: pro Tag bis zu 3 Pickerl plus 3 jö-äpp-Pickerl, je Pickerl ein Produkt. Gilt auch für Bier: eine originale Kiste, ein Tray oder Träger zählt als ein Stück. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1, 2+1 usw.).",
-   "note": "Zuletzt bestätigt am 25.11.; am 27., 28. und 29.11. nennt die BILLA-Aktionsseite keine 25 %-Pickerl für Bier (nur −25 % auf einzelne Kategorien) – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "note": "Zuletzt bestätigt am 25.11.; vom 27. bis 30.11. nennt die BILLA-Aktionsseite keine 25 %-Pickerl für Bier (nur −25 % auf einzelne Kategorien) – aktuelles Flugblatt bzw. jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -1780,7 +2010,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 29.11.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 30.11.).",
    "states": [
     "W",
     "NOE",
@@ -1796,8 +2026,8 @@
   }
  ],
  "meta": {
-  "label": "29. November 2026",
-  "week": "KW 48 · Flugblätter 18.11.–16.12.",
+  "label": "30. November 2026",
+  "week": "KW 49 · Flugblätter 18.11.–16.12.",
   "sources": [
    {
     "name": "marktguru.at",
