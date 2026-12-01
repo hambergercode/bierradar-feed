@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-01T05:49:30+01:00",
+ "generatedAt": "2026-12-02T00:43:35+01:00",
  "deals": [
   {
    "brand": "Allgäuer Büble",
@@ -270,6 +270,29 @@
    "id": "carlsberg-elephant-rewe-einzel-kw49"
   },
   {
+   "brand": "Corona",
+   "format": "Tray",
+   "note": "Preis aus dem EDEKA-Prospekt für Weingarten; regional unterschiedlich; Gebinde (6 × 0,355 l) aus dem Literpreis 2,81 €/l abgeleitet",
+   "price": 5.99,
+   "product": "Corona Extra Sixpack",
+   "retailer": "EDEKA",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Lager"
+   ],
+   "units": 6,
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.355,
+   "id": "corona-extra-edeka-6x0355-kw49"
+  },
+  {
    "brand": "Erdinger",
    "format": "Kiste",
    "note": "Preis aus dem Marktkauf-Prospekt für Weingarten; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
@@ -416,6 +439,33 @@
    "id": "hasseroeder-rewe-20-kw49"
   },
   {
+   "brand": "Heineken",
+   "container": "Dose",
+   "format": "Einzel",
+   "note": "zzgl. 0,25 € Pfand",
+   "pack": "Dose",
+   "price": 0.99,
+   "product": "Heineken Premium Lager oder 0.0 alkoholfrei",
+   "regular": 1.25,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Lager",
+    "Alkoholfrei"
+   ],
+   "units": 1,
+   "url": "https://www.discounto.de/Angebot/HEINEKEN-Premium-Lager-oder-0-0-alkoholfrei-0-33-l-Dose-10222115/",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.33,
+   "id": "heineken-kaufland-dose-kw49"
+  },
+  {
    "brand": "Heller Seggl",
    "format": "Kiste",
    "note": "Preis aus dem REWE-Prospekt für Stuttgart; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
@@ -462,6 +512,31 @@
    "validTo": "2026-12-05",
    "volumeL": 0.5,
    "id": "krombacher-marktkauf-20-kw49"
+  },
+  {
+   "brand": "Maximilian",
+   "format": "Kiste",
+   "note": "Preis aus dem EDEKA-Prospekt für Weingarten; regional unterschiedlich; Gebinde aus dem Literpreis (1,40 €/l) abgeleitet",
+   "pack": "Flasche",
+   "price": 13.99,
+   "product": "Maximilian Bayrisch Hell",
+   "regular": 15.99,
+   "retailer": "EDEKA",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.5,
+   "id": "maximilian-hell-edeka-20-kw49"
   },
   {
    "brand": "Oberdorfer",
@@ -750,7 +825,7 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "1. Dezember 2026",
+  "label": "2. Dezember 2026",
   "sources": [
    {
     "name": "kaufda.de (Weingarten)",
@@ -761,12 +836,12 @@
     "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
    },
    {
-    "name": "meinprospekt.de (Lidl)",
-    "url": "https://www.meinprospekt.de/angebote/bier/lidl"
+    "name": "kaufda.de (Stuttgart)",
+    "url": "https://www.kaufda.de/Stuttgart/Angebote/Bier"
    },
    {
-    "name": "meinprospekt.de",
-    "url": "https://www.meinprospekt.de/angebote/bier"
+    "name": "discounto.de",
+    "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
    }
   ],
   "week": "KW 49 · Prospekte 30.11.–12.12."
