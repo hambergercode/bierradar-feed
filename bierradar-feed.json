@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-30T05:43:51+01:00",
+ "generatedAt": "2026-12-01T05:43:21+01:00",
  "deals": [
   {
    "id": "augustiner-hell-interspar-20-kw48",
@@ -346,6 +346,34 @@
    "pack": "Flasche",
    "url": "https://www.marktguru.at/rc/interspar/bier",
    "note": "Gebinde laut Grundpreis 10 l (20 × 0,5 l) – im Markt prüfen"
+  },
+  {
+   "id": "gambrinus-penny-05-kw49",
+   "brand": "Gambrinus",
+   "product": "Gambrinus Bier 0,5 l, div. Sorten",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.49,
+   "regular": 0.55,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-09",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/penny/bier"
   },
   {
    "id": "goesser-billaplus-05-kw48",
@@ -1987,7 +2015,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "Rabattpickerl aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: pro Tag bis zu 3 Pickerl plus 3 jö-äpp-Pickerl, je Pickerl ein Produkt. Gilt auch für Bier: eine originale Kiste, ein Tray oder Träger zählt als ein Stück. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1, 2+1 usw.).",
-   "note": "Zuletzt bestätigt am 25.11.; vom 27. bis 30.11. nennt die BILLA-Aktionsseite keine 25 %-Pickerl für Bier (nur −25 % auf einzelne Kategorien) – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "note": "Zuletzt bestätigt am 25.11.; vom 27.11. bis 1.12. nennt die BILLA-Aktionsseite keine 25 %-Pickerl für Bier (nur −25 % auf einzelne Kategorien wie FEWA & SILAN) – aktuelles Flugblatt bzw. jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -2010,7 +2038,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 30.11.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 1.12.).",
    "states": [
     "W",
     "NOE",
@@ -2026,7 +2054,7 @@
   }
  ],
  "meta": {
-  "label": "30. November 2026",
+  "label": "1. Dezember 2026",
   "week": "KW 49 · Flugblätter 18.11.–16.12.",
   "sources": [
    {
