@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-11-30T09:01:30+01:00",
+ "generatedAt": "2026-12-01T05:49:30+01:00",
  "deals": [
   {
    "brand": "Allgäuer Büble",
@@ -750,7 +750,7 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "30. November 2026",
+  "label": "1. Dezember 2026",
   "sources": [
    {
     "name": "kaufda.de (Weingarten)",
@@ -761,12 +761,12 @@
     "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
    },
    {
-    "name": "kaufda.de (Kehl)",
-    "url": "https://www.kaufda.de/Kehl/Angebote/Bier"
+    "name": "meinprospekt.de (Lidl)",
+    "url": "https://www.meinprospekt.de/angebote/bier/lidl"
    },
    {
-    "name": "discounto.de",
-    "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
+    "name": "meinprospekt.de",
+    "url": "https://www.meinprospekt.de/angebote/bier"
    }
   ],
   "week": "KW 49 · Prospekte 30.11.–12.12."
