@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-01T05:43:21+01:00",
+ "generatedAt": "2026-12-02T05:44:26+01:00",
  "deals": [
   {
    "id": "augustiner-hell-interspar-20-kw48",
@@ -60,6 +60,37 @@
    ],
    "pack": "Flasche",
    "url": "https://www.marktguru.at/rc/interspar/bier"
+  },
+  {
+   "id": "bergkoenig-hofer-05-kw49",
+   "brand": "Bergkönig",
+   "product": "Bergkönig Starkbier 7,2 % 0,5 l Dose",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.89,
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-10",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "zzgl. 0,25 € Einwegpfand",
+   "url": "https://www.marktguru.at/rc/hofer/bier",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
    "id": "desperados-interspar-05-kw48",
@@ -172,6 +203,35 @@
     "V"
    ],
    "url": "https://www.marktguru.at/b/edelweiss"
+  },
+  {
+   "id": "egger-jokl-spar-20-kw49",
+   "brand": "Egger",
+   "product": "Egger Heller Jokl Kiste 20 × 0,33 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "SPAR",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.33,
+   "price": 17.8,
+   "regular": 20.8,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.marktguru.at/b/egger"
   },
   {
    "id": "egger-lidl-05-kw49",
@@ -315,6 +375,27 @@
     "V"
    ],
    "url": "https://www.marktguru.at/rc/spar/bier"
+  },
+  {
+   "id": "fohrenburger-spar-20-kw49",
+   "brand": "Fohrenburger",
+   "product": "Fohrenburger Jubiläum Kiste 20 × 0,5 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "SPAR / Eurospar / Interspar",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 26.4,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-16",
+   "states": [
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Aktion im Vorarlberger Flugblatt",
+   "url": "https://www.marktguru.at/rc/eurospar/bier"
   },
   {
    "id": "franziskaner-interspar-20-kw48",
@@ -550,6 +631,66 @@
    "url": "https://www.marktguru.at/rc/eurospar/bier",
    "regular": 29.8,
    "pack": "Flasche"
+  },
+  {
+   "id": "goesser-hofer-033-kw49",
+   "brand": "Gösser",
+   "product": "Gösser Märzen oder Naturradler 0,33 l",
+   "types": [
+    "Märzen",
+    "Radler"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/hofer/bier",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "goesser-hofer-05-kw49",
+   "brand": "Gösser",
+   "product": "Gösser Märzen 0,5 l Dose",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.74,
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "zzgl. 0,25 € Einwegpfand",
+   "url": "https://www.marktguru.at/rc/hofer/bier",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
    "id": "goesser-interspar-033-kw48",
@@ -1179,6 +1320,36 @@
    "container": "Flasche"
   },
   {
+   "id": "ottakringer-hofer-20-kw49",
+   "brand": "Ottakringer",
+   "product": "Ottakringer Kühles Blondes Märzen Kiste 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.8,
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "zzgl. Pfand",
+   "url": "https://www.marktguru.at/b/ottakringer",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "pilsnerurquell-billa-6-kw48",
    "brand": "Pilsner Urquell",
    "product": "Pilsner Urquell 6er-Träger",
@@ -1338,6 +1509,67 @@
     "V"
    ],
    "url": "https://www.marktguru.at/b/puntigamer"
+  },
+  {
+   "id": "schwechater-hofer-05-kw50",
+   "brand": "Schwechater",
+   "product": "Schwechater Märzenbier 0,5 l Dose",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.69,
+   "regular": 1.38,
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-10",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "zzgl. 0,25 € Einwegpfand",
+   "url": "https://www.marktguru.at/b/schwechater",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "schwechater-interspar-20-kw49",
+   "brand": "Schwechater",
+   "product": "Schwechater Bier Kiste 20 × 0,5 l Mehrweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Interspar",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 12.8,
+   "regular": 19.4,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.marktguru.at/b/schwechater"
   },
   {
    "id": "schwechater-mpreis-05-kw48",
@@ -1573,6 +1805,36 @@
    "url": "https://www.marktguru.at/b/stiegl"
   },
   {
+   "id": "stiegl-hofer-20-kw49",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu Kiste 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.4,
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "zzgl. Pfand",
+   "url": "https://www.marktguru.at/b/stiegl",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "stiegl-mpreis-12-033-kw48",
    "brand": "Stiegl",
    "product": "Stiegl Goldbräu oder Radler 0,0 % 12 × 0,33 l Einweg",
@@ -1651,6 +1913,36 @@
    ],
    "pack": "Flasche",
    "container": "Flasche",
+   "url": "https://www.marktguru.at/b/stiegl"
+  },
+  {
+   "id": "stiegl-spar-05-kw49",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu, Hell oder 0,0 % alkoholfrei 0,5 l",
+   "types": [
+    "Märzen",
+    "Helles",
+    "Alkoholfrei"
+   ],
+   "retailer": "SPAR",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "regular": 1.59,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T"
+   ],
+   "note": "Laut Flugblatt in Vorarlberg nicht erhältlich",
    "url": "https://www.marktguru.at/b/stiegl"
   },
   {
@@ -1957,6 +2249,67 @@
    "url": "https://www.marktguru.at/rc/billa-plus/bier"
   },
   {
+   "id": "zipfer-hofer-20-kw49",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen Kiste 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-10",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "zzgl. Pfand",
+   "url": "https://www.marktguru.at/b/zipfer",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "zipfer-urtyp-hofer-05-kw50",
+   "brand": "Zipfer",
+   "product": "Zipfer Urtyp 0,5 l Dose",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-10",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "zzgl. 0,25 € Einwegpfand",
+   "url": "https://www.marktguru.at/b/zipfer",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "zwettler-export-billa-20-kw48",
    "brand": "Zwettler",
    "product": "Zwettler Export Lager Kiste 20 × 0,5 l",
@@ -2015,7 +2368,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "Rabattpickerl aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: pro Tag bis zu 3 Pickerl plus 3 jö-äpp-Pickerl, je Pickerl ein Produkt. Gilt auch für Bier: eine originale Kiste, ein Tray oder Träger zählt als ein Stück. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1, 2+1 usw.).",
-   "note": "Zuletzt bestätigt am 25.11.; vom 27.11. bis 1.12. nennt die BILLA-Aktionsseite keine 25 %-Pickerl für Bier (nur −25 % auf einzelne Kategorien wie FEWA & SILAN) – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "note": "Zuletzt bestätigt am 25.11.; vom 26.11. bis 2.12. nennt die BILLA-Aktionsseite keine 25 %-Pickerl (geprüft 2.12.) – aktuelles Flugblatt bzw. jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -2038,7 +2391,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 1.12.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 2.12.).",
    "states": [
     "W",
     "NOE",
@@ -2054,7 +2407,7 @@
   }
  ],
  "meta": {
-  "label": "1. Dezember 2026",
+  "label": "2. Dezember 2026",
   "week": "KW 49 · Flugblätter 18.11.–16.12.",
   "sources": [
    {
