@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-02T00:43:35+01:00",
+ "generatedAt": "2026-12-02T05:50:20+01:00",
  "deals": [
   {
    "brand": "Allgäuer Büble",
@@ -224,6 +224,31 @@
   },
   {
    "brand": "Bud",
+   "format": "Tray",
+   "note": "Aus dem Kaufland-Prospekt",
+   "pack": "Flasche",
+   "price": 3.49,
+   "product": "Bud Lagerbier Sixpack",
+   "regular": 4.99,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Lager"
+   ],
+   "units": 6,
+   "url": "https://www.discounto.de/Angebot/ANHEUSER-BUSCH-Bud-Lagerbier-Packg-6-x-0-3-l-Fl-10182347/",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.3,
+   "id": "bud-kaufland-6x03-kw49"
+  },
+  {
+   "brand": "Bud",
    "format": "Kiste",
    "note": "Preis aus dem REWE-Prospekt für Heidelberg/Mannheim; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
@@ -320,6 +345,32 @@
   {
    "brand": "Erdinger",
    "format": "Kiste",
+   "note": "Aus dem Kaufland-Prospekt",
+   "pack": "Flasche",
+   "price": 12.99,
+   "product": "Erdinger Weißbier oder Alkoholfrei",
+   "regular": 20.99,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Weizen",
+    "Alkoholfrei"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/ERDINGER-Weissbier-oder-Alkoholfrei-Ka-20-x-0-5-l-Fl-10205819/",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.5,
+   "id": "erdinger-kaufland-20-kw49"
+  },
+  {
+   "brand": "Erdinger",
+   "format": "Kiste",
    "note": "Aus dem Netto-Prospekt (kaufda Weingarten); Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
    "price": 14.99,
@@ -387,6 +438,30 @@
    "validTo": "2026-12-05",
    "volumeL": 0.33,
    "id": "estrella-rewe-6x033-kw49"
+  },
+  {
+   "brand": "Fürstenberg",
+   "format": "Kiste",
+   "note": "Aus dem Penny-Prospekt (kaufda Kehl); Gebinde aus dem Literpreis (1,30 €/l) abgeleitet; regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 12.99,
+   "product": "Fürstenberg Premium Pilsener",
+   "retailer": "Penny",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Kehl/Angebote/Bier",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-06",
+   "volumeL": 0.5,
+   "id": "fuerstenberg-penny-20-kw49"
   },
   {
    "brand": "Hasseröder",
@@ -491,6 +566,32 @@
   },
   {
    "brand": "Krombacher",
+   "container": "0,5-l-Dose",
+   "format": "Einzel",
+   "note": "Aus dem Kaufland-Prospekt",
+   "pack": "Dose",
+   "price": 0.79,
+   "product": "Krombacher Pils",
+   "regular": 0.99,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 1,
+   "url": "https://www.discounto.de/Angebot/Krombacher-Pils-0-5L-Dose-9898925/",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.5,
+   "id": "krombacher-kaufland-dose-kw49"
+  },
+  {
+   "brand": "Krombacher",
    "format": "Kiste",
    "note": "Preis aus dem Marktkauf-Prospekt für Weingarten; regional unterschiedlich; Gebinde aus dem Literpreis abgeleitet",
    "pack": "Flasche",
@@ -537,6 +638,31 @@
    "validTo": "2026-12-05",
    "volumeL": 0.5,
    "id": "maximilian-hell-edeka-20-kw49"
+  },
+  {
+   "brand": "Oberbräu",
+   "format": "Kiste",
+   "note": "Aus dem Kaufland-Prospekt",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Oberbräu Hell",
+   "regular": 19.99,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/OBERBRAeU-Hell-Ka-20-x-0-5-l-Fl-10209363/",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.5,
+   "id": "oberbraeu-hell-kaufland-20-kw49"
   },
   {
    "brand": "Oberdorfer",
@@ -682,6 +808,31 @@
    "id": "rothaus-tannenzaepfle-rewe-24-kw49"
   },
   {
+   "brand": "Schwaben Bräu",
+   "format": "Kiste",
+   "note": "Aus dem Kaufland-Prospekt",
+   "pack": "Flasche",
+   "price": 11.99,
+   "product": "Schwaben Bräu Das Echte",
+   "regular": 18.99,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Export"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/SCHWABEN-BRAeU-Das-Echte-Ka-20-x-0-5-l-Fl-10194617/",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.5,
+   "id": "schwaben-braeu-echte-kaufland-20-kw49"
+  },
+  {
    "brand": "Turmbräu",
    "format": "Einzel",
    "note": "Preis aus dem REWE-Prospekt für Weingarten/Kehl/Stutensee; regional unterschiedlich; Inhalt aus dem Literpreis abgeleitet",
@@ -727,6 +878,31 @@
    "validTo": "2026-12-05",
    "volumeL": 0.5,
    "id": "tyskie-rewe-20-kw49"
+  },
+  {
+   "brand": "Veltins",
+   "format": "Kiste",
+   "note": "Mit Kaufland Card XTRA 9,99 €; aus dem Kaufland-Prospekt (meinprospekt)",
+   "pack": "Flasche",
+   "price": 10.99,
+   "product": "Veltins Pilsener",
+   "regular": 17.99,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/VELTINS-Pilsener-20-x-0-5-Liter-Flasche-im-Kasten-9923105/",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-05",
+   "volumeL": 0.5,
+   "id": "veltins-kaufland-20-kw49"
   },
   {
    "brand": "Veltins",
@@ -836,12 +1012,12 @@
     "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
    },
    {
-    "name": "kaufda.de (Stuttgart)",
-    "url": "https://www.kaufda.de/Stuttgart/Angebote/Bier"
-   },
-   {
     "name": "discounto.de",
     "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
+   },
+   {
+    "name": "meinprospekt.de (Kaufland)",
+    "url": "https://www.meinprospekt.de/angebote/bier/kaufland"
    }
   ],
   "week": "KW 49 · Prospekte 30.11.–12.12."
