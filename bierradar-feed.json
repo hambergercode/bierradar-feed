@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-03T05:43:57+01:00",
+ "generatedAt": "2026-12-04T05:42:09+01:00",
  "deals": [
   {
    "id": "bergkoenig-hofer-05-kw49",
@@ -374,7 +374,9 @@
     "V"
    ],
    "url": "https://www.marktguru.at/rc/hofer/bier",
-   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen",
+   "pack": "Flasche",
+   "container": "Flasche"
   },
   {
    "id": "goesser-hofer-05-kw49",
@@ -437,6 +439,38 @@
    "url": "https://www.marktguru.at/rc/lidl/bier"
   },
   {
+   "id": "goesser-naturgold-hofer-05-kw49",
+   "brand": "Gösser",
+   "product": "Gösser Naturgold alkoholfrei 0,5 l Flasche",
+   "types": [
+    "Alkoholfrei"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.74,
+   "validFrom": "2026-12-04",
+   "validTo": "2026-12-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "container": "Flasche",
+   "condition": "ab 12 Flaschen",
+   "note": "zzgl. Pfand",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "goesser-penny-20-kw49",
    "brand": "Gösser",
    "product": "Gösser Märzen Kiste 20 × 0,5 l",
@@ -493,37 +527,6 @@
    ],
    "note": "Preis exkl. Pfand",
    "url": "https://www.marktguru.at/rc/penny/bier"
-  },
-  {
-   "id": "ottakringer-hofer-033-kw49",
-   "brand": "Ottakringer",
-   "product": "Ottakringer Kühles Blondes Märzen 0,33 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Hofer",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.33,
-   "price": 0.54,
-   "regular": 1.09,
-   "validFrom": "2026-11-30",
-   "validTo": "2026-12-03",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.hofer.at/flugblatt/bier-aktionen",
-   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen",
-   "pack": "Flasche",
-   "container": "Flasche"
   },
   {
    "id": "ottakringer-hofer-20-kw49",
@@ -620,6 +623,67 @@
    "note": "Nur Freitag 4.12. und Samstag 5.12. (bis zu −25 % auf Bier); nicht an Sonn- und Feiertagen; nur Haushaltsmengen; nicht jeder Artikel in ganz Österreich erhältlich",
    "url": "https://www.billa.at/unsere-aktionen/aktionen",
    "retailerUrl": "https://www.billa.at/unsere-aktionen/aktionen"
+  },
+  {
+   "id": "puntigamer-hofer-033-kw50",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Märzen 0,33 l Flasche",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.69,
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-10",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "container": "Flasche",
+   "note": "zzgl. Pfand",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "puntigamer-hofer-20-kw49",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Märzen Kiste 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.0,
+   "validFrom": "2026-12-04",
+   "validTo": "2026-12-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "zzgl. Pfand",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
    "id": "puntigamer-penny-05-kw49",
@@ -733,7 +797,7 @@
    "volumeL": 0.5,
    "price": 0.69,
    "regular": 1.38,
-   "validFrom": "2026-12-06",
+   "validFrom": "2026-12-07",
    "validTo": "2026-12-10",
    "states": [
     "W",
@@ -1035,6 +1099,36 @@
    "retailerUrl": "https://www.billa.at/unsere-aktionen/aktionen"
   },
   {
+   "id": "wieselburger-hofer-20-kw49",
+   "brand": "Wieselburger",
+   "product": "Wieselburger Gold Kiste 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.2,
+   "validFrom": "2026-12-04",
+   "validTo": "2026-12-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "zzgl. Pfand",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "wieselburger-penny-033-kw49",
    "brand": "Wieselburger",
    "product": "Wieselburger Gold 0,33 l",
@@ -1078,7 +1172,7 @@
    "volumeL": 0.5,
    "price": 13.8,
    "validFrom": "2026-12-03",
-   "validTo": "2026-12-10",
+   "validTo": "2026-12-05",
    "states": [
     "W",
     "NOE",
@@ -1091,8 +1185,39 @@
     "V"
    ],
    "pack": "Flasche",
-   "note": "zzgl. Pfand",
+   "note": "zzgl. Pfand; laut HOFER-Bierseite Wochenend-Angebot Fr/Sa",
    "url": "https://www.marktguru.at/b/zipfer",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "zipfer-maerzen-hofer-05-kw50",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 0,5 l Dose",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.77,
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-10",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "zzgl. 0,25 € Einwegpfand",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen",
    "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
@@ -1107,7 +1232,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.79,
-   "validFrom": "2026-12-06",
+   "validFrom": "2026-12-07",
    "validTo": "2026-12-10",
    "states": [
     "W",
@@ -1161,7 +1286,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "Rabattpickerl aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: pro Tag bis zu 3 Pickerl plus 3 jö-äpp-Pickerl, je Pickerl ein Produkt. Gilt auch für Bier: eine originale Kiste, ein Tray oder Träger zählt als ein Stück. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1, 2+1 usw.).",
-   "note": "Zuletzt bestätigt am 25.11.; die BILLA-Aktionsseite nennt seit 26.11. keine 25 %-Pickerl (zuletzt geprüft 3.12.) – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "note": "Zuletzt bestätigt am 25.11.; die BILLA-Aktionsseite nennt seit 26.11. keine 25 %-Pickerl (zuletzt geprüft 4.12.) – aktuelles Flugblatt bzw. jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -1184,7 +1309,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 3.12.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 4.12.).",
    "states": [
     "W",
     "NOE",
@@ -1200,7 +1325,7 @@
   }
  ],
  "meta": {
-  "label": "3. Dezember 2026",
+  "label": "4. Dezember 2026",
   "week": "KW 49 · Flugblätter 26.11.–16.12.",
   "sources": [
    {
