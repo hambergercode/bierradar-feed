@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-04T05:49:36+01:00",
+ "generatedAt": "2026-12-04T22:12:57+01:00",
  "deals": [
   {
    "brand": "Allgäuer Büble",
@@ -149,6 +149,29 @@
    "validTo": "2026-12-05",
    "volumeL": 0.5,
    "id": "becks-rewe-einzel-kw49"
+  },
+  {
+   "brand": "Benediktiner",
+   "format": "Kiste",
+   "note": "Getränke Finkbeiner (Prospekt Region Aalen/Stuttgart); nur in Finkbeiner-Märkten",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Benediktiner (versch. Sorten)",
+   "regular": 20.99,
+   "retailer": "Getränke Finkbeiner",
+   "states": [
+    "STU"
+   ],
+   "types": [
+    "Helles",
+    "Weizen"
+   ],
+   "units": 20,
+   "url": "https://www.aktionspreis.de/angebote/finkbeiner/benediktiner-kasten-20-x-0-5l",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "benediktiner-finkbeiner-20-kw50"
   },
   {
    "brand": "Bitburger",
@@ -341,6 +364,28 @@
    "validTo": "2026-12-05",
    "volumeL": 0.5,
    "id": "erdinger-alkoholfrei-marktkauf-20-kw49"
+  },
+  {
+   "brand": "Erdinger",
+   "format": "Kiste",
+   "note": "Getränke Finkbeiner (Prospekt Region Aalen/Stuttgart); nur in Finkbeiner-Märkten",
+   "pack": "Flasche",
+   "price": 15.99,
+   "product": "Erdinger Weißbier (versch. Sorten)",
+   "regular": 21.29,
+   "retailer": "Getränke Finkbeiner",
+   "states": [
+    "STU"
+   ],
+   "types": [
+    "Weizen"
+   ],
+   "units": 20,
+   "url": "https://www.aktionspreis.de/angebote/finkbeiner/erdinger-kasten-20-x-0-5l",
+   "validFrom": "2026-11-30",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "erdinger-finkbeiner-20-kw50"
   },
   {
    "brand": "Erdinger",
@@ -566,6 +611,32 @@
   },
   {
    "brand": "Krombacher",
+   "container": "Dose",
+   "format": "Einzel",
+   "note": "zzgl. 0,25 € Pfand; Sorten nicht genannt (evtl. auch Radler)",
+   "pack": "Dose",
+   "price": 0.65,
+   "product": "Krombacher (versch. Sorten)",
+   "regular": 0.99,
+   "retailer": "ALDI SÜD",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 1,
+   "url": "https://www.aktionspreis.de/angebote/aldi-sued/krombacher-dose-0-5l",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "krombacher-aldi-sued-dose-kw50"
+  },
+  {
+   "brand": "Krombacher",
    "container": "0,5-l-Dose",
    "format": "Einzel",
    "note": "Aus dem Kaufland-Prospekt",
@@ -758,6 +829,31 @@
    "validTo": "2026-12-05",
    "volumeL": 0.33,
    "id": "paulaner-weissbier-rewe-6x033-kw49"
+  },
+  {
+   "brand": "Radeberger",
+   "format": "Kiste",
+   "note": "nur in der Filiale; Ende 12.12. laut Netto-Wochenübersicht auf discounto",
+   "pack": "Flasche",
+   "price": 9.99,
+   "product": "Radeberger Pilsner",
+   "regular": 17.49,
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/Radeberger-Pilsner-20-x-0-5-Liter-9914333/",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "radeberger-netto-20-kw50"
   },
   {
    "brand": "Rothaus",
@@ -1005,19 +1101,19 @@
   "sources": [
    {
     "name": "discounto.de",
-    "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
+    "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/"
    },
    {
-    "name": "kaufda.de",
-    "url": "https://www.kaufda.de/Angebote/Bier"
+    "name": "kaufda.de (Heidelberg)",
+    "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
    },
    {
-    "name": "meinprospekt.de (Netto)",
-    "url": "https://www.meinprospekt.de/angebote/bier/netto-marken-discount-de"
+    "name": "aktionspreis.de",
+    "url": "https://www.aktionspreis.de/kategorie/bier-angebote"
    },
    {
-    "name": "prospektangebote.de",
-    "url": "https://www.prospektangebote.de/angebote/bier"
+    "name": "meinprospekt.de (Aalen)",
+    "url": "https://www.meinprospekt.de/aalen/angebote/bier"
    }
   ],
   "week": "KW 49 · Prospekte 30.11.–12.12."
