@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-04T05:42:09+01:00",
+ "generatedAt": "2026-12-05T05:41:30+01:00",
  "deals": [
   {
    "id": "bergkoenig-hofer-05-kw49",
@@ -176,6 +176,27 @@
     "V"
    ],
    "url": "https://www.marktguru.at/b/egger"
+  },
+  {
+   "id": "fohrenburger-dose-interspar-24-kw49",
+   "brand": "Fohrenburger",
+   "product": "Fohrenburger Jubiläum 24 × 0,5 l Dose",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Interspar",
+   "format": "Tray",
+   "units": 24,
+   "volumeL": 0.5,
+   "price": 31.92,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-16",
+   "states": [
+    "V"
+   ],
+   "pack": "Dose",
+   "note": "Vorarlberg-Aktion „bis zu −50 % auf alle Fohrenburger Biere“",
+   "url": "https://www.marktguru.at/rc/interspar/bier"
   },
   {
    "id": "fohrenburger-spar-20-kw49",
@@ -410,6 +431,36 @@
    "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
+   "id": "goesser-hofer-20-kw49",
+   "brand": "Gösser",
+   "product": "Gösser Märzen Kiste 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-10",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "zzgl. Pfand; Gültigkeit laut marktguru.at – im HOFER-Flugblatt prüfen, ob nur Wochenend-Angebot",
+   "url": "https://www.marktguru.at/rc/hofer/bier",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "goesser-lidl-05-kw49",
    "brand": "Gösser",
    "product": "Gösser Märzen oder Natur Radler 0,5 l",
@@ -527,6 +578,36 @@
    ],
    "note": "Preis exkl. Pfand",
    "url": "https://www.marktguru.at/rc/penny/bier"
+  },
+  {
+   "id": "innviertler-adeg-20-kw49",
+   "brand": "Innviertler",
+   "product": "Innviertler Hell Kiste 20 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "ADEG",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 12.8,
+   "regular": 15.8,
+   "validFrom": "2026-12-02",
+   "validTo": "2026-12-09",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Nur in teilnehmenden ADEG-Aktiv-Märkten; Bundesländer im Flugblatt nicht angegeben – Angebot in deiner Filiale prüfen",
+   "url": "https://www.marktguru.at/rc/adeg-aktiv/bier"
   },
   {
    "id": "ottakringer-hofer-20-kw49",
@@ -1286,7 +1367,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "Rabattpickerl aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: pro Tag bis zu 3 Pickerl plus 3 jö-äpp-Pickerl, je Pickerl ein Produkt. Gilt auch für Bier: eine originale Kiste, ein Tray oder Träger zählt als ein Stück. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1, 2+1 usw.).",
-   "note": "Zuletzt bestätigt am 25.11.; die BILLA-Aktionsseite nennt seit 26.11. keine 25 %-Pickerl (zuletzt geprüft 4.12.) – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "note": "Zuletzt bestätigt am 25.11.; die BILLA-Aktionsseite nennt seit 26.11. keine 25 %-Pickerl (zuletzt geprüft 5.12.) – aktuelles Flugblatt bzw. jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -1309,7 +1390,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 4.12.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 5.12.).",
    "states": [
     "W",
     "NOE",
@@ -1325,7 +1406,7 @@
   }
  ],
  "meta": {
-  "label": "4. Dezember 2026",
+  "label": "5. Dezember 2026",
   "week": "KW 49 · Flugblätter 26.11.–16.12.",
   "sources": [
    {
