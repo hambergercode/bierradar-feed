@@ -1,8 +1,32 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-06T05:43:42+01:00",
+ "generatedAt": "2026-12-07T05:44:59+01:00",
  "deals": [
+  {
+   "brand": "Beck's",
+   "format": "Kiste",
+   "note": "Kaufland-Angebot (marktguru); zzgl. 3,42 € Pfand",
+   "pack": "Flasche",
+   "price": 9.99,
+   "product": "Beck's Pils oder Gold",
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 24,
+   "url": "https://www.marktguru.de/c/bier",
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-12",
+   "volumeL": 0.33,
+   "id": "becks-kaufland-24-kw50"
+  },
   {
    "brand": "Beck's",
    "container": "Dose",
@@ -54,12 +78,12 @@
   },
   {
    "brand": "Bitburger",
-   "format": "Kiste",
-   "note": "Aus dem Penny-Wochenprospekt (kaufda Heidelberg); Gebinde aus dem Literpreis abgeleitet",
+   "format": "Tray",
+   "note": "REWE-Angebot (marktguru); zzgl. 0,48 € Pfand; regional unterschiedlich",
    "pack": "Flasche",
-   "price": 10.99,
-   "product": "Bitburger Premium Pils",
-   "retailer": "Penny",
+   "price": 3.99,
+   "product": "Bitburger Pils (auch alkoholfrei)",
+   "retailer": "REWE",
    "states": [
     "STU",
     "KA",
@@ -67,14 +91,41 @@
     "TUE"
    ],
    "types": [
-    "Pils"
+    "Pils",
+    "Alkoholfrei"
    ],
-   "units": 20,
-   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
-   "validFrom": "2026-11-30",
-   "validTo": "2026-12-06",
-   "volumeL": 0.5,
-   "id": "bitburger-penny-20-kw49"
+   "units": 6,
+   "url": "https://www.marktguru.de/c/bier",
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-12",
+   "volumeL": 0.33,
+   "id": "bitburger-rewe-sixpack-kw50"
+  },
+  {
+   "brand": "Bitburger",
+   "condition": "2 Kästen",
+   "format": "Kiste",
+   "note": "REWE-Angebot (marktguru): 2 Kästen à 20 x 0,33 l; zzgl. 2 x 3,10 € Pfand; regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 18.98,
+   "product": "Bitburger Stubbi (versch. Sorten, auch alkoholfrei), 2 Kästen",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils",
+    "Alkoholfrei"
+   ],
+   "units": 40,
+   "url": "https://www.marktguru.de/c/bier",
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-12",
+   "volumeL": 0.33,
+   "id": "bitburger-stubbi-rewe-2x20-kw50"
   },
   {
    "brand": "Erdinger",
@@ -99,13 +150,62 @@
    "id": "erdinger-finkbeiner-20-kw50"
   },
   {
-   "brand": "Fürstenberg",
+   "brand": "Franziskaner",
    "format": "Kiste",
-   "note": "Aus dem Penny-Prospekt (kaufda Kehl); Gebinde aus dem Literpreis (1,30 €/l) abgeleitet; regional unterschiedlich",
+   "note": "REWE-Angebot (marktguru); zzgl. 3,10 € Pfand; regional unterschiedlich",
    "pack": "Flasche",
-   "price": 12.99,
-   "product": "Fürstenberg Premium Pilsener",
-   "retailer": "Penny",
+   "price": 14.99,
+   "product": "Franziskaner Weißbier (versch. Sorten)",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Weizen"
+   ],
+   "units": 20,
+   "url": "https://www.marktguru.de/c/bier",
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "franziskaner-weissbier-rewe-20-kw50"
+  },
+  {
+   "brand": "Heineken",
+   "format": "Tray",
+   "note": "REWE-Angebot (marktguru); mit App 0,20 € REWE Bonus; zzgl. Pfand; regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 4.99,
+   "product": "Heineken Premium Beer (auch alkoholfrei)",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Lager",
+    "Alkoholfrei"
+   ],
+   "units": 6,
+   "url": "https://www.marktguru.de/c/bier",
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-12",
+   "volumeL": 0.33,
+   "id": "heineken-premium-rewe-sixpack-kw50"
+  },
+  {
+   "brand": "König Pilsener",
+   "format": "Kiste",
+   "note": "REWE-Angebot (marktguru); zzgl. 3,10 € Pfand; regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 10.99,
+   "product": "König Pilsener",
+   "retailer": "REWE",
    "states": [
     "STU",
     "KA",
@@ -116,11 +216,11 @@
     "Pils"
    ],
    "units": 20,
-   "url": "https://www.kaufda.de/Kehl/Angebote/Bier",
-   "validFrom": "2026-11-30",
-   "validTo": "2026-12-06",
+   "url": "https://www.marktguru.de/c/bier",
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-12",
    "volumeL": 0.5,
-   "id": "fuerstenberg-penny-20-kw49"
+   "id": "koenig-pilsener-rewe-20-kw50"
   },
   {
    "brand": "Krombacher",
@@ -172,54 +272,6 @@
    "validTo": "2026-12-12",
    "volumeL": 0.5,
    "id": "radeberger-netto-20-kw50"
-  },
-  {
-   "brand": "Rothaus",
-   "format": "Kiste",
-   "note": "Aus dem Penny-Wochenprospekt (kaufda Kehl); Gebinde aus dem Literpreis abgeleitet",
-   "pack": "Flasche",
-   "price": 14.99,
-   "product": "Rothaus Tannenzäpfle",
-   "retailer": "Penny",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Pils"
-   ],
-   "units": 24,
-   "url": "https://www.kaufda.de/Kehl/Angebote/Bier",
-   "validFrom": "2026-11-30",
-   "validTo": "2026-12-06",
-   "volumeL": 0.33,
-   "id": "rothaus-tannenzaepfle-penny-24-kw49"
-  },
-  {
-   "brand": "Welde",
-   "format": "Kiste",
-   "note": "Aus dem Penny-Wochenprospekt (kaufda Heidelberg); Gebinde aus dem Literpreis abgeleitet",
-   "pack": "Flasche",
-   "price": 15.99,
-   "product": "Welde No. 1 Premium Pils",
-   "retailer": "Penny",
-   "states": [
-    "STU",
-    "KA",
-    "FR",
-    "TUE"
-   ],
-   "types": [
-    "Pils"
-   ],
-   "units": 24,
-   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
-   "validFrom": "2026-11-30",
-   "validTo": "2026-12-06",
-   "volumeL": 0.33,
-   "id": "welde-penny-24-kw49"
   }
  ],
  "promos": [
@@ -244,17 +296,21 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "6. Dezember 2026",
+  "label": "7. Dezember 2026",
   "sources": [
    {
-    "name": "discounto.de",
-    "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/"
+    "name": "marktguru.de",
+    "url": "https://www.marktguru.de/c/bier"
    },
    {
-    "name": "prospektangebote.de",
-    "url": "https://www.prospektangebote.de/angebote/bier"
+    "name": "discounto.de",
+    "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
+   },
+   {
+    "name": "aktionspreis.de",
+    "url": "https://www.aktionspreis.de/prospekte/finkbeiner-angebote-naechsteWoche"
    }
   ],
-  "week": "KW 50 · Prospekte 30.11.–12.12."
+  "week": "KW 50 · Prospekte 06.12.–12.12."
  }
 }
