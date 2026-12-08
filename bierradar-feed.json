@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T05:42:27+01:00",
+ "generatedAt": "2026-12-08T05:41:58+01:00",
  "deals": [
   {
    "id": "bergkoenig-hofer-05-kw49",
@@ -88,7 +88,9 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/b/egger"
+   "url": "https://www.penny.at/produkte/maerzen-78623466",
+   "pack": "Flasche",
+   "condition": "bei 12 Flaschen"
   },
   {
    "id": "fohrenburger-dose-interspar-24-kw49",
@@ -726,6 +728,36 @@
    "url": "https://www.marktguru.at/rc/penny/bier"
   },
   {
+   "id": "zipfer-hofer-20-kw49",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen Kiste 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-10",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "zzgl. Pfand; Gültigkeit laut marktguru.at – im HOFER-Flugblatt prüfen, ob nur Wochenend-Angebot",
+   "url": "https://www.marktguru.at/b/zipfer",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "zipfer-lidl-20-kw50",
    "brand": "Zipfer",
    "product": "Zipfer Märzen",
@@ -857,7 +889,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "Rabattpickerl aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: pro Tag bis zu 3 Pickerl plus 3 jö-äpp-Pickerl, je Pickerl ein Produkt. Gilt auch für Bier: eine originale Kiste, ein Tray oder Träger zählt als ein Stück. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1, 2+1 usw.).",
-   "note": "Zuletzt bestätigt am 25.11.; die BILLA-Aktionsseite nennt seit 26.11. keine 25 %-Pickerl (zuletzt geprüft 7.12.) – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "note": "Zuletzt bestätigt am 25.11.; die BILLA-Aktionsseite nennt seit 26.11. keine 25 %-Pickerl (zuletzt geprüft 8.12.) – aktuelles Flugblatt bzw. jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -880,7 +912,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 7.12.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 8.12.).",
    "states": [
     "W",
     "NOE",
@@ -896,8 +928,8 @@
   }
  ],
  "meta": {
-  "label": "7. Dezember 2026",
-  "week": "KW 50 · Flugblätter 26.11.–16.12.",
+  "label": "8. Dezember 2026",
+  "week": "KW 50 · Flugblätter 25.11.–16.12.",
   "sources": [
    {
     "name": "marktguru.at",
