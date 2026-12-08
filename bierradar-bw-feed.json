@@ -1,8 +1,81 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-07T05:44:59+01:00",
+ "generatedAt": "2026-12-08T05:43:57+01:00",
  "deals": [
+  {
+   "brand": "Allgäuer Büble",
+   "format": "Kiste",
+   "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Allgäuer Büble Edelbräu",
+   "regular": 19.99,
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "allgaeuer-buble-rewe-20-kw50"
+  },
+  {
+   "brand": "Bayreuther",
+   "format": "Kiste",
+   "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Bayreuther Hell",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "bayreuther-hell-rewe-20-kw50"
+  },
+  {
+   "brand": "Beck's",
+   "format": "Kiste",
+   "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 9.99,
+   "product": "Beck's Pilsener",
+   "retailer": "EDEKA",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 24,
+   "url": "https://www.kaufda.de/Angebote/Bier",
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-12",
+   "volumeL": 0.33,
+   "id": "becks-edeka-24-kw50"
+  },
   {
    "brand": "Beck's",
    "format": "Kiste",
@@ -52,6 +125,30 @@
    "validTo": "2026-12-12",
    "volumeL": 0.5,
    "id": "becks-lidl-dose-kw50"
+  },
+  {
+   "brand": "Beck's",
+   "format": "Kiste",
+   "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 9.49,
+   "product": "Beck's Pils",
+   "retailer": "Penny",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Angebote/Bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "becks-penny-20-kw50"
   },
   {
    "brand": "Benediktiner",
@@ -128,6 +225,30 @@
    "id": "bitburger-stubbi-rewe-2x20-kw50"
   },
   {
+   "brand": "Chiemseer",
+   "format": "Kiste",
+   "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Chiemseer Hell",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "chiemseer-hell-rewe-20-kw50"
+  },
+  {
    "brand": "Erdinger",
    "format": "Kiste",
    "note": "Getränke Finkbeiner (Prospekt Region Aalen/Stuttgart); nur in Finkbeiner-Märkten",
@@ -172,6 +293,30 @@
    "validTo": "2026-12-12",
    "volumeL": 0.5,
    "id": "franziskaner-weissbier-rewe-20-kw50"
+  },
+  {
+   "brand": "Hasseröder",
+   "format": "Kiste",
+   "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 8.49,
+   "product": "Hasseröder Pils",
+   "retailer": "EDEKA",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 24,
+   "url": "https://www.kaufda.de/Angebote/Bier",
+   "validFrom": "2026-12-06",
+   "validTo": "2026-12-12",
+   "volumeL": 0.33,
+   "id": "hasseroeder-edeka-24-kw50"
   },
   {
    "brand": "Heineken",
@@ -223,6 +368,30 @@
    "id": "koenig-pilsener-rewe-20-kw50"
   },
   {
+   "brand": "Köstritzer",
+   "format": "Kiste",
+   "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 9.99,
+   "product": "Köstritzer Edel Pils",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Angebote/Bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "koestritzer-rewe-20-kw50"
+  },
+  {
    "brand": "Krombacher",
    "container": "Dose",
    "format": "Einzel",
@@ -272,6 +441,55 @@
    "validTo": "2026-12-12",
    "volumeL": 0.5,
    "id": "radeberger-netto-20-kw50"
+  },
+  {
+   "brand": "Warsteiner",
+   "format": "Kiste",
+   "note": "Mit Kaufland Card XTRA 9,99 €; zzgl. 3,10 € Pfand; Enddatum laut kaufda-Prospekt Kaufland (bis 12.12.)",
+   "pack": "Flasche",
+   "price": 10.99,
+   "product": "Warsteiner Premium Pilsener",
+   "regular": 17.99,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/WARSTEINER-Premium-Pilsener-Kasten-20x0-5l-Flaschen-8509741/",
+   "validFrom": "2026-12-10",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "warsteiner-kaufland-20-kw50"
+  },
+  {
+   "brand": "Warsteiner",
+   "format": "Kiste",
+   "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 9.99,
+   "product": "Warsteiner Pils",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "warsteiner-rewe-20-kw50"
   }
  ],
  "promos": [
@@ -296,19 +514,19 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "7. Dezember 2026",
+  "label": "8. Dezember 2026",
   "sources": [
-   {
-    "name": "marktguru.de",
-    "url": "https://www.marktguru.de/c/bier"
-   },
    {
     "name": "discounto.de",
     "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
    },
    {
-    "name": "aktionspreis.de",
-    "url": "https://www.aktionspreis.de/prospekte/finkbeiner-angebote-naechsteWoche"
+    "name": "kaufda.de",
+    "url": "https://www.kaufda.de/Angebote/Bier"
+   },
+   {
+    "name": "meinprospekt.de",
+    "url": "https://www.meinprospekt.de/angebote/bier"
    }
   ],
   "week": "KW 50 · Prospekte 06.12.–12.12."
