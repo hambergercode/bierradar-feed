@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-08T05:43:57+01:00",
+ "generatedAt": "2026-12-09T05:43:15+01:00",
  "deals": [
   {
    "brand": "Allgäuer Büble",
@@ -514,7 +514,7 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "8. Dezember 2026",
+  "label": "9. Dezember 2026",
   "sources": [
    {
     "name": "discounto.de",
