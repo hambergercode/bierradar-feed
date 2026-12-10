@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T05:42:08+01:00",
+ "generatedAt": "2026-12-10T05:43:34+01:00",
  "deals": [
   {
    "id": "bergkoenig-hofer-05-kw49",
@@ -61,36 +61,6 @@
    ],
    "pack": "Flasche",
    "url": "https://www.marktguru.at/b/egger"
-  },
-  {
-   "id": "egger-penny-033-kw49",
-   "brand": "Egger",
-   "product": "Egger Märzen 0,33 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Penny",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.33,
-   "price": 0.54,
-   "regular": 1.09,
-   "validFrom": "2026-12-06",
-   "validTo": "2026-12-09",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.penny.at/produkte/maerzen-78623466",
-   "pack": "Flasche",
-   "condition": "bei 12 Flaschen"
   },
   {
    "id": "fohrenburger-dose-interspar-24-kw49",
@@ -179,37 +149,6 @@
    "url": "https://www.marktguru.at/rc/eurospar/bier"
   },
   {
-   "id": "gambrinus-penny-05-kw49",
-   "brand": "Gambrinus",
-   "product": "Gambrinus Bier 0,5 l, div. Sorten",
-   "types": [
-    "Lager"
-   ],
-   "retailer": "Penny",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.49,
-   "regular": 0.55,
-   "validFrom": "2026-12-02",
-   "validTo": "2026-12-09",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.penny.at/produkte/bier-78559017",
-   "pack": "Dose",
-   "container": "Dose",
-   "condition": "ab 24 Dosen"
-  },
-  {
    "id": "goesser-hofer-20-kw49",
    "brand": "Gösser",
    "product": "Gösser Märzen Kiste 20 × 0,5 l",
@@ -267,64 +206,6 @@
     "V"
    ],
    "url": "https://www.marktguru.at/b/goesser"
-  },
-  {
-   "id": "goesser-penny-20-kw49",
-   "brand": "Gösser",
-   "product": "Gösser Märzen Kiste 20 × 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Penny",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 13.8,
-   "validFrom": "2026-12-02",
-   "validTo": "2026-12-09",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "note": "Preis exkl. Pfand",
-   "url": "https://www.penny.at/produkte/maerzen-78674108"
-  },
-  {
-   "id": "goesser-penny-6-kw49",
-   "brand": "Gösser",
-   "product": "Gösser Naturradler oder Naturgold alkoholfrei 6 × 0,5 l",
-   "types": [
-    "Radler",
-    "Alkoholfrei"
-   ],
-   "retailer": "Penny",
-   "format": "Tray",
-   "units": 6,
-   "volumeL": 0.5,
-   "price": 4.2,
-   "validFrom": "2026-12-02",
-   "validTo": "2026-12-09",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "note": "Preis exkl. Pfand",
-   "url": "https://www.marktguru.at/rc/penny/bier"
   },
   {
    "id": "goesser-spar-05-kw50",
@@ -441,36 +322,6 @@
    ]
   },
   {
-   "id": "innviertler-adeg-20-kw49",
-   "brand": "Innviertler",
-   "product": "Innviertler Hell Kiste 20 × 0,5 l",
-   "types": [
-    "Helles"
-   ],
-   "retailer": "ADEG",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 12.8,
-   "regular": 15.8,
-   "validFrom": "2026-12-02",
-   "validTo": "2026-12-09",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "note": "Nur in teilnehmenden ADEG-Aktiv-Märkten; Bundesländer im Flugblatt nicht angegeben – Angebot in deiner Filiale prüfen",
-   "url": "https://www.marktguru.at/rc/adeg-aktiv/bier"
-  },
-  {
    "id": "moretti-spar-033-kw50",
    "brand": "Birra Moretti",
    "product": "Birra Moretti L'Autentica 0,33 l",
@@ -510,7 +361,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.59,
-   "validFrom": "2026-12-13",
+   "validFrom": "2026-12-14",
    "validTo": "2026-12-17",
    "container": "Einweg",
    "url": "https://www.marktguru.at/b/ottakringer",
@@ -524,7 +375,9 @@
     "K",
     "T",
     "V"
-   ]
+   ],
+   "pack": "Dose",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
    "id": "puntigamer-hofer-033-kw50",
@@ -584,37 +437,6 @@
     "V"
    ],
    "url": "https://www.marktguru.at/rc/penny/bier"
-  },
-  {
-   "id": "puntigamer-penny-05-kw49",
-   "brand": "Puntigamer",
-   "product": "Puntigamer „Das Bierige Bier“ 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Penny",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.77,
-   "regular": 1.55,
-   "validFrom": "2026-12-02",
-   "validTo": "2026-12-09",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.penny.at/produkte/puntigamer-78542228",
-   "pack": "Dose",
-   "container": "Dose",
-   "condition": "bei 24 Dosen"
   },
   {
    "id": "schwechater-hofer-05-kw50",
@@ -781,7 +603,7 @@
    "volumeL": 0.33,
    "price": 0.64,
    "regular": 1.29,
-   "validFrom": "2026-12-10",
+   "validFrom": "2026-12-11",
    "validTo": "2026-12-12",
    "url": "https://www.marktguru.at/b/stiegl",
    "states": [
@@ -794,7 +616,9 @@
     "K",
     "T",
     "V"
-   ]
+   ],
+   "pack": "Flasche",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
    "id": "stiegl-hofer-05-kw51",
@@ -808,7 +632,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.79,
-   "validFrom": "2026-12-10",
+   "validFrom": "2026-12-11",
    "validTo": "2026-12-12",
    "container": "Einweg",
    "url": "https://www.marktguru.at/b/stiegl",
@@ -822,7 +646,9 @@
     "K",
     "T",
     "V"
-   ]
+   ],
+   "pack": "Dose",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
    "id": "stiegl-hofer-20-kw51",
@@ -852,37 +678,6 @@
     "T",
     "V"
    ]
-  },
-  {
-   "id": "stiegl-penny-05-kw49",
-   "brand": "Stiegl",
-   "product": "Stiegl Goldbräu 0,5 l Dose",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Penny",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.89,
-   "regular": 1.59,
-   "validFrom": "2026-12-02",
-   "validTo": "2026-12-09",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Dose",
-   "container": "Dose",
-   "url": "https://www.penny.at/produkte/goldbraeu-78545999",
-   "condition": "ab 12 Dosen"
   },
   {
    "id": "stiegl-spar-05-kw49",
@@ -974,37 +769,6 @@
    "container": "Dose",
    "note": "Laut Hofer-Flugblatt „20 x 0,5 l, per Dose nur € 0,72“ – Mindestmenge unklar",
    "url": "https://www.hofer.at/flugblatt/bier-aktionen"
-  },
-  {
-   "id": "wieselburger-penny-033-kw49",
-   "brand": "Wieselburger",
-   "product": "Wieselburger Gold 0,33 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Penny",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.33,
-   "price": 0.69,
-   "regular": 1.29,
-   "validFrom": "2026-12-02",
-   "validTo": "2026-12-09",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.penny.at/produkte/bier-78669787",
-   "pack": "Flasche",
-   "container": "Flasche",
-   "condition": "ab 24 Flaschen"
   },
   {
    "id": "wieselburger-penny-033-kw50",
@@ -1197,8 +961,8 @@
    "retailerLabel": "BILLA & BILLA PLUS",
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
-   "detail": "Rabattpickerl aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: pro Tag bis zu 3 Pickerl plus 3 jö-äpp-Pickerl, je Pickerl ein Produkt. Gilt auch für Bier: eine originale Kiste, ein Tray oder Träger zählt als ein Stück. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1, 2+1 usw.).",
-   "note": "Zuletzt bestätigt am 25.11.; die BILLA-Aktionsseite nennt seit 26.11. keine 25 %-Pickerl (zuletzt geprüft 9.12.) – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
+   "note": "Laut BILLA-Aktionsseite am 10.12. wieder 25 %-Rabatt-Gutscheine; Gültigkeitszeitraum dort nicht angegeben – aktuelles Flugblatt bzw. jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -1221,7 +985,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 9.12.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 10.12.).",
    "states": [
     "W",
     "NOE",
@@ -1237,7 +1001,7 @@
   }
  ],
  "meta": {
-  "label": "9. Dezember 2026",
+  "label": "10. Dezember 2026",
   "week": "KW 50 · Flugblätter 26.11.–02.01.",
   "sources": [
    {
