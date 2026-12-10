@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-09T05:43:15+01:00",
+ "generatedAt": "2026-12-10T05:44:16+01:00",
  "deals": [
   {
    "brand": "Allgäuer Büble",
@@ -295,6 +295,31 @@
    "id": "franziskaner-weissbier-rewe-20-kw50"
   },
   {
+   "brand": "Hacker-Pschorr",
+   "format": "Kiste",
+   "note": "Kaufland-Prospekt 7.–12.12. (Gültigkeit laut Prospektzeitraum)",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Hacker-Pschorr Münchner Hell",
+   "regular": 19.99,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/HACKER-PSCHORR-Muenchner-Hell-Ka-20-x-0-5-l-Fl-10194519/",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "hacker-pschorr-kaufland-20-kw50"
+  },
+  {
    "brand": "Hasseröder",
    "format": "Kiste",
    "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
@@ -317,6 +342,31 @@
    "validTo": "2026-12-12",
    "volumeL": 0.33,
    "id": "hasseroeder-edeka-24-kw50"
+  },
+  {
+   "brand": "Heineken",
+   "format": "Kiste",
+   "note": "Kaufland-Prospekt 7.–12.12. (Gültigkeit laut Prospektzeitraum)",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Heineken Original Lager",
+   "regular": 20.99,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Lager"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/HEINEKEN-Original-Lager-Ka-20-x-0-4-l-Fl-10226036/",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.4,
+   "id": "heineken-kaufland-20-kw50"
   },
   {
    "brand": "Heineken",
@@ -514,7 +564,7 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "9. Dezember 2026",
+  "label": "10. Dezember 2026",
   "sources": [
    {
     "name": "discounto.de",
