@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-10T05:44:16+01:00",
+ "generatedAt": "2026-12-11T05:46:27+01:00",
  "deals": [
   {
    "brand": "Allgäuer Büble",
@@ -151,6 +151,30 @@
    "id": "becks-penny-20-kw50"
   },
   {
+   "brand": "Beck's",
+   "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt für Bühl (kaufda); Gebinde aus Grundpreis abgeleitet; regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 10.99,
+   "product": "Beck's Pils",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Buehl/Angebote/Bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "becks-rewe-20-kw50"
+  },
+  {
    "brand": "Benediktiner",
    "format": "Kiste",
    "note": "Getränke Finkbeiner (Prospekt Region Aalen/Stuttgart); nur in Finkbeiner-Märkten",
@@ -172,6 +196,31 @@
    "validTo": "2026-12-12",
    "volumeL": 0.5,
    "id": "benediktiner-finkbeiner-20-kw50"
+  },
+  {
+   "brand": "Benediktiner",
+   "format": "Kiste",
+   "note": "Netto-Wochenprospekt KW50 (kaufda Bühl); Gebinde aus Grundpreis abgeleitet; Ende 12.12. laut Netto-Wochenangeboten",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Benediktiner Hell",
+   "regular": 19.79,
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Buehl/Angebote/Bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "benediktiner-hell-netto-20-kw50"
   },
   {
    "brand": "Bitburger",
@@ -225,6 +274,30 @@
    "id": "bitburger-stubbi-rewe-2x20-kw50"
   },
   {
+   "brand": "Budweiser",
+   "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt für Bühl (kaufda); Gebinde aus Grundpreis abgeleitet; regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 13.99,
+   "product": "Budweiser Premium Czech Lager",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Lager"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Buehl/Angebote/Bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "budweiser-rewe-20-kw50"
+  },
+  {
    "brand": "Chiemseer",
    "format": "Kiste",
    "note": "Gebinde aus Grundpreis abgeleitet; Preis aus dem Prospekt, regional unterschiedlich",
@@ -249,6 +322,31 @@
    "id": "chiemseer-hell-rewe-20-kw50"
   },
   {
+   "brand": "Corona",
+   "format": "Tray",
+   "note": "Kaufland-Prospekt 7.–12.12.; Sixpack",
+   "pack": "Flasche",
+   "price": 5.99,
+   "product": "Corona Extra",
+   "regular": 7.89,
+   "retailer": "Kaufland",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Lager"
+   ],
+   "units": 6,
+   "url": "https://www.discounto.de/Angebot/Corona-Bier-6x0-355-l-Flasche-9869144/",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.355,
+   "id": "corona-kaufland-6-kw50"
+  },
+  {
    "brand": "Erdinger",
    "format": "Kiste",
    "note": "Getränke Finkbeiner (Prospekt Region Aalen/Stuttgart); nur in Finkbeiner-Märkten",
@@ -269,6 +367,30 @@
    "validTo": "2026-12-12",
    "volumeL": 0.5,
    "id": "erdinger-finkbeiner-20-kw50"
+  },
+  {
+   "brand": "Erdinger",
+   "format": "Kiste",
+   "note": "Netto-Wochenprospekt KW50 (kaufda Bühl); Gebinde aus Grundpreis abgeleitet; Ende 12.12. laut Netto-Wochenangeboten",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Erdinger Weißbier Hell",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Weizen"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Buehl/Angebote/Bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "erdinger-weissbier-netto-20-kw50"
   },
   {
    "brand": "Franziskaner",
@@ -493,6 +615,55 @@
    "id": "radeberger-netto-20-kw50"
   },
   {
+   "brand": "Rothaus",
+   "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt für Bühl (kaufda); Gebinde aus Grundpreis abgeleitet; regional unterschiedlich",
+   "pack": "Flasche",
+   "price": 14.99,
+   "product": "Rothaus Pils",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Buehl/Angebote/Bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "rothaus-pils-rewe-20-kw50"
+  },
+  {
+   "brand": "Schwaben Bräu",
+   "format": "Kiste",
+   "note": "Netto-Wochenprospekt KW50 (kaufda Bühl); Gebinde aus Grundpreis abgeleitet; Ende 12.12. laut Netto-Wochenangeboten",
+   "pack": "Flasche",
+   "price": 12.99,
+   "product": "Schwaben Bräu Das Echte",
+   "regular": 18.49,
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Export"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Buehl/Angebote/Bier",
+   "validFrom": "2026-12-07",
+   "validTo": "2026-12-12",
+   "volumeL": 0.5,
+   "id": "schwaben-braeu-netto-20-kw50"
+  },
+  {
    "brand": "Warsteiner",
    "format": "Kiste",
    "note": "Mit Kaufland Card XTRA 9,99 €; zzgl. 3,10 € Pfand; Enddatum laut kaufda-Prospekt Kaufland (bis 12.12.)",
@@ -564,7 +735,7 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "10. Dezember 2026",
+  "label": "11. Dezember 2026",
   "sources": [
    {
     "name": "discounto.de",
