@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-11T05:46:27+01:00",
+ "generatedAt": "2026-12-12T05:42:46+01:00",
  "deals": [
   {
    "brand": "Allgäuer Büble",
@@ -125,6 +125,31 @@
    "validTo": "2026-12-12",
    "volumeL": 0.5,
    "id": "becks-lidl-dose-kw50"
+  },
+  {
+   "brand": "Beck's",
+   "format": "Kiste",
+   "note": "Prospekt KW 51 (14.–19.12.); Zeitraum laut discounto-Wochenseite",
+   "pack": "Flasche",
+   "price": 9.99,
+   "product": "Beck's Pils",
+   "regular": 19.99,
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/Beck-s-Pils-im-20-Kasten-9861168/",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "becks-netto-20-kw51"
   },
   {
    "brand": "Beck's",
@@ -590,6 +615,31 @@
    "id": "krombacher-aldi-sued-dose-kw50"
   },
   {
+   "brand": "Krombacher",
+   "format": "Kiste",
+   "note": "Prospekt KW 51 (14.–19.12.); Zeitraum laut discounto-Wochenseite",
+   "pack": "Flasche",
+   "price": 11.99,
+   "product": "Krombacher Pils",
+   "regular": 17.79,
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.discounto.de/Angebot/Krombacher-Pils-20-x-0-5-Liter-Kasten-9093752/",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "krombacher-netto-20-kw51"
+  },
+  {
    "brand": "Radeberger",
    "format": "Kiste",
    "note": "nur in der Filiale; Ende 12.12. laut Netto-Wochenübersicht auf discounto",
@@ -735,7 +785,7 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "11. Dezember 2026",
+  "label": "12. Dezember 2026",
   "sources": [
    {
     "name": "discounto.de",
@@ -750,6 +800,6 @@
     "url": "https://www.meinprospekt.de/angebote/bier"
    }
   ],
-  "week": "KW 50 · Prospekte 06.12.–12.12."
+  "week": "KW 50/51 · Prospekte 07.12.–19.12."
  }
 }
