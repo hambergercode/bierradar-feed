@@ -1,7 +1,35 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T05:42:39+01:00",
+ "generatedAt": "2026-12-12T05:37:48+01:00",
  "deals": [
+  {
+   "id": "brew-age-eierbaer-billaplus-075-kw50",
+   "brand": "Brew Age",
+   "product": "Eierbär IPA",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.75,
+   "price": 3.99,
+   "regular": 5.49,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/billa-plus/bier"
+  },
   {
    "id": "egger-billa-05-kw50",
    "brand": "Egger",
@@ -583,6 +611,35 @@
    "url": "https://www.marktguru.at/rc/billa/bier"
   },
   {
+   "id": "puntigamer-interspar-033-kw50",
+   "brand": "Puntigamer",
+   "product": "Das Bierige Bier",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Interspar",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.71,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "container": "Einweg",
+   "url": "https://www.marktguru.at/rc/interspar/bier"
+  },
+  {
    "id": "puntigamer-lidl-20-kw50",
    "brand": "Puntigamer",
    "product": "Das Bierige Bier",
@@ -1061,7 +1118,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Laut BILLA-Aktionsseite am 11.12. weiterhin Rabatt-Gutscheine (max. 4 pro Einkauf); Höhe und Gültigkeitszeitraum dort nicht angegeben – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "note": "Laut BILLA-Aktionsseite am 12.12. weiterhin Rabatt-Gutscheine (max. 4 pro Einkauf); Höhe und Gültigkeitszeitraum dort nicht angegeben – aktuelles Flugblatt bzw. jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -1084,7 +1141,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 11.12.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 12.12.).",
    "states": [
     "W",
     "NOE",
@@ -1100,7 +1157,7 @@
   }
  ],
  "meta": {
-  "label": "11. Dezember 2026",
+  "label": "12. Dezember 2026",
   "week": "KW 50 · Flugblätter 26.11.–02.01.",
   "sources": [
    {
