@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T05:37:48+01:00",
+ "generatedAt": "2026-12-13T05:37:56+01:00",
  "deals": [
   {
    "id": "brew-age-eierbaer-billaplus-075-kw50",
@@ -204,6 +204,34 @@
    "url": "https://www.marktguru.at/rc/billa-plus/bier"
   },
   {
+   "id": "goesser-bock-lidl-05-kw51",
+   "brand": "Gösser",
+   "product": "Gösser Bock",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "Lidl",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "regular": 0.99,
+   "validFrom": "2026-12-16",
+   "validTo": "2026-12-19",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/lidl/bier"
+  },
+  {
    "id": "goesser-hofer-20-kw49",
    "brand": "Gösser",
    "product": "Gösser Märzen Kiste 20 × 0,5 l",
@@ -265,21 +293,21 @@
    "url": "https://www.marktguru.at/rc/billa-plus/bier"
   },
   {
-   "id": "goesser-penny-05-kw50",
+   "id": "goesser-radler-lidl-033-kw51",
    "brand": "Gösser",
-   "product": "Gösser Märzen oder Naturradler 0,5 l",
+   "product": "Gösser Naturradler Zitrone oder NaturGold alkoholfrei",
    "types": [
-    "Märzen",
-    "Radler"
+    "Radler",
+    "Alkoholfrei"
    ],
-   "retailer": "Penny",
+   "retailer": "Lidl",
    "format": "Einzel",
    "units": 1,
-   "volumeL": 0.5,
-   "price": 0.69,
-   "regular": 1.49,
-   "validFrom": "2026-12-10",
-   "validTo": "2026-12-12",
+   "volumeL": 0.33,
+   "price": 0.64,
+   "regular": 1.29,
+   "validFrom": "2026-12-16",
+   "validTo": "2026-12-19",
    "states": [
     "W",
     "NOE",
@@ -291,7 +319,7 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/b/goesser"
+   "url": "https://www.marktguru.at/rc/lidl/bier"
   },
   {
    "id": "goesser-spar-05-kw50",
@@ -525,6 +553,68 @@
    "url": "https://www.marktguru.at/c/bier"
   },
   {
+   "id": "ottakringer-adeg-05-kw50",
+   "brand": "Ottakringer",
+   "product": "Ottakringer Helles oder Lager",
+   "types": [
+    "Helles",
+    "Lager"
+   ],
+   "retailer": "ADEG",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.72,
+   "regular": 1.44,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "Nur in teilnehmenden ADEG Aktiv Märkten; Bundesländer im Flugblatt nicht angegeben – Angebot in deinem Markt prüfen",
+   "url": "https://www.marktguru.at/b/ottakringer"
+  },
+  {
+   "id": "ottakringer-billa-05-kw50",
+   "brand": "Ottakringer",
+   "product": "Ottakringer Helles",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "BILLA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.69,
+   "regular": 1.39,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "url": "https://www.marktguru.at/b/ottakringer"
+  },
+  {
    "id": "ottakringer-hofer-05-kw51",
    "brand": "Ottakringer",
    "product": "Ottakringer Kühles Blondes Märzen 0,5 l",
@@ -638,35 +728,6 @@
    "pack": "Flasche",
    "container": "Einweg",
    "url": "https://www.marktguru.at/rc/interspar/bier"
-  },
-  {
-   "id": "puntigamer-lidl-20-kw50",
-   "brand": "Puntigamer",
-   "product": "Das Bierige Bier",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Lidl",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 14.0,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-12",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "condition": "mit Lidl Plus App 13,60 €",
-   "url": "https://www.marktguru.at/rc/lidl/bier"
   },
   {
    "id": "puntigamer-penny-033-kw50",
@@ -817,69 +878,9 @@
    ]
   },
   {
-   "id": "stiegl-hofer-033-kw51",
-   "brand": "Stiegl",
-   "product": "Stiegl Goldbräu 0,33 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Hofer",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.33,
-   "price": 0.64,
-   "regular": 1.29,
-   "validFrom": "2026-12-11",
-   "validTo": "2026-12-12",
-   "url": "https://www.marktguru.at/b/stiegl",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
-  },
-  {
-   "id": "stiegl-hofer-05-kw51",
-   "brand": "Stiegl",
-   "product": "Stiegl Goldbräu 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Hofer",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.79,
-   "validFrom": "2026-12-11",
-   "validTo": "2026-12-12",
-   "container": "Einweg",
-   "url": "https://www.marktguru.at/b/stiegl",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Dose",
-   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
-  },
-  {
    "id": "stiegl-hofer-20-kw51",
    "brand": "Stiegl",
-   "product": "Stiegl Goldbräu 20 × 0,5 l",
+   "product": "Stiegl Goldbräu",
    "types": [
     "Märzen"
    ],
@@ -887,12 +888,9 @@
    "format": "Kiste",
    "units": 20,
    "volumeL": 0.5,
-   "price": 14.4,
-   "validFrom": "2026-12-10",
-   "validTo": "2026-12-12",
-   "pack": "Flasche",
-   "url": "https://www.marktguru.at/b/stiegl",
-   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen",
+   "price": 13.8,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-17",
    "states": [
     "W",
     "NOE",
@@ -903,7 +901,40 @@
     "K",
     "T",
     "V"
-   ]
+   ],
+   "condition": "Kiste 20 x 0,5 l",
+   "pack": "Flasche",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen",
+   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "stiegl-lidl-05-kw51",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu oder Hell",
+   "types": [
+    "Märzen",
+    "Helles"
+   ],
+   "retailer": "Lidl",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "regular": 1.59,
+   "validFrom": "2026-12-16",
+   "validTo": "2026-12-19",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/lidl/bier"
   },
   {
    "id": "stiegl-spar-05-kw49",
@@ -1047,65 +1078,6 @@
    "note": "Aktion im Hofer-Flugblatt 10.–17.12. verlängert",
    "url": "https://www.marktguru.at/b/zipfer",
    "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
-  },
-  {
-   "id": "zipfer-lidl-20-kw50",
-   "brand": "Zipfer",
-   "product": "Zipfer Märzen",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Lidl",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 13.8,
-   "regular": 25.8,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-12",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "note": "Mit Lidl Plus App 12,80 €",
-   "url": "https://www.marktguru.at/b/zipfer"
-  },
-  {
-   "id": "zwettler-stiftsbraeu-penny-20-kw50",
-   "brand": "Zwettler",
-   "product": "Zwettler Stiftsbräu Kiste 20 × 0,5 l",
-   "types": [
-    "Spezial"
-   ],
-   "retailer": "Penny",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 9.8,
-   "validFrom": "2026-12-09",
-   "validTo": "2026-12-12",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "note": "Preis exkl. Pfand",
-   "url": "https://www.marktguru.at/b/zwettler"
   }
  ],
  "promos": [
@@ -1118,7 +1090,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Laut BILLA-Aktionsseite am 12.12. weiterhin Rabatt-Gutscheine (max. 4 pro Einkauf); Höhe und Gültigkeitszeitraum dort nicht angegeben – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "note": "Laut BILLA-Aktionsseite am 13.12. weiterhin Rabatt-Gutscheine (max. 4 pro Einkauf); Höhe und Gültigkeitszeitraum dort nicht angegeben – aktuelles Flugblatt bzw. jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -1141,7 +1113,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 12.12.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 13.12.).",
    "states": [
     "W",
     "NOE",
@@ -1157,7 +1129,7 @@
   }
  ],
  "meta": {
-  "label": "12. Dezember 2026",
+  "label": "13. Dezember 2026",
   "week": "KW 50 · Flugblätter 26.11.–02.01.",
   "sources": [
    {
