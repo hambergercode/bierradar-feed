@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-13T05:37:56+01:00",
+ "generatedAt": "2026-12-14T05:36:14+01:00",
  "deals": [
   {
    "id": "brew-age-eierbaer-billaplus-075-kw50",
@@ -262,6 +262,35 @@
    "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
+   "id": "goesser-lidl-20-kw52",
+   "brand": "Gösser",
+   "product": "Gösser Märzen",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Lidl",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.4,
+   "validFrom": "2026-12-20",
+   "validTo": "2026-12-22",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Mit Lidl Plus 13,60 €",
+   "url": "https://www.marktguru.at/rc/lidl/bier"
+  },
+  {
    "id": "goesser-naturgold-billaplus-033-kw50",
    "brand": "Gösser",
    "product": "Naturgold Alkoholfrei oder Naturradler (div. Sorten)",
@@ -291,6 +320,35 @@
    "pack": "Flasche",
    "container": "Flasche",
    "url": "https://www.marktguru.at/rc/billa-plus/bier"
+  },
+  {
+   "id": "goesser-penny-20-kw51",
+   "brand": "Gösser",
+   "product": "Gösser Märzen",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-16",
+   "validTo": "2026-12-19",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Preis exkl. Pfand",
+   "url": "https://www.marktguru.at/rc/penny/bier"
   },
   {
    "id": "goesser-radler-lidl-033-kw51",
@@ -787,6 +845,34 @@
    "url": "https://www.marktguru.at/b/schwechater"
   },
   {
+   "id": "schwechater-penny-05-kw51",
+   "brand": "Schwechater",
+   "product": "Schwechater Bier",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.49,
+   "regular": 1.38,
+   "validFrom": "2026-12-16",
+   "validTo": "2026-12-23",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/b/schwechater"
+  },
+  {
    "id": "schwechater-penny-20-kw50",
    "brand": "Schwechater",
    "product": "Schwechater Bier Kiste 20 × 0,5 l",
@@ -937,6 +1023,34 @@
    "url": "https://www.marktguru.at/rc/lidl/bier"
   },
   {
+   "id": "stiegl-penny-033-kw51",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.99,
+   "regular": 1.29,
+   "validFrom": "2026-12-16",
+   "validTo": "2026-12-23",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/penny/bier"
+  },
+  {
    "id": "stiegl-spar-05-kw49",
    "brand": "Stiegl",
    "product": "Stiegl Goldbräu, Hell oder 0,0 % alkoholfrei 0,5 l",
@@ -1078,6 +1192,63 @@
    "note": "Aktion im Hofer-Flugblatt 10.–17.12. verlängert",
    "url": "https://www.marktguru.at/b/zipfer",
    "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "zipfer-penny-033-kw51",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.62,
+   "regular": 1.25,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-19",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/b/zipfer"
+  },
+  {
+   "id": "zipfer-urtyp-billa-20-kw50",
+   "brand": "Zipfer",
+   "product": "Zipfer Urtyp",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 15.8,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "auch im 6er-Träger erhältlich",
+   "url": "https://www.marktguru.at/b/zipfer"
   }
  ],
  "promos": [
@@ -1090,7 +1261,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Laut BILLA-Aktionsseite am 13.12. weiterhin Rabatt-Gutscheine (max. 4 pro Einkauf); Höhe und Gültigkeitszeitraum dort nicht angegeben – aktuelles Flugblatt bzw. jö äpp prüfen.",
+   "note": "Laut BILLA-Aktionsseite am 14.12. weiterhin Rabatt-Gutscheine (max. 4 pro Einkauf und Aktionszeitraum, aktuell 10.–16.12.); ob ein Gutschein für Bier gilt, im aktuellen Flugblatt bzw. der jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -1113,7 +1284,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 13.12.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 14.12.).",
    "states": [
     "W",
     "NOE",
@@ -1129,8 +1300,8 @@
   }
  ],
  "meta": {
-  "label": "13. Dezember 2026",
-  "week": "KW 50 · Flugblätter 26.11.–02.01.",
+  "label": "14. Dezember 2026",
+  "week": "KW 51 · Flugblätter 26.11.–02.01.",
   "sources": [
    {
     "name": "marktguru.at",
