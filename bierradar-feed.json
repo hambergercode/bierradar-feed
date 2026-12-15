@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-14T05:36:14+01:00",
+ "generatedAt": "2026-12-15T05:37:57+01:00",
  "deals": [
   {
    "id": "brew-age-eierbaer-billaplus-075-kw50",
@@ -813,7 +813,10 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/rc/penny/bier"
+   "url": "https://www.penny.at/produkte/puntigamer-78432372",
+   "pack": "Flasche",
+   "container": "Flasche",
+   "retailerUrl": "https://www.marktguru.at/rc/penny/bier"
   },
   {
    "id": "schwechater-interspar-20-kw49",
@@ -900,7 +903,8 @@
    ],
    "pack": "Flasche",
    "note": "Preis exkl. Pfand",
-   "url": "https://www.marktguru.at/rc/penny/bier"
+   "url": "https://www.penny.at/produkte/bier-78475139",
+   "retailerUrl": "https://www.marktguru.at/rc/penny/bier"
   },
   {
    "id": "schwechater-spar-05-kw48",
@@ -962,6 +966,69 @@
     "T",
     "V"
    ]
+  },
+  {
+   "id": "stiegl-billa-05-kw50",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu 0,5 l Dose (ausgewählte Sorten)",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "regular": 1.59,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "auch bei BILLA PLUS",
+   "url": "https://www.marktguru.at/b/stiegl",
+   "retailerUrl": "https://www.marktguru.at/rc/billa/bier"
+  },
+  {
+   "id": "stiegl-billa-20-kw50",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu Hell",
+   "types": [
+    "Märzen",
+    "Helles"
+   ],
+   "retailer": "BILLA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-09",
+   "validTo": "2026-12-16",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "auch bei BILLA PLUS",
+   "url": "https://www.marktguru.at/b/stiegl",
+   "retailerUrl": "https://www.marktguru.at/rc/billa/bier"
   },
   {
    "id": "stiegl-hofer-20-kw51",
@@ -1161,7 +1228,9 @@
    ],
    "pack": "Flasche",
    "container": "Flasche",
-   "url": "https://www.marktguru.at/rc/penny/bier"
+   "url": "https://www.penny.at/produkte/bier-78669787",
+   "retailerUrl": "https://www.marktguru.at/rc/penny/bier",
+   "condition": "ab 12 Flaschen"
   },
   {
    "id": "zipfer-hofer-20-kw49",
@@ -1261,7 +1330,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Laut BILLA-Aktionsseite am 14.12. weiterhin Rabatt-Gutscheine (max. 4 pro Einkauf und Aktionszeitraum, aktuell 10.–16.12.); ob ein Gutschein für Bier gilt, im aktuellen Flugblatt bzw. der jö äpp prüfen.",
+   "note": "Laut BILLA-Aktionsseite am 15.12. weiterhin Rabatt-Gutscheine (max. 4 pro Einkauf und Aktionszeitraum, aktuell 10.–16.12.); Prozentsatz und ob ein Gutschein für Bier gilt, im aktuellen Flugblatt bzw. der jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -1284,7 +1353,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 14.12.).",
+   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 15.12.).",
    "states": [
     "W",
     "NOE",
@@ -1300,7 +1369,7 @@
   }
  ],
  "meta": {
-  "label": "14. Dezember 2026",
+  "label": "15. Dezember 2026",
   "week": "KW 51 · Flugblätter 26.11.–02.01.",
   "sources": [
    {
