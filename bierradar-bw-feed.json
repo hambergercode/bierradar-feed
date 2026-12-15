@@ -1,8 +1,32 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-14T05:46:49+01:00",
+ "generatedAt": "2026-12-15T05:47:55+01:00",
  "deals": [
+  {
+   "brand": "Augustiner",
+   "format": "Kiste",
+   "note": "Preis aus dem EDEKA-Prospekt (meinprospekt/kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 16.99,
+   "product": "Augustiner Lagerbier Hell",
+   "regular": 18.99,
+   "retailer": "EDEKA",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "augustiner-hell-edeka-20-kw51"
+  },
   {
    "brand": "Beck's",
    "format": "Kiste",
@@ -29,6 +53,216 @@
    "id": "becks-netto-20-kw51"
   },
   {
+   "brand": "Bitburger",
+   "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt (kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 8.99,
+   "product": "Bitburger Stubbi",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.33,
+   "id": "bitburger-stubbi-rewe-20-kw51"
+  },
+  {
+   "brand": "Allgäuer Büble",
+   "format": "Kiste",
+   "note": "Preis laut kaufDA Weingarten KW 51; Gebinde aus Literpreis abgeleitet",
+   "price": 13.99,
+   "product": "Büble Edelbräu",
+   "retailer": "Penny",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "bueble-edelbraeu-penny-20-kw51"
+  },
+  {
+   "brand": "Flensburger",
+   "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt (kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 12.49,
+   "product": "Flensburger Pilsener",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.33,
+   "id": "flensburger-pils-rewe-20-kw51"
+  },
+  {
+   "brand": "Hacker-Pschorr",
+   "format": "Kiste",
+   "note": "Preis aus dem EDEKA-Prospekt (meinprospekt/kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 12.99,
+   "product": "Hacker-Pschorr Münchner Hell",
+   "regular": 20.49,
+   "retailer": "EDEKA",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "hacker-pschorr-hell-edeka-20-kw51"
+  },
+  {
+   "brand": "Hacker-Pschorr",
+   "format": "Kiste",
+   "note": "Preis aus dem EDEKA-Prospekt (meinprospekt/kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 12.99,
+   "product": "Hacker-Pschorr Hefe Weiße",
+   "retailer": "Marktkauf",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Weizen"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "hacker-pschorr-weisse-marktkauf-20-kw51"
+  },
+  {
+   "brand": "Heineken",
+   "format": "Kiste",
+   "note": "Preis laut kaufDA/meinprospekt-Prospekt KW 51; Gebinde aus Literpreis abgeleitet; 20,99 € UVP",
+   "price": 14.99,
+   "product": "Heineken Premium Beer",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Lager"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Ulm/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.4,
+   "id": "heineken-premium-netto-20-kw51"
+  },
+  {
+   "brand": "Hofbräuhaus",
+   "format": "Kiste",
+   "note": "Preis aus dem EDEKA-Prospekt (meinprospekt/kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 14.99,
+   "product": "Hofbräuhaus Helles Vollbier",
+   "retailer": "EDEKA",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "hofbraeuhaus-helles-edeka-20-kw51"
+  },
+  {
+   "brand": "Jever",
+   "format": "Kiste",
+   "note": "Preis aus dem EDEKA-Prospekt (meinprospekt/kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 10.99,
+   "product": "Jever Pilsener",
+   "regular": 18.49,
+   "retailer": "EDEKA",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "jever-pilsener-edeka-20-kw51"
+  },
+  {
+   "brand": "König Ludwig",
+   "format": "Kiste",
+   "note": "Preis aus dem EDEKA-Prospekt (meinprospekt/kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 13.5,
+   "product": "König Ludwig Dunkel",
+   "regular": 19.99,
+   "retailer": "EDEKA",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Dunkel"
+   ],
+   "units": 20,
+   "url": "https://www.meinprospekt.de/angebote/bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "koenig-ludwig-dunkel-edeka-20-kw51"
+  },
+  {
    "brand": "Krombacher",
    "format": "Kiste",
    "note": "Prospekt KW 51 (14.–19.12.); Zeitraum laut discounto-Wochenseite",
@@ -52,6 +286,169 @@
    "validTo": "2026-12-19",
    "volumeL": 0.5,
    "id": "krombacher-netto-20-kw51"
+  },
+  {
+   "brand": "Krombacher",
+   "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt (kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 9.99,
+   "product": "Krombacher Pils",
+   "regular": 17.99,
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "krombacher-pils-rewe-20-kw51"
+  },
+  {
+   "brand": "Mönchshof",
+   "format": "Kiste",
+   "note": "Preis laut kaufDA/meinprospekt-Prospekt KW 51; Gebinde aus Literpreis abgeleitet; 15,99 € UVP",
+   "price": 11.99,
+   "product": "Mönchshof Pils",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Ulm/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.33,
+   "id": "moenchshof-pils-netto-20-kw51"
+  },
+  {
+   "brand": "Paulaner",
+   "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt (kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 13.99,
+   "product": "Paulaner Weißbier",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Weizen"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "paulaner-weissbier-rewe-20-kw51"
+  },
+  {
+   "brand": "Rothaus",
+   "format": "Kiste",
+   "note": "Preis laut kaufDA/meinprospekt-Prospekt KW 51; Gebinde aus Literpreis abgeleitet",
+   "price": 13.99,
+   "product": "Rothaus Pils",
+   "regular": 18.49,
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Ulm/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "rothaus-pils-netto-20-kw51"
+  },
+  {
+   "brand": "Spaten",
+   "format": "Kiste",
+   "note": "Preis laut kaufDA/meinprospekt-Prospekt KW 51; Gebinde aus Literpreis abgeleitet; 18,99 € UVP",
+   "price": 14.99,
+   "product": "Spaten Münchner Hell",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Ulm/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.5,
+   "id": "spaten-hell-netto-20-kw51"
+  },
+  {
+   "brand": "Veltins",
+   "format": "Kiste",
+   "note": "Preis aus dem REWE-Prospekt (kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
+   "price": 13.99,
+   "product": "Veltins Helles Pülleken",
+   "retailer": "REWE",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 24,
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.33,
+   "id": "veltins-helles-puelleken-rewe-24-kw51"
+  },
+  {
+   "brand": "Wulle",
+   "format": "Kiste",
+   "note": "Preis laut kaufDA/meinprospekt-Prospekt KW 51; Gebinde aus Literpreis abgeleitet; 'ab'-Preis; 17,29 € UVP",
+   "price": 12.99,
+   "product": "Wulle Vollbier Hell",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "types": [
+    "Helles"
+   ],
+   "units": 20,
+   "url": "https://www.kaufda.de/Ulm/Angebote/Bier",
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "volumeL": 0.33,
+   "id": "wulle-hell-netto-20-kw51"
   }
  ],
  "promos": [
@@ -76,15 +473,19 @@
  "meta": {
   "active": true,
   "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "14. Dezember 2026",
+  "label": "15. Dezember 2026",
   "sources": [
-   {
-    "name": "discounto.de",
-    "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
-   },
    {
     "name": "meinprospekt.de",
     "url": "https://www.meinprospekt.de/angebote/bier"
+   },
+   {
+    "name": "kaufDA Weingarten",
+    "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier"
+   },
+   {
+    "name": "kaufDA Ulm",
+    "url": "https://www.kaufda.de/Ulm/Angebote/Bier"
    }
   ],
   "week": "KW 51 · Prospekte 14.12.–19.12."
