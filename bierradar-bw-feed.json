@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-16T05:46:22+01:00",
+ "generatedAt": "2026-12-16T19:24:08+01:00",
  "deals": [
   {
    "brand": "Augustiner",
@@ -471,10 +471,13 @@
   }
  ],
  "meta": {
-  "active": true,
-  "activeChangedAt": "2026-11-28T10:42:57.097Z",
-  "label": "15. Dezember 2026",
+  "label": "16. Dezember 2026",
+  "week": "KW 51 · Prospekte 14.12.–19.12.",
   "sources": [
+   {
+    "name": "kaufDA Heidelberg",
+    "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
+   },
    {
     "name": "meinprospekt.de",
     "url": "https://www.meinprospekt.de/angebote/bier"
@@ -488,6 +491,7 @@
     "url": "https://www.kaufda.de/Ulm/Angebote/Bier"
    }
   ],
-  "week": "KW 51 · Prospekte 14.12.–19.12."
+  "active": true,
+  "activeChangedAt": "2026-11-28T10:42:57.097Z"
  }
 }
