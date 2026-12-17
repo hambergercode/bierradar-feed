@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-16T19:24:08+01:00",
+ "generatedAt": "2026-12-17T05:38:55+01:00",
  "deals": [
   {
    "brand": "Augustiner",
@@ -122,6 +122,31 @@
    "id": "flensburger-pils-rewe-20-kw51"
   },
   {
+   "id": "franziskaner-kaufland-20-kw51",
+   "brand": "Franziskaner",
+   "product": "Franziskaner Premium-Weißbier 20 × 0,5 l",
+   "types": [
+    "Weizen"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.99,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.discounto.de/Angebot/FRANZISKANER-Premium-Weissbier-Ka-20-x-0-5-l-Fl-10197611/",
+   "regular": 21.49,
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 51; Preise regional unterschiedlich"
+  },
+  {
    "brand": "Hacker-Pschorr",
    "format": "Kiste",
    "note": "Preis aus dem EDEKA-Prospekt (meinprospekt/kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
@@ -213,6 +238,31 @@
    "validTo": "2026-12-19",
    "volumeL": 0.5,
    "id": "hofbraeuhaus-helles-edeka-20-kw51"
+  },
+  {
+   "id": "jever-kaufland-20-kw51",
+   "brand": "Jever",
+   "product": "Jever Pilsener 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.99,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.discounto.de/Angebot/Jever-Pilsener-20-x-0-5-Liter-Kasten-9914846/",
+   "regular": 18.49,
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 51; Preise regional unterschiedlich"
   },
   {
    "brand": "Jever",
@@ -335,6 +385,31 @@
    "id": "moenchshof-pils-netto-20-kw51"
   },
   {
+   "id": "paulaner-weissbier-kaufland-20-kw51",
+   "brand": "Paulaner",
+   "product": "Paulaner Hefe-Weißbier 20 × 0,5 l",
+   "types": [
+    "Weizen"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-19",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.discounto.de/Angebot/PAULANER-Hefe-Weissbier-Kasten-20-x-0-5-l-Flasche-9900835/",
+   "regular": 20.49,
+   "pack": "Flasche",
+   "note": "Mit Kaufland Card XTRA 13,99 €. Kaufland-Prospekt KW 51; Preise regional unterschiedlich"
+  },
+  {
    "brand": "Paulaner",
    "format": "Kiste",
    "note": "Preis aus dem REWE-Prospekt (kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
@@ -356,6 +431,31 @@
    "validTo": "2026-12-19",
    "volumeL": 0.5,
    "id": "paulaner-weissbier-rewe-20-kw51"
+  },
+  {
+   "id": "radeberger-kaufland-20-kw51",
+   "brand": "Radeberger",
+   "product": "Radeberger Pilsner 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.99,
+   "validFrom": "2026-12-14",
+   "validTo": "2026-12-19",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.discounto.de/Angebot/Radeberger-Pilsner-20-x-0-5-Liter-9914333/",
+   "regular": 17.49,
+   "pack": "Flasche",
+   "note": "Mit Kaufland Card XTRA 9,99 €. Kaufland-Prospekt KW 51; Preise regional unterschiedlich"
   },
   {
    "brand": "Rothaus",
@@ -403,6 +503,30 @@
    "validTo": "2026-12-19",
    "volumeL": 0.5,
    "id": "spaten-hell-netto-20-kw51"
+  },
+  {
+   "id": "stuttgarter-hofbraeu-kaufland-20-kw51",
+   "brand": "Stuttgarter Hofbräu",
+   "product": "Stuttgarter Hofbräu Pilsner 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.99,
+   "validTo": "2026-12-19",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.discounto.de/Angebot/STUTTGARTER-HOFBRAeU-Pilsner-Ka-20-x-0-5-l-Fl-10200250/",
+   "regular": 15.79,
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 51; Preise regional unterschiedlich"
   },
   {
    "brand": "Veltins",
@@ -471,24 +595,20 @@
   }
  ],
  "meta": {
-  "label": "16. Dezember 2026",
+  "label": "17. Dezember 2026",
   "week": "KW 51 · Prospekte 14.12.–19.12.",
   "sources": [
+   {
+    "name": "discounto.de",
+    "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
+   },
    {
     "name": "kaufDA Heidelberg",
     "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
    },
    {
-    "name": "meinprospekt.de",
-    "url": "https://www.meinprospekt.de/angebote/bier"
-   },
-   {
-    "name": "kaufDA Weingarten",
-    "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier"
-   },
-   {
-    "name": "kaufDA Ulm",
-    "url": "https://www.kaufda.de/Ulm/Angebote/Bier"
+    "name": "meinprospekt.de Heidelberg",
+    "url": "https://www.meinprospekt.de/heidelberg/angebote/bier"
    }
   ],
   "active": true,
