@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-17T05:38:55+01:00",
+ "generatedAt": "2026-12-18T05:46:56+01:00",
  "deals": [
   {
    "brand": "Augustiner",
@@ -99,6 +99,58 @@
    "id": "bueble-edelbraeu-penny-20-kw51"
   },
   {
+   "id": "bueble-netto-20-kw52",
+   "brand": "Allgäuer Büble",
+   "product": "Allgäuer Büble Edelbräu oder Bayrisch Hell (Bügelflasche)",
+   "types": [
+    "Export",
+    "Helles"
+   ],
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.99,
+   "note": "Mit der Netto-Plus-App 12,99 €. Netto-Prospekt KW 52 (21.–24.12.); gelesene Ausgabe ist überregional – Angebot in deiner BW-Filiale prüfen",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
+   "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/",
+   "format": "Kiste",
+   "pack": "Flasche"
+  },
+  {
+   "id": "corona-netto-20-kw52",
+   "brand": "Corona",
+   "product": "Corona Extra oder Cero 20 × 0,355 l",
+   "types": [
+    "Lager",
+    "Alkoholfrei"
+   ],
+   "units": 20,
+   "volumeL": 0.355,
+   "price": 15.99,
+   "note": "Netto-Prospekt KW 52 (21.–24.12.); gelesene Ausgabe ist überregional – Angebot in deiner BW-Filiale prüfen",
+   "url": "https://www.discounto.de/Angebot/Corona-Extra-Kasten-20x335ml-Flaschen-9874771/",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
+   "format": "Kiste",
+   "pack": "Flasche"
+  },
+  {
    "brand": "Flensburger",
    "format": "Kiste",
    "note": "Preis aus dem REWE-Prospekt (kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
@@ -194,6 +246,32 @@
    "id": "hacker-pschorr-weisse-marktkauf-20-kw51"
   },
   {
+   "id": "hasseroeder-netto-20-kw52",
+   "brand": "Hasseröder",
+   "product": "Hasseröder Premium Pils",
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 8.49,
+   "regular": 17.99,
+   "note": "Mit der Netto-Plus-App 7,49 €. Netto-Prospekt KW 52 (21.–24.12.); gelesene Ausgabe ist überregional – Angebot in deiner BW-Filiale prüfen",
+   "url": "https://www.discounto.de/Angebot/Hasseroeder-Premium-Pils-20-x-0-5-Liter-im-Kasten-9914376/",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
+   "format": "Kiste",
+   "pack": "Flasche"
+  },
+  {
    "brand": "Heineken",
    "format": "Kiste",
    "note": "Preis laut kaufDA/meinprospekt-Prospekt KW 51; Gebinde aus Literpreis abgeleitet; 20,99 € UVP",
@@ -263,6 +341,32 @@
    "regular": 18.49,
    "pack": "Flasche",
    "note": "Kaufland-Prospekt KW 51; Preise regional unterschiedlich"
+  },
+  {
+   "id": "jever-netto-20-kw52",
+   "brand": "Jever",
+   "product": "Jever Pilsener oder Fun Alkoholfrei",
+   "types": [
+    "Pils",
+    "Alkoholfrei"
+   ],
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.99,
+   "note": "Netto-Prospekt KW 52 (21.–24.12.); gelesene Ausgabe ist überregional – Angebot in deiner BW-Filiale prüfen",
+   "url": "https://www.discounto.de/Angebot/Jever-Pilsener-20-x-0-5-Liter-Kasten-9914846/",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
+   "format": "Kiste",
+   "pack": "Flasche"
   },
   {
    "brand": "Jever",
@@ -529,6 +633,32 @@
    "note": "Kaufland-Prospekt KW 51; Preise regional unterschiedlich"
   },
   {
+   "id": "tyskie-netto-20-kw52",
+   "brand": "Tyskie",
+   "product": "Tyskie Pils",
+   "types": [
+    "Pils"
+   ],
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.99,
+   "regular": 18.99,
+   "note": "Netto-Prospekt KW 52 (21.–24.12.); gelesene Ausgabe ist überregional – Angebot in deiner BW-Filiale prüfen",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
+   "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/",
+   "format": "Kiste",
+   "pack": "Flasche"
+  },
+  {
    "brand": "Veltins",
    "format": "Kiste",
    "note": "Preis aus dem REWE-Prospekt (kaufDA Weingarten); regional unterschiedlich; Gebinde aus Literpreis abgeleitet",
@@ -550,6 +680,33 @@
    "validTo": "2026-12-19",
    "volumeL": 0.33,
    "id": "veltins-helles-puelleken-rewe-24-kw51"
+  },
+  {
+   "id": "warsteiner-netto-40-kw52",
+   "brand": "Warsteiner",
+   "product": "Warsteiner Premium Pilsener, 2 Kästen à 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "units": 40,
+   "volumeL": 0.5,
+   "price": 19.98,
+   "regular": 35.98,
+   "condition": "nur beim Kauf von 2 Kästen (je 9,99 €)",
+   "note": "Mit der Netto-Plus-App 17,98 € für 2 Kästen. Netto-Prospekt KW 52 (21.–24.12.); gelesene Ausgabe ist überregional – Angebot in deiner BW-Filiale prüfen",
+   "retailer": "Netto Marken-Discount",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
+   "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/",
+   "format": "Kiste",
+   "pack": "Flasche"
   },
   {
    "brand": "Wulle",
@@ -595,20 +752,16 @@
   }
  ],
  "meta": {
-  "label": "17. Dezember 2026",
-  "week": "KW 51 · Prospekte 14.12.–19.12.",
+  "label": "18. Dezember 2026",
+  "week": "KW 51 · Prospekte 14.12.–19.12. · KW 52 ab 21.12.",
   "sources": [
    {
-    "name": "discounto.de",
+    "name": "discounto.de Netto nächste Woche",
+    "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/"
+   },
+   {
+    "name": "discounto.de Bier",
     "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
-   },
-   {
-    "name": "kaufDA Heidelberg",
-    "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
-   },
-   {
-    "name": "meinprospekt.de Heidelberg",
-    "url": "https://www.meinprospekt.de/heidelberg/angebote/bier"
    }
   ],
   "active": true,

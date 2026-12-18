@@ -1,7 +1,38 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-17T05:38:55+01:00",
+ "generatedAt": "2026-12-18T05:46:56+01:00",
  "deals": [
+  {
+   "id": "corona-billaplus-0355-kw51",
+   "brand": "Corona",
+   "product": "Corona Extra oder Cero 0,0 % 0,355 l",
+   "types": [
+    "Lager",
+    "Alkoholfrei"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.355,
+   "price": 1.11,
+   "regular": 2.22,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "pack": "Flasche",
+   "container": "Flasche",
+   "url": "https://www.marktguru.at/b/corona",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ]
+  },
   {
    "id": "corona-interspar-0355-kw51",
    "brand": "Corona",
@@ -15,7 +46,7 @@
    "units": 1,
    "volumeL": 0.355,
    "price": 1.11,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -34,6 +65,64 @@
    "container": "Mehrweg"
   },
   {
+   "id": "egger-billa-05-kw51",
+   "brand": "Egger",
+   "product": "Egger Märzen, div. Sorten 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.59,
+   "regular": 1.19,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "url": "https://www.marktguru.at/b/egger",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ]
+  },
+  {
+   "id": "egger-billaplus-05-kw51",
+   "brand": "Egger",
+   "product": "Egger Märzen, div. Sorten 0,5 l Dose",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.59,
+   "regular": 1.19,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "pack": "Dose",
+   "container": "Dose",
+   "url": "https://www.marktguru.at/b/egger",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ]
+  },
+  {
    "id": "franziskaner-interspar-20-kw51",
    "brand": "Franziskaner",
    "product": "Franziskaner Weissbier Hell, Dunkel oder Alkoholfrei 20 × 0,5 l",
@@ -41,12 +130,12 @@
     "Weizen",
     "Alkoholfrei"
    ],
-   "retailer": "Interspar",
+   "retailer": "Eurospar / Interspar",
    "format": "Kiste",
    "units": 20,
    "volumeL": 0.5,
    "price": 16.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -64,6 +153,36 @@
    "pack": "Flasche"
   },
   {
+   "id": "goesser-billa-033-kw51",
+   "brand": "Gösser",
+   "product": "Gösser Märzen, Naturgold oder Naturradler 0,33 l Einweg",
+   "types": [
+    "Märzen",
+    "Alkoholfrei",
+    "Radler"
+   ],
+   "retailer": "BILLA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "container": "Einweg",
+   "url": "https://www.marktguru.at/b/goesser",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ]
+  },
+  {
    "id": "goesser-billa-20-kw51",
    "brand": "Gösser",
    "product": "Gösser Märzen 20 × 0,5 l",
@@ -75,7 +194,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 14.9,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -105,7 +224,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.74,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -134,7 +253,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 14.9,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -152,6 +271,33 @@
    "condition": "Kiste 20 x 0,5 l"
   },
   {
+   "id": "goesser-biostoff-billa-05-kw51",
+   "brand": "Gösser",
+   "product": "Gösser Bio Stoff 0,5 l",
+   "types": [
+    "Zwickl"
+   ],
+   "retailer": "BILLA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.84,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "url": "https://www.marktguru.at/rc/billa/bier",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ]
+  },
+  {
    "id": "goesser-bock-lidl-05-kw51",
    "brand": "Gösser",
    "product": "Gösser Bock",
@@ -164,7 +310,7 @@
    "volumeL": 0.5,
    "price": 0.79,
    "regular": 0.99,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-19",
    "states": [
     "W",
@@ -192,7 +338,7 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.64,
-   "validFrom": "2026-12-20",
+   "validFrom": "2026-12-21",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -208,36 +354,6 @@
    "url": "https://www.marktguru.at/rc/hofer/bier"
   },
   {
-   "id": "goesser-hofer-20-kw49",
-   "brand": "Gösser",
-   "product": "Gösser Märzen Kiste 20 × 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Hofer",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 13.8,
-   "validFrom": "2026-12-03",
-   "validTo": "2026-12-17",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "note": "Aktion im Hofer-Flugblatt 10.–17.12. verlängert",
-   "url": "https://www.marktguru.at/rc/hofer/bier",
-   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
-  },
-  {
    "id": "goesser-hofer-20-kw51",
    "brand": "Gösser",
    "product": "Gösser Märzen 20 × 0,5 l",
@@ -249,7 +365,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-17",
+   "validFrom": "2026-12-18",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -278,7 +394,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 14.4,
-   "validFrom": "2026-12-20",
+   "validFrom": "2026-12-21",
    "validTo": "2026-12-22",
    "states": [
     "W",
@@ -293,7 +409,36 @@
    ],
    "pack": "Flasche",
    "note": "Mit Lidl Plus 13,60 €",
-   "url": "https://www.marktguru.at/rc/lidl/bier"
+   "url": "https://www.lidl.at/p/goesser-bier-oder-radler/p66000439012",
+   "retailerUrl": "https://www.lidl.at/l/de/flugblatt/ab-donnerstag-17-12-flugblatt-nat/ar/0"
+  },
+  {
+   "id": "goesser-maerzen-lidl-033-kw51",
+   "brand": "Gösser",
+   "product": "Gösser Märzen 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Lidl",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "regular": 1.29,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-19",
+   "url": "https://www.lidl.at/p/goesser-bier-oder-radler/p11316829029",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ]
   },
   {
    "id": "goesser-naturgold-billa-05-kw51",
@@ -308,7 +453,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.74,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -326,8 +471,9 @@
   {
    "id": "goesser-naturgold-billaplus-033-kw51",
    "brand": "Gösser",
-   "product": "Gösser Naturgold oder Naturradler 0,33 l Einweg",
+   "product": "Gösser Märzen, Naturgold oder Naturradler 0,33 l Einweg",
    "types": [
+    "Märzen",
     "Alkoholfrei",
     "Radler"
    ],
@@ -336,7 +482,7 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.64,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -364,7 +510,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-19",
    "states": [
     "W",
@@ -395,7 +541,7 @@
    "volumeL": 0.33,
    "price": 0.64,
    "regular": 1.29,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-19",
    "states": [
     "W",
@@ -408,7 +554,37 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/rc/lidl/bier"
+   "url": "https://www.lidl.at/p/goesser-bier-oder-radler/p11316829029"
+  },
+  {
+   "id": "goesser-spar-033-kw51",
+   "brand": "Gösser",
+   "product": "Gösser Märzen, Naturradler oder Naturgold 0,33 l",
+   "types": [
+    "Märzen",
+    "Radler",
+    "Alkoholfrei"
+   ],
+   "retailer": "SPAR",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "regular": 1.29,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "url": "https://www.marktguru.at/rc/spar/bier",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ]
   },
   {
    "id": "goesser-spar-05-kw50",
@@ -450,7 +626,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 14.9,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -474,12 +650,12 @@
    "types": [
     "Lager"
    ],
-   "retailer": "Interspar",
+   "retailer": "Eurospar / Interspar",
    "format": "Einzel",
    "units": 1,
    "volumeL": 0.5,
    "price": 0.99,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -509,7 +685,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 15.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "K",
@@ -526,12 +702,12 @@
    "types": [
     "Pils"
    ],
-   "retailer": "SPAR",
+   "retailer": "SPAR / Eurospar",
    "format": "Einzel",
    "units": 1,
    "volumeL": 0.5,
    "price": 0.99,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -548,20 +724,44 @@
    "note": "Nicht in Vorarlberg erhältlich"
   },
   {
-   "id": "ottakringer-hofer-05-kw51",
-   "brand": "Ottakringer",
-   "product": "Ottakringer Kühles Blondes Märzen 0,5 l",
+   "id": "moretti-eurospar-05-kw51",
+   "brand": "Birra Moretti",
+   "product": "Birra Moretti 0,5 l",
    "types": [
-    "Märzen"
+    "Lager"
    ],
-   "retailer": "Hofer",
+   "retailer": "Eurospar",
    "format": "Einzel",
    "units": 1,
    "volumeL": 0.5,
-   "price": 0.59,
-   "validFrom": "2026-12-14",
-   "validTo": "2026-12-17",
-   "container": "Einweg",
+   "price": 0.99,
+   "regular": 1.59,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "url": "https://www.marktguru.at/rc/eurospar/bier",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ]
+  },
+  {
+   "id": "ottakringer-29-billa-6-kw51",
+   "brand": "Ottakringer",
+   "product": "Ottakringer 2,9 % 6 × 0,5 l",
+   "retailer": "BILLA",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.5,
+   "price": 5.34,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
    "url": "https://www.marktguru.at/b/ottakringer",
    "states": [
     "W",
@@ -573,9 +773,7 @@
     "K",
     "T",
     "V"
-   ],
-   "pack": "Dose",
-   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
+   ]
   },
   {
    "id": "puntigamer-billa-05-kw51",
@@ -589,7 +787,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.59,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -617,7 +815,7 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.69,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -647,7 +845,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.59,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -677,7 +875,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 14.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "NOE",
@@ -702,7 +900,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.77,
-   "validFrom": "2026-12-17",
+   "validFrom": "2026-12-18",
    "validTo": "2026-12-19",
    "states": [
     "W",
@@ -730,7 +928,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -760,7 +958,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.69,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -790,7 +988,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.69,
-   "validFrom": "2026-12-20",
+   "validFrom": "2026-12-21",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -818,7 +1016,7 @@
    "volumeL": 0.5,
    "price": 0.49,
    "regular": 1.38,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-23",
    "states": [
     "W",
@@ -845,7 +1043,7 @@
    "units": 1,
    "volumeL": 0.5,
    "price": 0.49,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -877,7 +1075,7 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.86,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -907,7 +1105,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -936,7 +1134,7 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.86,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -966,7 +1164,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -995,7 +1193,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-17",
+   "validFrom": "2026-12-18",
    "validTo": "2026-12-19",
    "states": [
     "W",
@@ -1027,7 +1225,7 @@
    "volumeL": 0.5,
    "price": 0.79,
    "regular": 1.59,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-19",
    "states": [
     "W",
@@ -1055,7 +1253,7 @@
    "volumeL": 0.33,
    "price": 0.99,
    "regular": 1.29,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-23",
    "states": [
     "W",
@@ -1078,12 +1276,12 @@
     "Märzen",
     "Helles"
    ],
-   "retailer": "SPAR",
+   "retailer": "SPAR / Eurospar",
    "format": "Kiste",
    "units": 20,
    "volumeL": 0.5,
    "price": 14.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -1112,7 +1310,7 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.64,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -1136,7 +1334,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -1160,7 +1358,7 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.64,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -1185,7 +1383,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -1209,7 +1407,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.4,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -1239,7 +1437,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.4,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -1249,36 +1447,6 @@
    "regular": 26.8,
    "pack": "Flasche",
    "note": "Nur gültig in Wien und Niederösterreich"
-  },
-  {
-   "id": "zipfer-hofer-20-kw49",
-   "brand": "Zipfer",
-   "product": "Zipfer Märzen Kiste 20 × 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Hofer",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 13.8,
-   "validFrom": "2026-12-03",
-   "validTo": "2026-12-17",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "note": "Aktion im Hofer-Flugblatt 10.–17.12. verlängert",
-   "url": "https://www.marktguru.at/b/zipfer",
-   "retailerUrl": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
    "id": "zipfer-hofer-20-kw51",
@@ -1292,7 +1460,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-17",
+   "validFrom": "2026-12-18",
    "validTo": "2026-12-24",
    "states": [
     "W",
@@ -1322,7 +1490,7 @@
    "volumeL": 0.33,
    "price": 0.62,
    "regular": 1.25,
-   "validFrom": "2026-12-17",
+   "validFrom": "2026-12-18",
    "validTo": "2026-12-19",
    "states": [
     "W",
@@ -1338,6 +1506,36 @@
    "url": "https://www.marktguru.at/b/zipfer"
   },
   {
+   "id": "zwettler-adeg-20-kw51",
+   "brand": "Zwettler",
+   "product": "Zwettler Export Lager 20 × 0,5 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "ADEG",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 16.8,
+   "regular": 24.2,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "pack": "Flasche",
+   "note": "ADEG Aktiv und ADEG Nahversorger; Region im Flugblatt nicht angegeben – Angebot in deiner Filiale prüfen",
+   "url": "https://www.marktguru.at/b/zwettler",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ]
+  },
+  {
    "id": "zwettler-spar-20-kw51",
    "brand": "Zwettler",
    "product": "Zwettler Export Lager 20 × 0,5 l",
@@ -1349,7 +1547,7 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 14.8,
-   "validFrom": "2026-12-16",
+   "validFrom": "2026-12-17",
    "validTo": "2027-01-02",
    "states": [
     "W",
@@ -1377,7 +1575,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Laut BILLA-Aktionsseite am 16.12. weiterhin Rabatt-Gutscheine (max. 4 pro Einkauf und Aktionszeitraum); Prozentsatz und ob ein Gutschein für Bier gilt, im aktuellen Flugblatt bzw. der jö äpp prüfen.",
+   "note": "25 %-Gutscheine laut Berichten seit Ende September als Coupons (max. 4 pro Einkauf, vom teuersten Produkt abgezogen, IMMER CLEVER PREISE ausgenommen); einen für Dezember datierten Gutschein und ob er für Bier gilt, haben wir nicht gefunden (geprüft 18.12.) – im Flugblatt bzw. der jö äpp prüfen.",
    "states": [
     "W",
     "NOE",
@@ -1416,8 +1614,8 @@
   }
  ],
  "meta": {
-  "label": "17. Dezember 2026",
-  "week": "KW 51 · Flugblätter 16.12.–02.01.",
+  "label": "18. Dezember 2026",
+  "week": "KW 51 · Flugblätter 17.12.–02.01.",
   "sources": [
    {
     "name": "marktguru.at",
@@ -1428,8 +1626,12 @@
     "url": "https://www.marktguru.at/rc/spar/bier"
    },
    {
-    "name": "marktguru.at BILLA PLUS",
-    "url": "https://www.marktguru.at/rc/billa-plus/bier"
+    "name": "marktguru.at BILLA",
+    "url": "https://www.marktguru.at/rc/billa/bier"
+   },
+   {
+    "name": "Lidl Flugblatt",
+    "url": "https://www.lidl.at/l/de/flugblatt/ab-donnerstag-17-12-flugblatt-nat/ar/0"
    }
   ]
  }
