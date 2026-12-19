@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-18T05:46:56+01:00",
+ "generatedAt": "2026-12-19T05:43:23+01:00",
  "deals": [
   {
    "brand": "Augustiner",
@@ -51,6 +51,32 @@
    "validTo": "2026-12-19",
    "volumeL": 0.5,
    "id": "becks-netto-20-kw51"
+  },
+  {
+   "id": "becks-penny-0568-kw52",
+   "brand": "Beck's",
+   "product": "Beck's Pils XXL-Dose 0,568 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.568,
+   "price": 0.79,
+   "regular": 1.14,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "Mit * gekennzeichnet (evtl. nicht in allen Märkten); gelesen in einer Nicht-BW-Ausgabe des Penny-Prospekts",
+   "url": "https://www.discounto.de/Angebot/Beck-s-Pils-in-der-XXL-0-568ml-Dose-9790040/"
   },
   {
    "brand": "Bitburger",
@@ -123,6 +149,32 @@
    "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/",
    "format": "Kiste",
    "pack": "Flasche"
+  },
+  {
+   "id": "carlsberg-elephant-penny-05-kw52",
+   "brand": "Carlsberg",
+   "product": "Carlsberg Elephant 0,5 l (versch. Sorten, 7,5 % vol.)",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.99,
+   "regular": 1.39,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "Mit * gekennzeichnet (evtl. nicht in allen Märkten); gelesen in einer Nicht-BW-Ausgabe des Penny-Prospekts",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:penny_markt/naechste-woche/"
   },
   {
    "id": "corona-netto-20-kw52",
@@ -318,6 +370,30 @@
    "id": "hofbraeuhaus-helles-edeka-20-kw51"
   },
   {
+   "id": "hopfenseer-hell-norma-20-kw52",
+   "brand": "Hopfenseer",
+   "product": "Hopfenseer Hell 20 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Norma",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.8,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-27",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Zeitraum 21.–27.12. laut Norma-Prospekt (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
+  },
+  {
    "id": "jever-kaufland-20-kw51",
    "brand": "Jever",
    "product": "Jever Pilsener 20 × 0,5 l",
@@ -466,6 +542,30 @@
    "id": "krombacher-pils-rewe-20-kw51"
   },
   {
+   "id": "luebzer-pils-norma-40-kw52",
+   "brand": "Lübzer",
+   "product": "Lübzer Premium Pils, 2 Kästen je 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Norma",
+   "format": "Kiste",
+   "units": 40,
+   "volumeL": 0.5,
+   "price": 19.2,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-27",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Zeitraum 21.–27.12. laut Norma-Prospekt (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
+  },
+  {
    "brand": "Mönchshof",
    "format": "Kiste",
    "note": "Preis laut kaufDA/meinprospekt-Prospekt KW 51; Gebinde aus Literpreis abgeleitet; 15,99 € UVP",
@@ -487,6 +587,31 @@
    "validTo": "2026-12-19",
    "volumeL": 0.33,
    "id": "moenchshof-pils-netto-20-kw51"
+  },
+  {
+   "id": "oberbraeu-aldisued-033-kw52",
+   "brand": "Oberbräu",
+   "product": "Oberbräu Helles Bier 0,33 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "ALDI SÜD",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.69,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "note": "Nur in der Filiale; Zeitraum laut discounto-Bierseite ALDI SÜD",
+   "url": "https://www.discounto.de/Angebot/OBERBRAeU-Helles-Bier-330-ml-10227539/"
   },
   {
    "id": "paulaner-weissbier-kaufland-20-kw51",
@@ -752,16 +877,24 @@
   }
  ],
  "meta": {
-  "label": "18. Dezember 2026",
+  "label": "19. Dezember 2026",
   "week": "KW 51 · Prospekte 14.12.–19.12. · KW 52 ab 21.12.",
   "sources": [
+   {
+    "name": "discounto.de Prospekte nächste Woche",
+    "url": "https://www.discounto.de/Prospekte/Angebot-Datum:naechste-woche/"
+   },
    {
     "name": "discounto.de Netto nächste Woche",
     "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/"
    },
    {
-    "name": "discounto.de Bier",
-    "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
+    "name": "discounto.de Norma nächste Woche",
+    "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
+   },
+   {
+    "name": "discounto.de ALDI SÜD Bier",
+    "url": "https://www.discounto.de/Discounter/aldi_sued/Angebot-Gruppe:Bier/"
    }
   ],
   "active": true,
