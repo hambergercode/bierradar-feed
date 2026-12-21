@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-20T05:43:20+01:00",
+ "generatedAt": "2026-12-21T05:40:42+01:00",
  "deals": [
   {
    "id": "corona-billaplus-0355-kw51",
@@ -151,6 +151,36 @@
    "url": "https://www.marktguru.at/rc/interspar/bier",
    "regular": 25.8,
    "pack": "Flasche"
+  },
+  {
+   "id": "goesser-adeg-20-kw52",
+   "brand": "Gösser",
+   "product": "Gösser Märzen",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "ADEG",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.8,
+   "regular": 29.8,
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Nur in ADEG Aktiv Märkten",
+   "url": "https://www.marktguru.at/b/goesser"
   },
   {
    "id": "goesser-billa-033-kw51",
@@ -381,7 +411,7 @@
     "V"
    ],
    "pack": "Flasche",
-   "note": "Mit Lidl Plus App 13,60 €",
+   "note": "Mit Lidl Plus App 13,60 €; Mit Lidl Plus 13,60 €",
    "url": "https://www.lidl.at/p/goesser-bier-oder-radler/p66000439012",
    "retailerUrl": "https://www.lidl.at/l/de/flugblatt/ab-donnerstag-17-12-flugblatt-nat/ar/0"
   },
@@ -925,7 +955,7 @@
     "T",
     "V"
    ],
-   "note": "Mit Lidl Plus App 7,99 €; Laut lidl.at Aktion Mi 23.–Do 24.12. (marktguru nennt 22.–24.12.)",
+   "note": "Mit Lidl Plus App 7,99 €; Laut lidl.at Aktion Mi 23.–Do 24.12. (marktguru nennt 22.–24.12.); Mit Lidl Plus 7,99 €",
    "url": "https://www.marktguru.at/b/puntigamer"
   },
   {
@@ -954,7 +984,7 @@
     "V"
    ],
    "pack": "Flasche",
-   "note": "Mit Lidl Plus App 13,40 €; laut lidl.at Aktion Mo 28.–Di 29.12. (marktguru nennt 27.–29.12.)",
+   "note": "Mit Lidl Plus App 13,40 €; laut lidl.at Aktion Mo 28.–Di 29.12. (marktguru nennt 27.–29.12.); Mit Lidl Plus 13,40 €",
    "url": "https://www.marktguru.at/b/puntigamer"
   },
   {
@@ -984,7 +1014,8 @@
    ],
    "pack": "Flasche",
    "container": "Flasche",
-   "url": "https://www.penny.at/kategorie/bier-und-radler-13026"
+   "url": "https://www.penny.at/produkte/puntigamer-bier-78432372",
+   "regular": 1.38
   },
   {
    "id": "schwechater-billa-05-kw51",
@@ -1314,6 +1345,36 @@
    "note": "Auch 6er-Träger"
   },
   {
+   "id": "stiegl-interspar-20-kw52",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu oder Hell",
+   "types": [
+    "Märzen",
+    "Helles"
+   ],
+   "retailer": "Interspar",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.8,
+   "regular": 29.6,
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Stiegl Hell nicht in Vorarlberg; Aktionsbeginn um den 21./22.12.",
+   "url": "https://www.marktguru.at/b/stiegl"
+  },
+  {
    "id": "stiegl-maximarkt-20-kw51",
    "brand": "Stiegl",
    "product": "Stiegl Goldbräu oder Hell 20 × 0,5 l",
@@ -1641,7 +1702,8 @@
    ],
    "pack": "Dose",
    "container": "Dose",
-   "url": "https://www.penny.at/kategorie/bier-und-radler-13026"
+   "url": "https://www.penny.at/kategorie/bier-und-radler-13026",
+   "regular": 1.45
   },
   {
    "id": "wieselburger-spar-20-kw51",
@@ -1722,7 +1784,7 @@
     "V"
    ],
    "pack": "Flasche",
-   "note": "Mit Lidl Plus App 13,40 €; laut lidl.at Aktion Mo 28.–Di 29.12. (marktguru nennt 27.–29.12.)",
+   "note": "Mit Lidl Plus App 13,40 €; laut lidl.at Aktion Mo 28.–Di 29.12. (marktguru nennt 27.–29.12.); Mit Lidl Plus 13,40 €",
    "url": "https://www.marktguru.at/b/zipfer"
   },
   {
@@ -1795,7 +1857,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Rabatt-Gutscheine zum Ausschneiden im Flugblatt (seit 24.09.2026): max. 4 pro Einkauf, vom teuersten Produkt abgezogen, auch auf IMMER CLEVER PREISE; Bier nicht ausgeschlossen, Extrem-Aktionen (z. B. Puntigamer 0,59 €) aber schon. Ob das Flugblatt 17.–24.12. Gutscheine enthält, haben wir nicht bestätigt (geprüft 20.12.).",
+   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin gültig: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Bier nicht ausgeschlossen, Extrem-Aktionen (z. B. Puntigamer 0,59 €) aber schon. Ob das Flugblatt 17.–24.12. Gutscheine enthält, ist nicht bestätigt (geprüft 21.12.).",
    "states": [
     "W",
     "NOE",
@@ -1818,7 +1880,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA-Aktionsseite weiterhin 1× im Monat einlösbar (geprüft 16.12.).",
+   "note": "Laut BILLA weiterhin 1× im Monat einlösbar (geprüft 21.12.).",
    "states": [
     "W",
     "NOE",
@@ -1859,8 +1921,8 @@
   }
  ],
  "meta": {
-  "label": "20. Dezember 2026",
-  "week": "KW 51 · Flugblätter 17.12.–02.01.",
+  "label": "21. Dezember 2026",
+  "week": "KW 52 · Flugblätter 17.12.–02.01.",
   "sources": [
    {
     "name": "marktguru.at",
@@ -1871,12 +1933,12 @@
     "url": "https://www.hofer.at/flugblatt/bier-aktionen"
    },
    {
-    "name": "PENNY Bier & Radler",
-    "url": "https://www.penny.at/kategorie/bier-und-radler-13026"
+    "name": "marktguru.at Lidl",
+    "url": "https://www.marktguru.at/rc/lidl/bier"
    },
    {
-    "name": "marktguru.at Interspar",
-    "url": "https://www.marktguru.at/rc/interspar/bier"
+    "name": "PENNY Bier & Radler",
+    "url": "https://www.penny.at/kategorie/bier-und-radler-13026"
    }
   ]
  }

@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-20T05:43:20+01:00",
+ "generatedAt": "2026-12-21T05:40:27+01:00",
  "deals": [
   {
    "id": "alpirsbacher-spezial-rewe-20-kw52",
@@ -26,6 +26,81 @@
    "pack": "Flasche",
    "note": "Preis aus dem REWE-Südwest-Prospekt „Dein Markt“ (gesehen für Karlsruhe, Bruchsal, Ludwigsburg); regional unterschiedlich",
    "url": "https://www.meinprospekt.de/bruchsal/angebote/bier"
+  },
+  {
+   "id": "bayreuther-kaufland-20-kw52",
+   "brand": "Bayreuther",
+   "product": "Bayreuther Hell",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "regular": 19.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/BAYREUTHER-Hell-Ka-20-x-0-5-l-Fl-10194596/",
+   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+  },
+  {
+   "id": "bayreuther-kaufland-20x033-kw52",
+   "brand": "Bayreuther",
+   "product": "Bayreuther Hell",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.33,
+   "price": 14.99,
+   "regular": 16.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/BAYREUTHER-Hell-Ka-20-x-0-33-l-Fl-10194595/",
+   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+  },
+  {
+   "id": "becks-lidl-0568-kw53",
+   "brand": "Beck's",
+   "product": "Beck's Pils XXL",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Lidl",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.568,
+   "price": 0.75,
+   "regular": 1.04,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.kaufda.de/Lidl/Sortiment/Bier"
   },
   {
    "id": "becks-penny-0568-kw52",
@@ -229,6 +304,32 @@
    "url": "https://www.meinprospekt.de/angebote/bier/rewe-de"
   },
   {
+   "id": "hasseroeder-kaufland-20-kw52",
+   "brand": "Hasseröder",
+   "product": "Hasseröder Premium Pils",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 8.99,
+   "regular": 17.89,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Mit Kaufland Card XTRA 7,49 €; Preise regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/Hasseroeder-Premium-Pils-20-x-0-5-Liter-im-Kasten-9914376/",
+   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+  },
+  {
    "id": "hasseroeder-netto-20-kw52",
    "brand": "Hasseröder",
    "product": "Hasseröder Premium Pils",
@@ -253,6 +354,30 @@
    "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
    "format": "Kiste",
    "pack": "Flasche"
+  },
+  {
+   "id": "heller-seggl-rewe-20-kw52",
+   "brand": "Heller Seggl",
+   "product": "Heller Seggl Lager Hell",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "REWE",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Preis aus dem REWE-Prospekt für Freiburg (auch Heidelberg); regional unterschiedlich",
+   "url": "https://www.meinprospekt.de/freiburg-breisgau/angebote/bier"
   },
   {
    "id": "hopfenseer-hell-norma-20-kw52",
@@ -330,6 +455,31 @@
    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
   },
   {
+   "id": "krombacher-kaufland-20-kw52",
+   "brand": "Krombacher",
+   "product": "Krombacher Pils",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/Krombacher-Pils-20-x-0-5-Liter-Kasten-9093752/",
+   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+  },
+  {
    "id": "luebzer-pils-norma-40-kw52",
    "brand": "Lübzer",
    "product": "Lübzer Premium Pils, 2 Kästen je 20 × 0,5 l",
@@ -377,6 +527,110 @@
    "container": "Dose",
    "note": "Nur in der Filiale; Zeitraum laut discounto-Bierseite ALDI SÜD",
    "url": "https://www.discounto.de/Angebot/OBERBRAeU-Helles-Bier-330-ml-10227539/"
+  },
+  {
+   "id": "oberdorfer-kaufland-20-kw52",
+   "brand": "Oberdorfer",
+   "product": "Oberdorfer Helles",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "regular": 18.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/OBERDORFER-Helles-Ka-20-x-0-5-l-Fl-10165741/",
+   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+  },
+  {
+   "id": "paulaner-weissbier-kaufland-20-kw52",
+   "brand": "Paulaner",
+   "product": "Paulaner Hefe-Weißbier Naturtrüb",
+   "types": [
+    "Weizen"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.99,
+   "regular": 20.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/PAULANER-Hefe-Weissbier-Kasten-20-x-0-5-l-Flasche-9900835/",
+   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+  },
+  {
+   "id": "peroni-rewe-6-kw52",
+   "brand": "Peroni",
+   "product": "Peroni Nastro Azzurro oder alkoholfrei",
+   "types": [
+    "Lager",
+    "Alkoholfrei"
+   ],
+   "retailer": "REWE",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.33,
+   "price": 4.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Preis aus dem REWE-Prospekt für Freiburg (auch Heidelberg); regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/Peroni-Nastro-Azzurro-oder-alkoholfrei-10230574/",
+   "retailerUrl": "https://www.meinprospekt.de/freiburg-breisgau/angebote/bier"
+  },
+  {
+   "id": "pilsner-urquell-kaufland-20-kw52",
+   "brand": "Pilsner Urquell",
+   "product": "Pilsner Urquell",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "regular": 21.49,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/PILSNER-URQUELL-Pils-Ka-20-x-0-5-l-Fl-10231504/",
+   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
   },
   {
    "id": "radeberger-rewe-20-kw52",
@@ -501,6 +755,32 @@
    "url": "https://www.meinprospekt.de/ludwigsburg/angebote/bier"
   },
   {
+   "id": "tyskie-kaufland-20-kw52",
+   "brand": "Tyskie",
+   "product": "Tyskie Premium Pils",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.99,
+   "regular": 18.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Mit Kaufland Card XTRA 12,99 €; Preise regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/TYSKIE-Premium-Pils-Ka-20-x-0-5-l-Fl-10170986/",
+   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+  },
+  {
    "id": "tyskie-netto-20-kw52",
    "brand": "Tyskie",
    "product": "Tyskie Pils",
@@ -603,6 +883,25 @@
  ],
  "promos": [
   {
+   "id": "kaufland-card-xtra-kw52",
+   "retailers": [
+    "KAUFLAND"
+   ],
+   "retailerLabel": "Kaufland",
+   "title": "Kaufland Card XTRA-Preise",
+   "short": "ausgewählte Bierkästen mit der Karte günstiger",
+   "detail": "Mit der Kaufland Card XTRA gelten an der Kasse eigene Preise für einzelne Aktionsartikel, z. B. Hasseröder 7,49 € statt 8,99 € und Tyskie 12,99 € statt 13,99 € je Kasten. Gilt nur für die im Prospekt gekennzeichneten Artikel.",
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.discounto.de/Supermarkt/Kaufland/Angebot-Gruppe:pils/"
+  },
+  {
    "detail": "Mit der digitalen Netto-Plus-Karte gelten an der Kasse eigene App-Preise, bei Bierkästen oft rund 1 € unter dem Prospektpreis (z. B. Warsteiner 9,99 € statt 10,99 €). Persönliche Coupons müssen vorher in der App aktiviert werden.",
    "retailerLabel": "Netto Marken-Discount",
    "retailers": [
@@ -621,24 +920,24 @@
   }
  ],
  "meta": {
-  "label": "20. Dezember 2026",
+  "label": "21. Dezember 2026",
   "week": "KW 52 · Prospekte 21.12.–24.12.",
   "sources": [
    {
-    "name": "meinprospekt.de REWE Bier",
-    "url": "https://www.meinprospekt.de/angebote/bier/rewe-de"
+    "name": "discounto.de Kaufland Pils",
+    "url": "https://www.discounto.de/Supermarkt/Kaufland/Angebot-Gruppe:pils/"
    },
    {
-    "name": "meinprospekt.de Karlsruhe Bier",
-    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
+    "name": "meinprospekt.de Kaufland Bier",
+    "url": "https://www.meinprospekt.de/angebote/bier/kaufland"
    },
    {
-    "name": "discounto.de Netto nächste Woche",
-    "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/"
+    "name": "meinprospekt.de Freiburg Bier",
+    "url": "https://www.meinprospekt.de/freiburg-breisgau/angebote/bier"
    },
    {
-    "name": "discounto.de Norma",
-    "url": "https://www.discounto.de/Angebot/San-Miguel-Lagerbier-10229333/"
+    "name": "kaufda.de Lidl Bier",
+    "url": "https://www.kaufda.de/Lidl/Sortiment/Bier"
    }
   ],
   "active": true,
