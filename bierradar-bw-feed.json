@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-21T05:40:27+01:00",
+ "generatedAt": "2026-12-22T05:37:44+01:00",
  "deals": [
   {
    "id": "alpirsbacher-spezial-rewe-20-kw52",
@@ -26,6 +26,51 @@
    "pack": "Flasche",
    "note": "Preis aus dem REWE-Südwest-Prospekt „Dein Markt“ (gesehen für Karlsruhe, Bruchsal, Ludwigsburg); regional unterschiedlich",
    "url": "https://www.meinprospekt.de/bruchsal/angebote/bier"
+  },
+  {
+   "id": "augustiner-edelstoff-edeka-20-kw52",
+   "brand": "Augustiner",
+   "product": "Augustiner Edelstoff 20 × 0,5 l",
+   "types": [
+    "Export"
+   ],
+   "retailer": "EDEKA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 17.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "TUE"
+   ],
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "note": "Preis aus dem EDEKA-Prospekt für Weingarten; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
+   "id": "bayreuther-edeka-20-kw52",
+   "brand": "Bayreuther",
+   "product": "Bayreuther Hell 20 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "EDEKA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "note": "Preis aus dem EDEKA-Prospekt für Baden-Baden und Offenburg; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
   },
   {
    "id": "bayreuther-kaufland-20-kw52",
@@ -80,6 +125,49 @@
    "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
   },
   {
+   "id": "bayreuther-penny-20-kw52",
+   "brand": "Bayreuther",
+   "product": "Bayreuther Hell 20 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Penny",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.49,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "TUE"
+   ],
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "regular": 19.99,
+   "note": "Gesehen im Penny-Prospekt (21.–25.12.) für Weingarten; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
+   "id": "becks-edeka-6-kw52",
+   "brand": "Beck's",
+   "product": "Beck's Pils 6 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "EDEKA",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.33,
+   "price": 3.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "TUE"
+   ],
+   "url": "https://www.kaufda.de/Weingarten-Wuertt/Angebote/Bier",
+   "regular": 5.29,
+   "note": "Preis aus dem EDEKA-Prospekt für Weingarten; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet"
+  },
+  {
    "id": "becks-lidl-0568-kw53",
    "brand": "Beck's",
    "product": "Beck's Pils XXL",
@@ -92,7 +180,7 @@
    "volumeL": 0.568,
    "price": 0.75,
    "regular": 1.04,
-   "validFrom": "2026-12-28",
+   "validFrom": "2026-12-30",
    "validTo": "2027-01-02",
    "states": [
     "STU",
@@ -100,7 +188,9 @@
     "FR",
     "TUE"
    ],
-   "url": "https://www.kaufda.de/Lidl/Sortiment/Bier"
+   "url": "https://www.kaufda.de/Lidl/Sortiment/Bier",
+   "pack": "Dose",
+   "note": "Laut marktguru ab Mi 30.12.; der Lidl-Prospekt läuft 28.12.–02.01."
   },
   {
    "id": "becks-penny-0568-kw52",
@@ -202,6 +292,56 @@
    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
   },
   {
+   "id": "bitburger-stubbi-ecenter-20-kw52",
+   "brand": "Bitburger",
+   "product": "Bitburger Premium Pils Stubbi 20 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "E center",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.33,
+   "price": 9.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier",
+   "regular": 13.49,
+   "note": "Preis aus dem E-center-Prospekt für Heidelberg und Bühl; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
+   "id": "bitburger-stubbi-edeka-20-kw52",
+   "brand": "Bitburger",
+   "product": "Bitburger Premium Pils Stubbi 20 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "EDEKA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.33,
+   "price": 9.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "regular": 13.49,
+   "note": "Preis aus dem EDEKA-Prospekt für Offenburg, Baden-Baden und Hockenheim; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
    "id": "bueble-netto-20-kw52",
    "brand": "Allgäuer Büble",
    "product": "Allgäuer Büble Edelbräu oder Bayrisch Hell (Bügelflasche)",
@@ -223,9 +363,10 @@
    "validFrom": "2026-12-21",
    "validTo": "2026-12-24",
    "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
-   "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/",
+   "url": "https://www.meinprospekt.de/angebote/bier/netto-marken-discount-de",
    "format": "Kiste",
-   "pack": "Flasche"
+   "pack": "Flasche",
+   "regular": 19.49
   },
   {
    "id": "carlsberg-elephant-penny-05-kw52",
@@ -254,6 +395,52 @@
    "url": "https://www.discounto.de/Prospekte/Anbieter:penny_markt/naechste-woche/"
   },
   {
+   "id": "chiemseer-netto-20-kw52",
+   "brand": "Chiemseer",
+   "product": "Chiemseer Hell 20 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "RNK"
+   ],
+   "url": "https://www.kaufda.de/Mannheim/Angebote/Bier",
+   "regular": 20.99,
+   "note": "Gesehen im Netto-Prospekt für Mannheim; evtl. nicht in allen Filialen; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
+   "id": "corona-edeka-6-kw52",
+   "brand": "Corona",
+   "product": "Corona Extra 6 × 0,355 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "EDEKA",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.355,
+   "price": 5.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "note": "Prospektpreis „ab 5,99 €“; gesehen im EDEKA-Prospekt für Offenburg, Baden-Baden, Ulm und Weingarten; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
    "id": "corona-netto-20-kw52",
    "brand": "Corona",
    "product": "Corona Extra oder Cero 20 × 0,355 l",
@@ -277,6 +464,54 @@
    "validTo": "2026-12-24",
    "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
    "format": "Kiste",
+   "pack": "Flasche",
+   "regular": 21.49
+  },
+  {
+   "id": "erdinger-alkoholfrei-edeka-20-kw52",
+   "brand": "Erdinger",
+   "product": "Erdinger Weißbier Alkoholfrei 20 × 0,5 l",
+   "types": [
+    "Weizen",
+    "Alkoholfrei"
+   ],
+   "retailer": "EDEKA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "note": "Preis aus dem EDEKA-Prospekt für Offenburg, Baden-Baden und Ulm; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
+   "id": "erdinger-hell-netto-20-kw52",
+   "brand": "Erdinger",
+   "product": "Erdinger Hell 20 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/ulm/angebote/bier",
+   "regular": 20.99,
+   "note": "Gesehen in den Netto-Prospekten für Ulm und Weingarten; evtl. nicht in allen Filialen; Gebinde aus Preis und Literpreis abgeleitet",
    "pack": "Flasche"
   },
   {
@@ -302,6 +537,49 @@
    "pack": "Flasche",
    "note": "Preis aus dem REWE-Südwest-Prospekt „Dein Markt“ (gesehen für Karlsruhe, Bruchsal, Ludwigsburg); regional unterschiedlich",
    "url": "https://www.meinprospekt.de/angebote/bier/rewe-de"
+  },
+  {
+   "id": "fuerstenberg-edeka-05-kw52",
+   "brand": "Fürstenberg",
+   "product": "Fürstenberg Pilsener 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "EDEKA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "note": "Preis aus dem EDEKA-Prospekt für Baden-Baden und Offenburg; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet"
+  },
+  {
+   "id": "gold-ochsen-edeka-05-kw52",
+   "brand": "Gold Ochsen",
+   "product": "Gold Ochsen Original 0,5 l",
+   "types": [
+    "Export"
+   ],
+   "retailer": "EDEKA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/ulm/angebote/bier",
+   "note": "Preis aus dem EDEKA-Prospekt für Ulm; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet"
   },
   {
    "id": "hasseroeder-kaufland-20-kw52",
@@ -356,6 +634,76 @@
    "pack": "Flasche"
   },
   {
+   "id": "heineken-edeka-20-kw52",
+   "brand": "Heineken",
+   "product": "Heineken Lager 20 × 0,4 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "EDEKA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.4,
+   "price": 15.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "note": "Preis aus dem EDEKA-Prospekt für Offenburg, Baden-Baden und Ulm; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
+   "id": "heineken-rewe-6-kw52",
+   "brand": "Heineken",
+   "product": "Heineken Premium Beer 6 × 0,33 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "REWE",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.33,
+   "price": 4.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier",
+   "note": "Preis aus dem REWE-Südwest-Prospekt „Dein Markt“ (Karlsruhe, Stuttgart, Heidelberg, Freiburg, Ulm); regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet"
+  },
+  {
+   "id": "heller-seggl-rewe-05-kw52",
+   "brand": "Heller Seggl",
+   "product": "Heller Seggl 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "REWE",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier",
+   "note": "Preis aus dem REWE-Südwest-Prospekt „Dein Markt“ (Karlsruhe, Stuttgart, Freiburg); regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet"
+  },
+  {
    "id": "heller-seggl-rewe-20-kw52",
    "brand": "Heller Seggl",
    "product": "Heller Seggl Lager Hell",
@@ -378,6 +726,27 @@
    "pack": "Flasche",
    "note": "Preis aus dem REWE-Prospekt für Freiburg (auch Heidelberg); regional unterschiedlich",
    "url": "https://www.meinprospekt.de/freiburg-breisgau/angebote/bier"
+  },
+  {
+   "id": "hirsch-helles-rewe-20-kw52",
+   "brand": "Hirsch",
+   "product": "Hirsch Helles 20 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "REWE",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 18.49,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "FR"
+   ],
+   "url": "https://www.meinprospekt.de/konstanz/angebote/bier",
+   "note": "Preis aus dem REWE-Prospekt für Konstanz; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
   },
   {
    "id": "hopfenseer-hell-norma-20-kw52",
@@ -427,7 +796,8 @@
    "validTo": "2026-12-24",
    "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
    "format": "Kiste",
-   "pack": "Flasche"
+   "pack": "Flasche",
+   "regular": 18.49
   },
   {
    "id": "jever-rewe-20-kw52",
@@ -455,6 +825,30 @@
    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
   },
   {
+   "id": "krombacher-edeka-20-kw52",
+   "brand": "Krombacher",
+   "product": "Krombacher Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "EDEKA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "note": "Preis aus dem EDEKA-Prospekt für Offenburg, Baden-Baden und Weingarten; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
    "id": "krombacher-kaufland-20-kw52",
    "brand": "Krombacher",
    "product": "Krombacher Pils",
@@ -477,7 +871,8 @@
    "pack": "Flasche",
    "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
    "url": "https://www.discounto.de/Angebot/Krombacher-Pils-20-x-0-5-Liter-Kasten-9093752/",
-   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+   "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland",
+   "regular": 17.99
   },
   {
    "id": "luebzer-pils-norma-40-kw52",
@@ -581,6 +976,28 @@
    "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
   },
   {
+   "id": "perlenbacher-lidl-9-kw53",
+   "brand": "Perlenbacher",
+   "product": "Perlenbacher Pils XXL 9 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Lidl",
+   "format": "Tray",
+   "units": 9,
+   "volumeL": 0.5,
+   "price": 3.69,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.marktguru.de/rc/lidl/bier"
+  },
+  {
    "id": "peroni-rewe-6-kw52",
    "brand": "Peroni",
    "product": "Peroni Nastro Azzurro oder alkoholfrei",
@@ -657,6 +1074,53 @@
    "url": "https://www.meinprospekt.de/ludwigsburg/angebote/bier"
   },
   {
+   "id": "rothaus-edeka-24-kw52",
+   "brand": "Rothaus",
+   "product": "Rothaus Tannenzäpfle 24 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "EDEKA",
+   "format": "Kiste",
+   "units": 24,
+   "volumeL": 0.33,
+   "price": 13.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.kaufda.de/Achern/Angebote/Bier",
+   "regular": 18.99,
+   "note": "Preis aus dem EDEKA-Prospekt für Achern und Stutensee; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
+   "id": "rothaus-netto-24-kw52",
+   "brand": "Rothaus",
+   "product": "Rothaus Tannenzäpfle 24 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 24,
+   "volumeL": 0.33,
+   "price": 14.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "FR"
+   ],
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "regular": 18.99,
+   "note": "Gesehen im Netto-Prospekt für Offenburg; evtl. nicht in allen Filialen; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
+  },
+  {
    "id": "san-miguel-norma-12-kw52",
    "brand": "San Miguel",
    "product": "San Miguel Lagerbier 10 × 0,33 l + 2 Flaschen gratis",
@@ -680,6 +1144,29 @@
    "pack": "Flasche",
    "note": "Nur in der Filiale",
    "url": "https://www.discounto.de/Angebot/San-Miguel-Lagerbier-10229333/"
+  },
+  {
+   "id": "schoefferhofer-netto-20-kw52",
+   "brand": "Schöfferhofer",
+   "product": "Schöfferhofer Hefeweizen naturtrüb 20 × 0,5 l",
+   "types": [
+    "Weizen"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "RNK",
+    "KA"
+   ],
+   "url": "https://www.meinprospekt.de/baden-baden/angebote/bier",
+   "regular": 17.99,
+   "note": "Gesehen in den Netto-Prospekten für Heidelberg, Hockenheim, Bretten und Baden-Baden; evtl. nicht in allen Filialen; Gebinde aus Preis und Literpreis abgeleitet",
+   "pack": "Flasche"
   },
   {
    "id": "schwaben-braeu-netto-20-kw52",
@@ -876,8 +1363,30 @@
    "validFrom": "2026-12-21",
    "validTo": "2026-12-24",
    "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
-   "url": "https://www.discounto.de/Discounter/Netto-Marken-Discount/Angebot-Datum:naechste-woche/",
+   "url": "https://www.meinprospekt.de/angebote/bier/netto-marken-discount-de",
    "format": "Kiste",
+   "pack": "Flasche"
+  },
+  {
+   "id": "wulle-edeka-20-kw52",
+   "brand": "Wulle",
+   "product": "Wulle Vollbier Hell 20 × 0,33 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "EDEKA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.33,
+   "price": 13.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "TUE"
+   ],
+   "url": "https://www.meinprospekt.de/ulm/angebote/bier",
+   "regular": 17.49,
+   "note": "Preis aus dem EDEKA-Prospekt für Ulm; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
    "pack": "Flasche"
   }
  ],
@@ -920,24 +1429,24 @@
   }
  ],
  "meta": {
-  "label": "21. Dezember 2026",
-  "week": "KW 52 · Prospekte 21.12.–24.12.",
+  "label": "22. Dezember 2026",
+  "week": "KW 52 · Prospekte 21.12.–02.01.",
   "sources": [
+   {
+    "name": "meinprospekt.de Bier (BW-Orte)",
+    "url": "https://www.meinprospekt.de/offenburg/angebote/bier"
+   },
+   {
+    "name": "kaufda.de Heidelberg Bier",
+    "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
+   },
    {
     "name": "discounto.de Kaufland Pils",
     "url": "https://www.discounto.de/Supermarkt/Kaufland/Angebot-Gruppe:pils/"
    },
    {
-    "name": "meinprospekt.de Kaufland Bier",
-    "url": "https://www.meinprospekt.de/angebote/bier/kaufland"
-   },
-   {
-    "name": "meinprospekt.de Freiburg Bier",
-    "url": "https://www.meinprospekt.de/freiburg-breisgau/angebote/bier"
-   },
-   {
-    "name": "kaufda.de Lidl Bier",
-    "url": "https://www.kaufda.de/Lidl/Sortiment/Bier"
+    "name": "marktguru.de Lidl Bier",
+    "url": "https://www.marktguru.de/rc/lidl/bier"
    }
   ],
   "active": true,

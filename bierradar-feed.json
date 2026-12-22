@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-21T05:40:42+01:00",
+ "generatedAt": "2026-12-22T05:37:44+01:00",
  "deals": [
   {
    "id": "corona-billaplus-0355-kw51",
@@ -63,6 +63,36 @@
    "regular": 2.22,
    "pack": "Flasche",
    "container": "Mehrweg"
+  },
+  {
+   "id": "corona-spar-0355-kw51",
+   "brand": "Corona",
+   "product": "Corona Extra oder Cero alkoholfrei 0,355 l",
+   "types": [
+    "Lager",
+    "Alkoholfrei"
+   ],
+   "retailer": "SPAR",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.355,
+   "price": 1.11,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/spar/bier",
+   "regular": 2.22,
+   "pack": "Flasche"
   },
   {
    "id": "egger-billa-05-kw51",
@@ -211,6 +241,34 @@
     "T",
     "V"
    ]
+  },
+  {
+   "id": "goesser-billa-05-kw51",
+   "brand": "Gösser",
+   "product": "Gösser Märzen oder Naturgold 0,5 l",
+   "types": [
+    "Märzen",
+    "Alkoholfrei"
+   ],
+   "retailer": "BILLA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.74,
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/billa/bier"
   },
   {
    "id": "goesser-billa-20-kw51",
@@ -384,6 +442,37 @@
    "url": "https://www.marktguru.at/rc/hofer/bier",
    "pack": "Flasche",
    "condition": "Kiste 20 x 0,5 l"
+  },
+  {
+   "id": "goesser-interspar-033-kw52",
+   "brand": "Gösser",
+   "product": "Gösser Märzen, Naturradler Zitrone (auch alkoholfrei) oder Naturgold 0,33 l Einweg",
+   "types": [
+    "Märzen",
+    "Radler",
+    "Alkoholfrei"
+   ],
+   "retailer": "Interspar",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/b/goesser",
+   "regular": 1.29,
+   "pack": "Flasche"
   },
   {
    "id": "goesser-lidl-20-kw52",
@@ -619,6 +708,36 @@
    "url": "https://www.marktguru.at/b/heineken"
   },
   {
+   "id": "hirter-adeg-20-kw52",
+   "brand": "Hirter",
+   "product": "Hirter Privat Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "ADEG",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 17.8,
+   "validFrom": "2026-12-21",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/adeg-aktiv/bier",
+   "regular": 29.6,
+   "note": "Nur in ADEG Aktiv Märkten; Region im Flugblatt nicht angegeben – Angebot in deiner Filiale prüfen",
+   "pack": "Flasche"
+  },
+  {
    "id": "hirter-billaplus-20-kw51",
    "brand": "Hirter",
    "product": "Hirter Märzen 20 × 0,5 l Mehrweg",
@@ -639,6 +758,35 @@
    "url": "https://www.marktguru.at/rc/billa-plus/bier",
    "pack": "Flasche",
    "note": "Nur in Kärnten und Osttirol"
+  },
+  {
+   "id": "hirter-interspar-05-kw52",
+   "brand": "Hirter",
+   "product": "Hirter Privat Pils 0,5 l Mehrweg",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Interspar",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.99,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T"
+   ],
+   "url": "https://www.marktguru.at/b/hirter",
+   "regular": 1.47,
+   "note": "Bei SPAR und Eurospar nicht in Vorarlberg erhältlich",
+   "pack": "Flasche"
   },
   {
    "id": "hirter-spar-05-kw51",
@@ -1371,8 +1519,9 @@
     "V"
    ],
    "pack": "Flasche",
-   "note": "Stiegl Hell nicht in Vorarlberg; Aktionsbeginn um den 21./22.12.",
-   "url": "https://www.marktguru.at/b/stiegl"
+   "note": "Stiegl Hell nicht in Vorarlberg",
+   "url": "https://www.marktguru.at/b/stiegl",
+   "validFrom": "2026-12-22"
   },
   {
    "id": "stiegl-maximarkt-20-kw51",
@@ -1617,6 +1766,36 @@
    "url": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
+   "id": "wieselburger-interspar-033-kw52",
+   "brand": "Wieselburger",
+   "product": "Wieselburger Gold 0,33 l Einweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Interspar",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/interspar/bier",
+   "regular": 1.29,
+   "note": "Region bei marktguru nicht angegeben – in deiner Filiale prüfen",
+   "pack": "Flasche"
+  },
+  {
    "id": "wieselburger-interspar-20-kw51",
    "brand": "Wieselburger",
    "product": "Wieselburger Gold 20 × 0,5 l Mehrweg",
@@ -1704,6 +1883,35 @@
    "container": "Dose",
    "url": "https://www.penny.at/kategorie/bier-und-radler-13026",
    "regular": 1.45
+  },
+  {
+   "id": "wieselburger-spar-033-kw52",
+   "brand": "Wieselburger",
+   "product": "Wieselburger Gold 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "SPAR",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/spar/bier",
+   "regular": 1.29,
+   "note": "Region bei marktguru nicht angegeben (die Kiste gilt bei SPAR nur in Wien/NÖ) – in deiner Filiale prüfen"
   },
   {
    "id": "wieselburger-spar-20-kw51",
@@ -1857,7 +2065,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin gültig: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Bier nicht ausgeschlossen, Extrem-Aktionen (z. B. Puntigamer 0,59 €) aber schon. Ob das Flugblatt 17.–24.12. Gutscheine enthält, ist nicht bestätigt (geprüft 21.12.).",
+   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin gültig: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Bier nicht ausgeschlossen, Extrem-Aktionen (z. B. Puntigamer 0,59 €) aber schon. Ob das Flugblatt 17.–24.12. Gutscheine enthält, ist nicht bestätigt (geprüft 22.12.).",
    "states": [
     "W",
     "NOE",
@@ -1880,7 +2088,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA weiterhin 1× im Monat einlösbar (geprüft 21.12.).",
+   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf (geprüft 22.12.). Nach einer technischen Störung der jö App ist der Rabattsammler laut BILLA wieder verfügbar.",
    "states": [
     "W",
     "NOE",
@@ -1921,7 +2129,7 @@
   }
  ],
  "meta": {
-  "label": "21. Dezember 2026",
+  "label": "22. Dezember 2026",
   "week": "KW 52 · Flugblätter 17.12.–02.01.",
   "sources": [
    {
