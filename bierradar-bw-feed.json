@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-22T05:37:44+01:00",
+ "generatedAt": "2026-12-23T05:39:05+01:00",
  "deals": [
   {
    "id": "alpirsbacher-spezial-rewe-20-kw52",
@@ -193,6 +193,32 @@
    "note": "Laut marktguru ab Mi 30.12.; der Lidl-Prospekt läuft 28.12.–02.01."
   },
   {
+   "id": "becks-norma-6-kw53",
+   "brand": "Beck's",
+   "product": "Beck's Pils, Blue oder Blue Lemon alkoholfrei 6 × 0,33 l",
+   "types": [
+    "Pils",
+    "Alkoholfrei"
+   ],
+   "retailer": "Norma",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.33,
+   "price": 3.99,
+   "regular": 4.79,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-03",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Mit der NORMA-Plus-App 3,49 €. Norma-Prospekt KW 53 (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
+  },
+  {
    "id": "becks-penny-0568-kw52",
    "brand": "Beck's",
    "product": "Beck's Pils XXL-Dose 0,568 l",
@@ -266,6 +292,28 @@
    "pack": "Flasche",
    "note": "Gesehen im Netto-Prospekt für Bruchsal (21.–24.12.)",
    "url": "https://www.meinprospekt.de/bruchsal/angebote/bier"
+  },
+  {
+   "id": "bitburger-penny-20-kw52",
+   "brand": "Bitburger",
+   "product": "Bitburger Premium Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Penny",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 9.99,
+   "regular": 17.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "RNK"
+   ],
+   "pack": "Flasche",
+   "note": "Gesehen für Heidelberg und Mannheim (Penny-Prospekt 21.–25.12.); regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
   },
   {
    "id": "bitburger-rewe-20-kw52",
@@ -539,6 +587,33 @@
    "url": "https://www.meinprospekt.de/angebote/bier/rewe-de"
   },
   {
+   "id": "franziskaner-netto-20-kw53",
+   "brand": "Franziskaner",
+   "product": "Franziskaner Premium Hefe Weißbiere, versch. Sorten (auch alkoholfrei) 20 × 0,5 l",
+   "types": [
+    "Weizen",
+    "Alkoholfrei"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 12.99,
+   "regular": 21.49,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Netto-Prospekt KW 53; gelesene Ausgabe ist nicht BW-spezifisch – Angebot in deiner BW-Filiale prüfen",
+   "url": "https://www.meinprospekt.de/angebote/bier/netto-marken-discount-de",
+   "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:Netto-Marken-Discount/naechste-woche/"
+  },
+  {
    "id": "fuerstenberg-edeka-05-kw52",
    "brand": "Fürstenberg",
    "product": "Fürstenberg Pilsener 0,5 l",
@@ -632,6 +707,31 @@
    "retailerUrl": "https://src.discounto.de/Prospekt/Netto-Marken-Discount/2026-12-21/Netto-Marken-Discount_2026-12-21.pdf",
    "format": "Kiste",
    "pack": "Flasche"
+  },
+  {
+   "id": "hasseroeder-norma-40-kw53",
+   "brand": "Hasseröder",
+   "product": "Hasseröder Pils, 2 Kästen je 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Norma",
+   "format": "Kiste",
+   "units": 40,
+   "volumeL": 0.5,
+   "price": 16.0,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-03",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "condition": "2 Kästen (Doppelkasten)",
+   "pack": "Flasche",
+   "note": "Mit der NORMA-Plus-App 14,80 € für 2 Kästen. Norma-Prospekt KW 53 (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
   },
   {
    "id": "heineken-edeka-20-kw52",
@@ -773,6 +873,32 @@
    "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
   },
   {
+   "id": "jever-fun-netto-20-kw53",
+   "brand": "Jever",
+   "product": "Jever Fun Alkoholfrei 20 × 0,5 l",
+   "types": [
+    "Alkoholfrei"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.99,
+   "regular": 18.49,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Netto-Prospekt KW 53; gelesene Ausgabe ist nicht BW-spezifisch – Angebot in deiner BW-Filiale prüfen",
+   "url": "https://www.meinprospekt.de/angebote/bier/netto-marken-discount-de",
+   "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:Netto-Marken-Discount/naechste-woche/"
+  },
+  {
    "id": "jever-netto-20-kw52",
    "brand": "Jever",
    "product": "Jever Pilsener oder Fun Alkoholfrei",
@@ -875,6 +1001,32 @@
    "regular": 17.99
   },
   {
+   "id": "krombacher-netto-20-kw53",
+   "brand": "Krombacher",
+   "product": "Krombacher Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.99,
+   "regular": 17.99,
+   "validFrom": "2027-01-02",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Samstagskracher, nur am Sa 2.1. Netto-Prospekt KW 53; gelesene Ausgabe ist nicht BW-spezifisch – Angebot in deiner BW-Filiale prüfen",
+   "url": "https://www.meinprospekt.de/angebote/bier/netto-marken-discount-de",
+   "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:Netto-Marken-Discount/naechste-woche/"
+  },
+  {
    "id": "luebzer-pils-norma-40-kw52",
    "brand": "Lübzer",
    "product": "Lübzer Premium Pils, 2 Kästen je 20 × 0,5 l",
@@ -948,6 +1100,33 @@
    "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
    "url": "https://www.discounto.de/Angebot/OBERDORFER-Helles-Ka-20-x-0-5-l-Fl-10165741/",
    "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+  },
+  {
+   "id": "paulaner-hell-netto-20-kw53",
+   "brand": "Paulaner",
+   "product": "Paulaner Original Münchner Hell (auch alkoholfrei) 20 × 0,5 l",
+   "types": [
+    "Helles",
+    "Alkoholfrei"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.99,
+   "regular": 20.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Mit der Netto-Plus-App 12,99 €. Netto-Prospekt KW 53; gelesene Ausgabe ist nicht BW-spezifisch – Angebot in deiner BW-Filiale prüfen",
+   "url": "https://www.meinprospekt.de/angebote/bier/netto-marken-discount-de",
+   "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:Netto-Marken-Discount/naechste-woche/"
   },
   {
    "id": "paulaner-weissbier-kaufland-20-kw52",
@@ -1048,6 +1227,31 @@
    "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
    "url": "https://www.discounto.de/Angebot/PILSNER-URQUELL-Pils-Ka-20-x-0-5-l-Fl-10231504/",
    "retailerUrl": "https://www.meinprospekt.de/angebote/bier/kaufland"
+  },
+  {
+   "id": "radeberger-norma-20-kw53",
+   "brand": "Radeberger",
+   "product": "Radeberger Pilsner 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Norma",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 9.8,
+   "regular": 17.2,
+   "validFrom": "2027-01-02",
+   "validTo": "2027-01-03",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Einzelflasche 0,49 €. Norma-Prospekt KW 53 (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
   },
   {
    "id": "radeberger-rewe-20-kw52",
@@ -1242,6 +1446,32 @@
    "url": "https://www.meinprospekt.de/ludwigsburg/angebote/bier"
   },
   {
+   "id": "turmblaeser-netto-20-kw53",
+   "brand": "Original Turmbläser",
+   "product": "Original Turmbläser Landbier (Bügelflasche) 20 × 0,5 l",
+   "types": [
+    "Export"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.99,
+   "regular": 13.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Netto-Prospekt KW 53; gelesene Ausgabe ist nicht BW-spezifisch – Angebot in deiner BW-Filiale prüfen",
+   "url": "https://www.meinprospekt.de/angebote/bier/netto-marken-discount-de",
+   "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:Netto-Marken-Discount/naechste-woche/"
+  },
+  {
    "id": "tyskie-kaufland-20-kw52",
    "brand": "Tyskie",
    "product": "Tyskie Premium Pils",
@@ -1341,6 +1571,58 @@
    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
   },
   {
+   "id": "warsteiner-kaufland-6-kw52",
+   "brand": "Warsteiner",
+   "product": "Warsteiner Pilsener 6 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Kaufland",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.33,
+   "price": 3.99,
+   "regular": 4.99,
+   "validFrom": "2026-12-21",
+   "validTo": "2026-12-24",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Kaufland-Prospekt KW 52; Preise regional unterschiedlich",
+   "url": "https://www.discounto.de/Angebot/WARSTEINER-Bier-oder-Biermischgetraenk-6-x-0-33-l-Fl-10217339/"
+  },
+  {
+   "id": "warsteiner-netto-05-kw53",
+   "brand": "Warsteiner",
+   "product": "Warsteiner Pilsener oder 0,0 % alkoholfrei, versch. Sorten 0,5 l",
+   "types": [
+    "Pils",
+    "Alkoholfrei"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "regular": 0.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Dose",
+   "note": "Netto-Prospekt KW 53; gelesene Ausgabe ist nicht BW-spezifisch – Angebot in deiner BW-Filiale prüfen",
+   "url": "https://www.meinprospekt.de/angebote/bier/netto-marken-discount-de",
+   "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:Netto-Marken-Discount/naechste-woche/"
+  },
+  {
    "id": "warsteiner-netto-40-kw52",
    "brand": "Warsteiner",
    "product": "Warsteiner Premium Pilsener, 2 Kästen à 20 × 0,5 l",
@@ -1426,30 +1708,49 @@
    "title": "Netto-Plus-App-Preise",
    "url": "https://www.discounto.de/Angebot/WARSTEINER-Premium-Pilsener-Kasten-20x0-5l-Flaschen-8509741/",
    "id": "netto-plus-app"
+  },
+  {
+   "id": "norma-plus-app-kw53",
+   "retailers": [
+    "NORMA"
+   ],
+   "retailerLabel": "Norma",
+   "title": "NORMA-Plus-App-Preise",
+   "short": "ausgewählte Biere mit der App günstiger",
+   "detail": "Registrierte Nutzer der NORMA Plus App zahlen in der Filiale für einzelne Artikel weniger, z. B. Hasseröder Doppelkasten 14,80 € statt 16,00 € und Beck's 6 × 0,33 l 3,49 € statt 3,99 €. Gilt nur für die im Prospekt gekennzeichneten Artikel.",
+   "note": "Gelesen in einer Nicht-BW-Ausgabe des Prospekts.",
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-03",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
   }
  ],
  "meta": {
-  "label": "22. Dezember 2026",
-  "week": "KW 52 · Prospekte 21.12.–02.01.",
+  "label": "23. Dezember 2026",
+  "week": "KW 52 · Prospekte 21.12.–03.01.",
   "sources": [
    {
-    "name": "meinprospekt.de Bier (BW-Orte)",
-    "url": "https://www.meinprospekt.de/offenburg/angebote/bier"
+    "name": "Netto-Prospekt KW 53 (discounto.de)",
+    "url": "https://www.discounto.de/Prospekte/Anbieter:Netto-Marken-Discount/naechste-woche/"
+   },
+   {
+    "name": "Norma-Prospekt KW 53 (discounto.de)",
+    "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
    },
    {
     "name": "kaufda.de Heidelberg Bier",
     "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
    },
    {
-    "name": "discounto.de Kaufland Pils",
-    "url": "https://www.discounto.de/Supermarkt/Kaufland/Angebot-Gruppe:pils/"
-   },
-   {
-    "name": "marktguru.de Lidl Bier",
-    "url": "https://www.marktguru.de/rc/lidl/bier"
+    "name": "meinprospekt.de Bier (BW-Orte)",
+    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
    }
   ],
-  "active": true,
-  "activeChangedAt": "2026-11-28T10:42:57.097Z"
+  "active": true
  }
 }

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T05:37:44+01:00",
+ "generatedAt": "2026-12-23T05:39:05+01:00",
  "deals": [
   {
    "id": "corona-billaplus-0355-kw51",
@@ -211,6 +211,36 @@
    "pack": "Flasche",
    "note": "Nur in ADEG Aktiv Märkten",
    "url": "https://www.marktguru.at/b/goesser"
+  },
+  {
+   "id": "goesser-alkoholfrei-hofer-05-kw53",
+   "brand": "Gösser",
+   "product": "Gösser Alkoholfrei oder Naturradler 0,5 l",
+   "types": [
+    "Alkoholfrei",
+    "Radler"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.74,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "condition": "ab 12 Flaschen je 0,74 €",
+   "pack": "Flasche",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
    "id": "goesser-billa-033-kw51",
@@ -444,6 +474,35 @@
    "condition": "Kiste 20 x 0,5 l"
   },
   {
+   "id": "goesser-hofer-20-kw53",
+   "brand": "Gösser",
+   "product": "Gösser Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Laut hofer.at Mo 28.12.–Sa 2.1. (marktguru nennt Ende 31.12.)",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "goesser-interspar-033-kw52",
    "brand": "Gösser",
    "product": "Gösser Märzen, Naturradler Zitrone (auch alkoholfrei) oder Naturgold 0,33 l Einweg",
@@ -473,36 +532,6 @@
    "url": "https://www.marktguru.at/b/goesser",
    "regular": 1.29,
    "pack": "Flasche"
-  },
-  {
-   "id": "goesser-lidl-20-kw52",
-   "brand": "Gösser",
-   "product": "Gösser Märzen",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Lidl",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 14.4,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-22",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "note": "Mit Lidl Plus App 13,60 €; Mit Lidl Plus 13,60 €",
-   "url": "https://www.lidl.at/p/goesser-bier-oder-radler/p66000439012",
-   "retailerUrl": "https://www.lidl.at/l/de/flugblatt/ab-donnerstag-17-12-flugblatt-nat/ar/0"
   },
   {
    "id": "goesser-naturgold-billa-05-kw51",
@@ -848,6 +877,34 @@
    "url": "https://www.marktguru.at/b/kaiser"
   },
   {
+   "id": "kuehles-blondes-hofer-20-kw53",
+   "brand": "Ottakringer",
+   "product": "Ottakringer Kühles Blondes Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "moretti-eurospar-05-kw51",
    "brand": "Birra Moretti",
    "product": "Birra Moretti 0,5 l",
@@ -1047,6 +1104,34 @@
    ],
    "pack": "Flasche",
    "note": "Laut hofer.at Fr/Sa 18.–19.12. und Mo–Do 21.–24.12.",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "puntigamer-hofer-20-kw53",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.0,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-31",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
    "url": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
@@ -1493,6 +1578,62 @@
    "note": "Auch 6er-Träger"
   },
   {
+   "id": "stiegl-hofer-033-kw53",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "stiegl-hofer-20-kw53",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "stiegl-interspar-20-kw52",
    "brand": "Stiegl",
    "product": "Stiegl Goldbräu oder Hell",
@@ -1766,6 +1907,34 @@
    "url": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
+   "id": "wieselburger-hofer-20-kw53",
+   "brand": "Wieselburger",
+   "product": "Wieselburger Gold 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.2,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-31",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "wieselburger-interspar-033-kw52",
    "brand": "Wieselburger",
    "product": "Wieselburger Gold 0,33 l Einweg",
@@ -1966,6 +2135,34 @@
    "condition": "Kiste 20 x 0,5 l"
   },
   {
+   "id": "zipfer-hofer-20-kw53",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2026-12-31",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
    "id": "zipfer-lidl-20-kw53",
    "brand": "Zipfer",
    "product": "Zipfer Märzen 20 × 0,5 l",
@@ -2065,7 +2262,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin gültig: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Bier nicht ausgeschlossen, Extrem-Aktionen (z. B. Puntigamer 0,59 €) aber schon. Ob das Flugblatt 17.–24.12. Gutscheine enthält, ist nicht bestätigt (geprüft 22.12.).",
+   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin gültig: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Bier nicht ausgeschlossen, Extrem-Aktionen (z. B. Puntigamer 0,59 €) aber schon. Ob das Flugblatt 17.–24.12. Gutscheine enthält, ist nicht bestätigt (geprüft 23.12.).",
    "states": [
     "W",
     "NOE",
@@ -2088,7 +2285,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf (geprüft 22.12.). Nach einer technischen Störung der jö App ist der Rabattsammler laut BILLA wieder verfügbar.",
+   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf (geprüft 23.12.). Nach einer technischen Störung der jö App ist der Rabattsammler laut BILLA wieder verfügbar.",
    "states": [
     "W",
     "NOE",
@@ -2129,7 +2326,7 @@
   }
  ],
  "meta": {
-  "label": "22. Dezember 2026",
+  "label": "23. Dezember 2026",
   "week": "KW 52 · Flugblätter 17.12.–02.01.",
   "sources": [
    {
