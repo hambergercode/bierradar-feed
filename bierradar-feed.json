@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-23T05:39:05+01:00",
+ "generatedAt": "2026-12-24T05:38:55+01:00",
  "deals": [
   {
    "id": "corona-billaplus-0355-kw51",
@@ -153,6 +153,36 @@
    ]
   },
   {
+   "id": "egger-penny-05-kw53",
+   "brand": "Egger",
+   "product": "Egger Märzen 0,5 l Dose",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.49,
+   "validFrom": "2026-12-31",
+   "validTo": "2027-01-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "url": "https://www.penny.at/produkte/maerzen-78543830",
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
+  },
+  {
    "id": "franziskaner-interspar-20-kw51",
    "brand": "Franziskaner",
    "product": "Franziskaner Weissbier Hell, Dunkel oder Alkoholfrei 20 × 0,5 l",
@@ -181,6 +211,36 @@
    "url": "https://www.marktguru.at/rc/interspar/bier",
    "regular": 25.8,
    "pack": "Flasche"
+  },
+  {
+   "id": "gambrinus-penny-05-kw53",
+   "brand": "Gambrinus",
+   "product": "Gambrinus 0,5 l Dose (div. Sorten)",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.44,
+   "validFrom": "2026-12-31",
+   "validTo": "2027-01-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "url": "https://www.penny.at/produkte/gambrinus-78559017",
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
   },
   {
    "id": "goesser-adeg-20-kw52",
@@ -737,6 +797,36 @@
    "url": "https://www.marktguru.at/b/heineken"
   },
   {
+   "id": "heineken-penny-033-kw53",
+   "brand": "Heineken",
+   "product": "Heineken 0,33 l Flasche",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.89,
+   "validFrom": "2026-12-31",
+   "validTo": "2027-01-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "container": "Flasche",
+   "url": "https://www.penny.at/produkte/heineken-78114476",
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
+  },
+  {
    "id": "hirter-adeg-20-kw52",
    "brand": "Hirter",
    "product": "Hirter Privat Pils 20 × 0,5 l",
@@ -1217,7 +1307,7 @@
     "V"
    ],
    "pack": "Flasche",
-   "note": "Mit Lidl Plus App 13,40 €; laut lidl.at Aktion Mo 28.–Di 29.12. (marktguru nennt 27.–29.12.); Mit Lidl Plus 13,40 €",
+   "note": "Mit Lidl Plus App 13,40 €; laut lidl.at Aktion Mo 28.–Di 29.12. (marktguru nennt 27.–29.12.)",
    "url": "https://www.marktguru.at/b/puntigamer"
   },
   {
@@ -1248,7 +1338,38 @@
    "pack": "Flasche",
    "container": "Flasche",
    "url": "https://www.penny.at/produkte/puntigamer-bier-78432372",
-   "regular": 1.38
+   "regular": 1.38,
+   "condition": "ab 24 Flaschen"
+  },
+  {
+   "id": "puntigamer-penny-05-kw53",
+   "brand": "Puntigamer",
+   "product": "Puntigamer 0,5 l Dose",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.77,
+   "validFrom": "2026-12-31",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Dose",
+   "container": "Dose",
+   "url": "https://www.penny.at/produkte/puntigamer-78542228",
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
   },
   {
    "id": "schwechater-billa-05-kw51",
@@ -1366,36 +1487,6 @@
    "note": "Nur mit der MPREIS App; Preis je Dose beim Kauf von 24 Stück. Zeitraum laut marktguru; Einweg",
    "url": "https://www.marktguru.at/bl/schwechater/innsbruck",
    "retailerUrl": "https://www.mpreis.at/aktionen/aktuell/flugblatt-aktionen"
-  },
-  {
-   "id": "schwechater-penny-05-kw51",
-   "brand": "Schwechater",
-   "product": "Schwechater Bier",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Penny",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.49,
-   "regular": 1.38,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-23",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.marktguru.at/b/schwechater",
-   "condition": "ab 24 Dosen",
-   "pack": "Dose"
   },
   {
    "id": "schwechater-spar-05-kw51",
@@ -1690,9 +1781,9 @@
    "url": "https://www.marktguru.at/bl/stiegl/salzburg"
   },
   {
-   "id": "stiegl-penny-033-kw51",
+   "id": "stiegl-penny-033-kw53",
    "brand": "Stiegl",
-   "product": "Stiegl Goldbräu",
+   "product": "Stiegl Goldbräu 0,33 l Flasche",
    "types": [
     "Märzen"
    ],
@@ -1700,10 +1791,9 @@
    "format": "Einzel",
    "units": 1,
    "volumeL": 0.33,
-   "price": 0.99,
-   "regular": 1.29,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-23",
+   "price": 0.69,
+   "validFrom": "2026-12-31",
+   "validTo": "2027-01-05",
    "states": [
     "W",
     "NOE",
@@ -1715,9 +1805,10 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/rc/penny/bier",
-   "condition": "ab 24 Flaschen",
-   "pack": "Flasche"
+   "pack": "Flasche",
+   "container": "Flasche",
+   "url": "https://www.penny.at/produkte/goldbraeu-78623778",
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
   },
   {
    "id": "stiegl-penny-20-kw52",
@@ -2050,8 +2141,9 @@
    ],
    "pack": "Dose",
    "container": "Dose",
-   "url": "https://www.penny.at/kategorie/bier-und-radler-13026",
-   "regular": 1.45
+   "url": "https://www.penny.at/produkte/gold-78549543",
+   "regular": 1.45,
+   "condition": "ab 24 Dosen"
   },
   {
    "id": "wieselburger-spar-033-kw52",
@@ -2189,7 +2281,7 @@
     "V"
    ],
    "pack": "Flasche",
-   "note": "Mit Lidl Plus App 13,40 €; laut lidl.at Aktion Mo 28.–Di 29.12. (marktguru nennt 27.–29.12.); Mit Lidl Plus 13,40 €",
+   "note": "Mit Lidl Plus App 13,40 €; laut lidl.at Aktion Mo 28.–Di 29.12. (marktguru nennt 27.–29.12.)",
    "url": "https://www.marktguru.at/b/zipfer"
   },
   {
@@ -2221,6 +2313,36 @@
     "T",
     "V"
    ]
+  },
+  {
+   "id": "zwettler-penny-20-kw53",
+   "brand": "Zwettler",
+   "product": "Zwettler Stiftsbräu 20 × 0,5 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "Penny",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 9.8,
+   "validFrom": "2026-12-31",
+   "validTo": "2027-01-05",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Penny nennt „10 l Kiste“ zu 0,49 € je 0,5 l; Verfügbarkeit in deiner Filiale prüfen",
+   "url": "https://www.penny.at/produkte/stiftsbraeu-78754916",
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
   },
   {
    "id": "zwettler-spar-20-kw51",
@@ -2262,7 +2384,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin gültig: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Bier nicht ausgeschlossen, Extrem-Aktionen (z. B. Puntigamer 0,59 €) aber schon. Ob das Flugblatt 17.–24.12. Gutscheine enthält, ist nicht bestätigt (geprüft 23.12.).",
+   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin gültig: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Bier nicht ausgeschlossen, Extrem-Aktionen (z. B. Puntigamer 0,59 €) aber schon. Ob das Flugblatt 17.–24.12. Gutscheine enthält, ist nicht bestätigt (geprüft 24.12.).",
    "states": [
     "W",
     "NOE",
@@ -2285,7 +2407,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf (geprüft 23.12.). Nach einer technischen Störung der jö App ist der Rabattsammler laut BILLA wieder verfügbar.",
+   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf (geprüft 24.12.). Nach einer technischen Störung der jö App ist der Rabattsammler laut BILLA wieder verfügbar.",
    "states": [
     "W",
     "NOE",
@@ -2326,8 +2448,8 @@
   }
  ],
  "meta": {
-  "label": "23. Dezember 2026",
-  "week": "KW 52 · Flugblätter 17.12.–02.01.",
+  "label": "24. Dezember 2026",
+  "week": "KW 52 · Flugblätter 17.12.–05.01.",
   "sources": [
    {
     "name": "marktguru.at",

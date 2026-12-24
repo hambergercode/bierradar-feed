@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-23T05:39:05+01:00",
+ "generatedAt": "2026-12-24T05:38:55+01:00",
  "deals": [
   {
    "id": "alpirsbacher-spezial-rewe-20-kw52",
@@ -190,7 +190,9 @@
    ],
    "url": "https://www.kaufda.de/Lidl/Sortiment/Bier",
    "pack": "Dose",
-   "note": "Laut marktguru ab Mi 30.12.; der Lidl-Prospekt läuft 28.12.–02.01."
+   "note": "Laut Lidl-Prospekt Mi 30.12. bis Sa 2.1.",
+   "container": "Dose",
+   "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:lidl/naechste-woche/"
   },
   {
    "id": "becks-norma-6-kw53",
@@ -1174,7 +1176,11 @@
     "FR",
     "TUE"
    ],
-   "url": "https://www.marktguru.de/rc/lidl/bier"
+   "url": "https://www.marktguru.de/rc/lidl/bier",
+   "pack": "Flasche",
+   "condition": "8+1 gratis",
+   "note": "Einwegflaschen (Pfand 2,25 €); laut Lidl-Prospekt KW 53",
+   "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:lidl/naechste-woche/"
   },
   {
    "id": "peroni-rewe-6-kw52",
@@ -1731,7 +1737,7 @@
   }
  ],
  "meta": {
-  "label": "23. Dezember 2026",
+  "label": "24. Dezember 2026",
   "week": "KW 52 · Prospekte 21.12.–03.01.",
   "sources": [
    {
@@ -1743,12 +1749,12 @@
     "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
    },
    {
-    "name": "kaufda.de Heidelberg Bier",
-    "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
+    "name": "Lidl-Prospekt KW 53 (discounto.de)",
+    "url": "https://www.discounto.de/Prospekte/Anbieter:lidl/naechste-woche/"
    },
    {
-    "name": "meinprospekt.de Bier (BW-Orte)",
-    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
+    "name": "kaufda.de Heidelberg Bier",
+    "url": "https://www.kaufda.de/Heidelberg-Neckar/Angebote/Bier"
    }
   ],
   "active": true
