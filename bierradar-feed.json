@@ -1,38 +1,7 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T05:38:55+01:00",
+ "generatedAt": "2026-12-25T05:41:01+01:00",
  "deals": [
-  {
-   "id": "corona-billaplus-0355-kw51",
-   "brand": "Corona",
-   "product": "Corona Extra oder Cero 0,0 % 0,355 l",
-   "types": [
-    "Lager",
-    "Alkoholfrei"
-   ],
-   "retailer": "BILLA PLUS",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.355,
-   "price": 1.11,
-   "regular": 2.22,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "pack": "Flasche",
-   "container": "Flasche",
-   "url": "https://www.marktguru.at/b/corona",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ]
-  },
   {
    "id": "corona-interspar-0355-kw51",
    "brand": "Corona",
@@ -95,64 +64,6 @@
    "pack": "Flasche"
   },
   {
-   "id": "egger-billa-05-kw51",
-   "brand": "Egger",
-   "product": "Egger Märzen, div. Sorten 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "BILLA",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.59,
-   "regular": 1.19,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "url": "https://www.marktguru.at/b/egger",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ]
-  },
-  {
-   "id": "egger-billaplus-05-kw51",
-   "brand": "Egger",
-   "product": "Egger Märzen, div. Sorten 0,5 l Dose",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "BILLA PLUS",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.59,
-   "regular": 1.19,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "pack": "Dose",
-   "container": "Dose",
-   "url": "https://www.marktguru.at/b/egger",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ]
-  },
-  {
    "id": "egger-penny-05-kw53",
    "brand": "Egger",
    "product": "Egger Märzen 0,5 l Dose",
@@ -181,6 +92,50 @@
    "container": "Dose",
    "url": "https://www.penny.at/produkte/maerzen-78543830",
    "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
+  },
+  {
+   "id": "fohrenburger-interspar-033-kw52",
+   "brand": "Fohrenburger",
+   "product": "Fohrenburger Jubiläum 0,33 l",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "Interspar",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.79,
+   "regular": 1.09,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "V"
+   ],
+   "pack": "Flasche",
+   "container": "Flasche",
+   "note": "Gesehen für Bregenz",
+   "url": "https://www.marktguru.at/bl/fohrenburger/bregenz"
+  },
+  {
+   "id": "fohrenburger-spar-033-kw52",
+   "brand": "Fohrenburger",
+   "product": "Fohrenburger Jubiläum 0,33 l",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "SPAR",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.79,
+   "regular": 1.09,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "V"
+   ],
+   "note": "Gesehen für Bregenz",
+   "url": "https://www.marktguru.at/bl/fohrenburger/bregenz"
   },
   {
    "id": "franziskaner-interspar-20-kw51",
@@ -303,50 +258,22 @@
    "url": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
-   "id": "goesser-billa-033-kw51",
+   "id": "goesser-billa-033-kw53",
    "brand": "Gösser",
-   "product": "Gösser Märzen, Naturgold oder Naturradler 0,33 l Einweg",
+   "product": "Gösser Märzen, Naturradler oder Naturgold 0,33 l Einweg",
    "types": [
     "Märzen",
-    "Alkoholfrei",
-    "Radler"
-   ],
-   "retailer": "BILLA",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.33,
-   "price": 0.64,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "container": "Einweg",
-   "url": "https://www.marktguru.at/b/goesser",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ]
-  },
-  {
-   "id": "goesser-billa-05-kw51",
-   "brand": "Gösser",
-   "product": "Gösser Märzen oder Naturgold 0,5 l",
-   "types": [
-    "Märzen",
+    "Radler",
     "Alkoholfrei"
    ],
    "retailer": "BILLA",
    "format": "Einzel",
    "units": 1,
-   "volumeL": 0.5,
-   "price": 0.74,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "volumeL": 0.33,
+   "price": 0.59,
+   "regular": 1.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -358,10 +285,10 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/rc/billa/bier"
+   "url": "https://www.marktguru.at/b/goesser"
   },
   {
-   "id": "goesser-billa-20-kw51",
+   "id": "goesser-billa-20-kw53",
    "brand": "Gösser",
    "product": "Gösser Märzen 20 × 0,5 l",
    "types": [
@@ -371,9 +298,9 @@
    "format": "Kiste",
    "units": 20,
    "volumeL": 0.5,
-   "price": 14.9,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "price": 14.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -385,25 +312,27 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/b/goesser",
    "pack": "Flasche",
-   "note": "Auch 6er-Träger"
+   "note": "Auch 6er-Träger",
+   "url": "https://www.marktguru.at/b/goesser"
   },
   {
-   "id": "goesser-billaplus-05-kw51",
+   "id": "goesser-billaplus-033-kw53",
    "brand": "Gösser",
-   "product": "Gösser Märzen oder Naturgold alkoholfrei 0,5 l Dose",
+   "product": "Gösser Märzen, Naturradler oder Naturgold 0,33 l Einweg",
    "types": [
     "Märzen",
+    "Radler",
     "Alkoholfrei"
    ],
    "retailer": "BILLA PLUS",
    "format": "Einzel",
    "units": 1,
-   "volumeL": 0.5,
-   "price": 0.74,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "volumeL": 0.33,
+   "price": 0.59,
+   "regular": 1.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -415,12 +344,10 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/rc/billa-plus/bier",
-   "pack": "Dose",
-   "container": "Dose"
+   "url": "https://www.marktguru.at/b/goesser"
   },
   {
-   "id": "goesser-billaplus-20-kw51",
+   "id": "goesser-billaplus-20-kw53",
    "brand": "Gösser",
    "product": "Gösser Märzen 20 × 0,5 l",
    "types": [
@@ -430,9 +357,9 @@
    "format": "Kiste",
    "units": 20,
    "volumeL": 0.5,
-   "price": 14.9,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "price": 14.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -444,94 +371,9 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/rc/billa-plus/bier",
    "pack": "Flasche",
-   "condition": "Kiste 20 x 0,5 l"
-  },
-  {
-   "id": "goesser-biostoff-billa-05-kw51",
-   "brand": "Gösser",
-   "product": "Gösser Bio Stoff 0,5 l",
-   "types": [
-    "Zwickl"
-   ],
-   "retailer": "BILLA",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.84,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "url": "https://www.marktguru.at/rc/billa/bier",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ]
-  },
-  {
-   "id": "goesser-hofer-033-kw52",
-   "brand": "Gösser",
-   "product": "Gösser Märzen oder Naturradler 0,33 l",
-   "types": [
-    "Märzen",
-    "Radler"
-   ],
-   "retailer": "Hofer",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.33,
-   "price": 0.64,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.marktguru.at/rc/hofer/bier",
-   "pack": "Flasche"
-  },
-  {
-   "id": "goesser-hofer-20-kw51",
-   "brand": "Gösser",
-   "product": "Gösser Märzen 20 × 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Hofer",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 13.8,
-   "validFrom": "2026-12-18",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.marktguru.at/rc/hofer/bier",
-   "pack": "Flasche",
-   "condition": "Kiste 20 x 0,5 l"
+   "note": "Auch 6er-Träger",
+   "url": "https://www.marktguru.at/b/goesser"
   },
   {
    "id": "goesser-hofer-20-kw53",
@@ -594,62 +436,28 @@
    "pack": "Flasche"
   },
   {
-   "id": "goesser-naturgold-billa-05-kw51",
+   "id": "goesser-mpreis-6-kw51",
    "brand": "Gösser",
-   "product": "Gösser Naturgold oder Naturradler 0,5 l",
+   "product": "Gösser Märzen 6 × 0,5 l",
    "types": [
-    "Alkoholfrei",
-    "Radler"
+    "Märzen"
    ],
-   "retailer": "BILLA",
-   "format": "Einzel",
-   "units": 1,
+   "retailer": "MPREIS",
+   "format": "Tray",
+   "units": 6,
    "volumeL": 0.5,
-   "price": 0.74,
+   "price": 4.47,
+   "regular": 8.94,
    "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "validTo": "2026-12-27",
    "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
     "T",
-    "V"
-   ],
-   "url": "https://www.marktguru.at/b/goesser"
-  },
-  {
-   "id": "goesser-naturgold-billaplus-033-kw51",
-   "brand": "Gösser",
-   "product": "Gösser Märzen, Naturgold oder Naturradler 0,33 l Einweg",
-   "types": [
-    "Märzen",
-    "Alkoholfrei",
-    "Radler"
-   ],
-   "retailer": "BILLA PLUS",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.33,
-   "price": 0.64,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
+    "V",
     "S",
-    "ST",
     "K",
-    "T",
-    "V"
+    "OOE"
    ],
-   "url": "https://www.marktguru.at/b/goesser",
-   "container": "Einweg"
+   "url": "https://www.marktguru.at/bl/goesser/innsbruck"
   },
   {
    "id": "goesser-spar-033-kw51",
@@ -769,34 +577,6 @@
    "container": "Dose"
   },
   {
-   "id": "heineken-lidl-12-kw52",
-   "brand": "Heineken",
-   "product": "Heineken Premium Lager 12 × 0,33 l",
-   "types": [
-    "Lager"
-   ],
-   "retailer": "Lidl",
-   "format": "Tray",
-   "units": 12,
-   "volumeL": 0.33,
-   "price": 9.99,
-   "validFrom": "2026-12-23",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "note": "Laut lidl.at Aktion Mi 23.–Do 24.12. (marktguru nennt 22.–24.12.)",
-   "url": "https://www.marktguru.at/b/heineken"
-  },
-  {
    "id": "heineken-penny-033-kw53",
    "brand": "Heineken",
    "product": "Heineken 0,33 l Flasche",
@@ -857,9 +637,31 @@
    "pack": "Flasche"
   },
   {
-   "id": "hirter-billaplus-20-kw51",
+   "id": "hirter-billa-20-kw53",
    "brand": "Hirter",
-   "product": "Hirter Märzen 20 × 0,5 l Mehrweg",
+   "product": "Hirter Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 15.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "K",
+    "T"
+   ],
+   "pack": "Flasche",
+   "note": "Nur in Kärnten und Osttirol; auch 6er-Träger",
+   "url": "https://www.marktguru.at/bl/hirter/klagenfurt"
+  },
+  {
+   "id": "hirter-billaplus-20-kw53",
+   "brand": "Hirter",
+   "product": "Hirter Märzen 20 × 0,5 l",
    "types": [
     "Märzen"
    ],
@@ -868,15 +670,37 @@
    "units": 20,
    "volumeL": 0.5,
    "price": 15.8,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "K",
     "T"
    ],
-   "url": "https://www.marktguru.at/rc/billa-plus/bier",
    "pack": "Flasche",
-   "note": "Nur in Kärnten und Osttirol"
+   "note": "Nur in Kärnten und Osttirol; auch 6er-Träger",
+   "url": "https://www.marktguru.at/bl/hirter/klagenfurt"
+  },
+  {
+   "id": "hirter-hello-billaplus-6-kw53",
+   "brand": "Hirter",
+   "product": "Hirter Hello 6 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.5,
+   "price": 5.34,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "K",
+    "T"
+   ],
+   "pack": "Flasche",
+   "note": "Gesehen für Klagenfurt; Region nicht angegeben",
+   "url": "https://www.marktguru.at/bl/hirter/klagenfurt"
   },
   {
    "id": "hirter-interspar-05-kw52",
@@ -908,6 +732,29 @@
    "pack": "Flasche"
   },
   {
+   "id": "hirter-maerzen-adeg-20-kw51",
+   "brand": "Hirter",
+   "product": "Hirter Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "ADEG",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 16.8,
+   "regular": 26.8,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "states": [
+    "K",
+    "ST"
+   ],
+   "pack": "Flasche",
+   "note": "ADEG Aktiv Märkte; Region nicht angegeben – Angebot in deiner Filiale prüfen",
+   "url": "https://www.marktguru.at/bl/hirter/klagenfurt"
+  },
+  {
    "id": "hirter-spar-05-kw51",
    "brand": "Hirter",
    "product": "Hirter Privat Pils 0,5 l",
@@ -936,35 +783,74 @@
    "note": "Nicht in Vorarlberg erhältlich"
   },
   {
-   "id": "kaiser-fasstyp-lidl-20-kw52",
+   "id": "kaiser-billa-20-kw53",
    "brand": "Kaiser",
-   "product": "Kaiser Fasstyp Märzen 20 × 0,5 l",
+   "product": "Kaiser Fasstyp 20 × 0,5 l",
    "types": [
     "Märzen"
    ],
-   "retailer": "Lidl",
+   "retailer": "BILLA",
    "format": "Kiste",
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "regular": 24.4,
-   "validFrom": "2026-12-23",
-   "validTo": "2026-12-24",
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
-    "W",
-    "NOE",
-    "B",
     "OOE",
     "S",
-    "ST",
-    "K",
-    "T",
-    "V"
+    "T"
    ],
-   "condition": "Max. Abgabemenge: 4 Kisten",
    "pack": "Flasche",
-   "note": "Laut lidl.at Aktion Mi 23.–Do 24.12. (marktguru nennt 22.–24.12.)",
-   "url": "https://www.marktguru.at/b/kaiser"
+   "note": "Gültig in Oberösterreich, Salzburg, Tirol und weiteren, bei marktguru abgeschnittenen Gebieten; auch 6er-Träger",
+   "url": "https://www.marktguru.at/bl/kaiser/linz"
+  },
+  {
+   "id": "kaiser-billaplus-20-kw53",
+   "brand": "Kaiser",
+   "product": "Kaiser Fasstyp 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "OOE",
+    "S",
+    "T"
+   ],
+   "pack": "Flasche",
+   "note": "Gültig in Oberösterreich, Salzburg, Tirol und weiteren, bei marktguru abgeschnittenen Gebieten; auch 6er-Träger",
+   "url": "https://www.marktguru.at/bl/kaiser/linz"
+  },
+  {
+   "id": "kaiser-mpreis-20-kw53",
+   "brand": "Kaiser",
+   "product": "Kaiser Fasstyp 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "MPREIS",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-06",
+   "states": [
+    "T",
+    "V",
+    "S",
+    "K",
+    "OOE"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.marktguru.at/bl/kaiser/innsbruck"
   },
   {
    "id": "kuehles-blondes-hofer-20-kw53",
@@ -995,6 +881,72 @@
    "url": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
+   "id": "mohrenbraeu-adeg-20-kw51",
+   "brand": "Mohrenbräu",
+   "product": "Mohrenbräu Spezial 20 × 0,5 l",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "ADEG",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 18.8,
+   "regular": 25.8,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "states": [
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "ADEG Aktiv Märkte; Region nicht angegeben – Angebot in deiner Filiale prüfen",
+   "url": "https://www.marktguru.at/bl/mohrenbraeu/bregenz"
+  },
+  {
+   "id": "mohrenbraeu-interspar-20-kw51",
+   "brand": "Mohrenbräu",
+   "product": "Mohrenbräu Spezial 20 × 0,5 l",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "Interspar",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 17.8,
+   "regular": 26.4,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "states": [
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Gesehen für Bregenz",
+   "url": "https://www.marktguru.at/bl/mohrenbraeu/bregenz"
+  },
+  {
+   "id": "mohrenbraeu-spar-20-kw51",
+   "brand": "Mohrenbräu",
+   "product": "Mohrenbräu Spezial 20 × 0,5 l",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "SPAR",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 17.8,
+   "regular": 26.4,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "states": [
+    "V"
+   ],
+   "pack": "Flasche",
+   "note": "Nur gültig in Vorarlberg",
+   "url": "https://www.marktguru.at/bl/mohrenbraeu/bregenz"
+  },
+  {
    "id": "moretti-eurospar-05-kw51",
    "brand": "Birra Moretti",
    "product": "Birra Moretti 0,5 l",
@@ -1023,46 +975,43 @@
    ]
   },
   {
-   "id": "ottakringer-29-billa-6-kw51",
-   "brand": "Ottakringer",
-   "product": "Ottakringer 2,9 % 6 × 0,5 l",
-   "retailer": "BILLA",
-   "format": "Tray",
-   "units": 6,
-   "volumeL": 0.5,
-   "price": 5.34,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "url": "https://www.marktguru.at/b/ottakringer",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "types": [
-    "Spezial"
-   ]
-  },
-  {
-   "id": "puntigamer-billa-05-kw51",
-   "brand": "Puntigamer",
-   "product": "Puntigamer Das Bierige Bier 0,5 l",
+   "id": "murauer-adeg-20-kw51",
+   "brand": "Murauer",
+   "product": "Murauer Märzen 20 × 0,5 l",
    "types": [
     "Märzen"
+   ],
+   "retailer": "ADEG",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 16.8,
+   "regular": 27.8,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "states": [
+    "ST",
+    "K"
+   ],
+   "pack": "Flasche",
+   "note": "ADEG Aktiv Märkte; Region nicht angegeben – Angebot in deiner Filiale prüfen",
+   "url": "https://www.marktguru.at/bl/murauer/graz"
+  },
+  {
+   "id": "ottakringer-billa-05-kw53",
+   "brand": "Ottakringer",
+   "product": "Ottakringer Helles 0,5 l",
+   "types": [
+    "Helles"
    ],
    "retailer": "BILLA",
    "format": "Einzel",
    "units": 1,
    "volumeL": 0.5,
-   "price": 0.59,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "price": 0.69,
+   "regular": 1.39,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -1074,14 +1023,91 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/b/puntigamer",
-   "regular": 1.54,
-   "pack": "Dose",
-   "condition": "ab 24 Dosen je 0,59 €",
-   "note": "Extrem Aktion"
+   "url": "https://www.marktguru.at/b/ottakringer"
   },
   {
-   "id": "puntigamer-billaplus-033-kw51",
+   "id": "ottakringer-billaplus-033-kw53",
+   "brand": "Ottakringer",
+   "product": "Ottakringer Helles 0,33 l Einweg",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "regular": 1.28,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/b/ottakringer"
+  },
+  {
+   "id": "ottakringer-billaplus-05-kw53",
+   "brand": "Ottakringer",
+   "product": "Ottakringer Helles 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.69,
+   "regular": 1.39,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/b/ottakringer"
+  },
+  {
+   "id": "puntigamer-billa-20-kw53",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "NOE",
+    "B",
+    "ST",
+    "K",
+    "T"
+   ],
+   "pack": "Flasche",
+   "note": "Regional: Niederösterreich, Burgenland und weitere (Text bei marktguru abgeschnitten; zuletzt auch Steiermark, Kärnten, Osttirol); auch 6er-Träger",
+   "url": "https://www.marktguru.at/bl/puntigamer/graz"
+  },
+  {
+   "id": "puntigamer-billaplus-033-kw53",
    "brand": "Puntigamer",
    "product": "Puntigamer Märzen 0,33 l Einweg",
    "types": [
@@ -1092,58 +1118,20 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.69,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.marktguru.at/rc/billa-plus/bier",
    "regular": 1.38,
-   "pack": "Flasche",
-   "container": "Einweg"
-  },
-  {
-   "id": "puntigamer-billaplus-05-kw51",
-   "brand": "Puntigamer",
-   "product": "Puntigamer Das Bierige Bier 0,5 l Dose",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "BILLA PLUS",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.59,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
-    "W",
-    "NOE",
     "B",
-    "OOE",
-    "S",
     "ST",
     "K",
-    "T",
-    "V"
+    "T"
    ],
-   "url": "https://www.marktguru.at/b/puntigamer",
-   "regular": 1.54,
-   "pack": "Dose",
-   "container": "Dose",
-   "condition": "ab 24 Dosen je 0,59 €",
-   "note": "Extrem Aktion"
+   "note": "Steiermark, Kärnten, Osttirol, südliches Burgenland",
+   "url": "https://www.marktguru.at/bl/puntigamer/graz"
   },
   {
-   "id": "puntigamer-billaplus-20-kw51",
+   "id": "puntigamer-billaplus-20-kw53",
    "brand": "Puntigamer",
    "product": "Puntigamer Märzen 20 × 0,5 l",
    "types": [
@@ -1153,9 +1141,9 @@
    "format": "Kiste",
    "units": 20,
    "volumeL": 0.5,
-   "price": 14.8,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "NOE",
     "B",
@@ -1163,38 +1151,9 @@
     "K",
     "T"
    ],
-   "url": "https://www.marktguru.at/rc/billa-plus/bier",
    "pack": "Flasche",
-   "note": "Nur in NÖ, Burgenland, Steiermark, Kärnten und Osttirol"
-  },
-  {
-   "id": "puntigamer-hofer-20-kw51",
-   "brand": "Puntigamer",
-   "product": "Puntigamer Märzen 20 × 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Hofer",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 14.0,
-   "validFrom": "2026-12-18",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "pack": "Flasche",
-   "note": "Laut hofer.at Fr/Sa 18.–19.12. und Mo–Do 21.–24.12.",
-   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+   "note": "Regional: Niederösterreich, Burgenland und weitere (Text bei marktguru abgeschnitten; zuletzt auch Steiermark, Kärnten, Osttirol); auch 6er-Träger",
+   "url": "https://www.marktguru.at/bl/puntigamer/graz"
   },
   {
    "id": "puntigamer-hofer-20-kw53",
@@ -1223,6 +1182,30 @@
    ],
    "pack": "Flasche",
    "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "puntigamer-interspar-033-kw52",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Märzen 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Interspar",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.71,
+   "regular": 1.42,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "B",
+    "ST",
+    "K",
+    "T"
+   ],
+   "note": "Gesehen für Graz; Region nicht angegeben – in deiner Filiale prüfen",
+   "url": "https://www.marktguru.at/bl/puntigamer/graz"
   },
   {
    "id": "puntigamer-interspar-20-kw51",
@@ -1254,34 +1237,6 @@
    "pack": "Flasche"
   },
   {
-   "id": "puntigamer-lidl-12-kw52",
-   "brand": "Puntigamer",
-   "product": "Puntigamer Märzen 12 × 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Lidl",
-   "format": "Tray",
-   "units": 12,
-   "volumeL": 0.5,
-   "price": 8.99,
-   "validFrom": "2026-12-23",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "note": "Mit Lidl Plus App 7,99 €; Laut lidl.at Aktion Mi 23.–Do 24.12. (marktguru nennt 22.–24.12.); Mit Lidl Plus 7,99 €",
-   "url": "https://www.marktguru.at/b/puntigamer"
-  },
-  {
    "id": "puntigamer-lidl-20-kw53",
    "brand": "Puntigamer",
    "product": "Puntigamer Märzen 20 × 0,5 l",
@@ -1309,6 +1264,54 @@
    "pack": "Flasche",
    "note": "Mit Lidl Plus App 13,40 €; laut lidl.at Aktion Mo 28.–Di 29.12. (marktguru nennt 27.–29.12.)",
    "url": "https://www.marktguru.at/b/puntigamer"
+  },
+  {
+   "id": "puntigamer-panther-billa-05-kw53",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Panther 0,5 l",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "BILLA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "regular": 1.59,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "B",
+    "ST",
+    "K",
+    "T"
+   ],
+   "note": "Kärnten, Osttirol, Steiermark, südliches Burgenland",
+   "url": "https://www.marktguru.at/bl/puntigamer/graz"
+  },
+  {
+   "id": "puntigamer-panther-billaplus-05-kw53",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Panther 0,5 l",
+   "types": [
+    "Spezial"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "regular": 1.59,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "B",
+    "ST",
+    "K",
+    "T"
+   ],
+   "note": "Kärnten, Osttirol, Steiermark, südliches Burgenland",
+   "url": "https://www.marktguru.at/bl/puntigamer/graz"
   },
   {
    "id": "puntigamer-penny-033-kw52",
@@ -1372,92 +1375,53 @@
    "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
   },
   {
-   "id": "schwechater-billa-05-kw51",
-   "brand": "Schwechater",
-   "product": "Schwechater Bier oder Alkoholfrei 0,5 l",
-   "types": [
-    "Märzen",
-    "Alkoholfrei"
-   ],
-   "retailer": "BILLA",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.69,
-   "regular": 1.38,
-   "validFrom": "2026-12-16",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.marktguru.at/bl/schwechater/spittal"
-  },
-  {
-   "id": "schwechater-billaplus-05-kw51",
-   "brand": "Schwechater",
-   "product": "Schwechater Bier oder Alkoholfrei 0,5 l Dose",
-   "types": [
-    "Märzen",
-    "Alkoholfrei"
-   ],
-   "retailer": "BILLA PLUS",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.69,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B",
-    "OOE",
-    "S",
-    "ST",
-    "K",
-    "T",
-    "V"
-   ],
-   "url": "https://www.marktguru.at/rc/billa-plus/bier",
-   "regular": 1.38,
-   "pack": "Dose",
-   "container": "Dose"
-  },
-  {
-   "id": "schwechater-hofer-05-kw52",
-   "brand": "Schwechater",
-   "product": "Schwechater Märzenbier 0,5 l",
+   "id": "puntigamer-spar-033-kw52",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Märzen 0,33 l",
    "types": [
     "Märzen"
    ],
-   "retailer": "Hofer",
+   "retailer": "SPAR",
    "format": "Einzel",
    "units": 1,
-   "volumeL": 0.5,
-   "price": 0.69,
-   "validFrom": "2026-12-21",
-   "validTo": "2026-12-24",
+   "volumeL": 0.33,
+   "price": 0.71,
+   "regular": 1.42,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
    "states": [
-    "W",
-    "NOE",
     "B",
-    "OOE",
-    "S",
     "ST",
     "K",
-    "T",
-    "V"
+    "T"
    ],
-   "url": "https://www.marktguru.at/b/schwechater",
-   "pack": "Dose"
+   "note": "Gesehen für Graz; Region nicht angegeben – in deiner Filiale prüfen",
+   "url": "https://www.marktguru.at/bl/puntigamer/graz"
+  },
+  {
+   "id": "puntigamer-spar-20-kw51",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "SPAR",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "regular": 29.8,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "states": [
+    "B",
+    "ST",
+    "K",
+    "T"
+   ],
+   "pack": "Flasche",
+   "note": "Steiermark, Burgenland, Kärnten, Osttirol",
+   "url": "https://www.marktguru.at/bl/puntigamer/graz"
   },
   {
    "id": "schwechater-mpreis-05-kw51",
@@ -1487,6 +1451,79 @@
    "note": "Nur mit der MPREIS App; Preis je Dose beim Kauf von 24 Stück. Zeitraum laut marktguru; Einweg",
    "url": "https://www.marktguru.at/bl/schwechater/innsbruck",
    "retailerUrl": "https://www.mpreis.at/aktionen/aktuell/flugblatt-aktionen"
+  },
+  {
+   "id": "schwechater-mpreis-05-kw53",
+   "brand": "Schwechater",
+   "product": "Schwechater Bier 0,5 l Einweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "MPREIS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.69,
+   "regular": 1.39,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-06",
+   "states": [
+    "T",
+    "V",
+    "S",
+    "K",
+    "OOE"
+   ],
+   "url": "https://www.marktguru.at/bl/schwechater/innsbruck"
+  },
+  {
+   "id": "schwechater-mpreis-12-kw53",
+   "brand": "Schwechater",
+   "product": "Schwechater Bier 12 × 0,33 l Einweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "MPREIS",
+   "format": "Tray",
+   "units": 12,
+   "volumeL": 0.33,
+   "price": 6.78,
+   "regular": 13.56,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-06",
+   "states": [
+    "T",
+    "V",
+    "S",
+    "K",
+    "OOE"
+   ],
+   "url": "https://www.marktguru.at/bl/schwechater/innsbruck"
+  },
+  {
+   "id": "schwechater-mpreis-20-kw53",
+   "brand": "Schwechater",
+   "product": "Schwechater Bier 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "MPREIS",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 12.6,
+   "regular": 23.6,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-06",
+   "states": [
+    "T",
+    "V",
+    "S",
+    "K",
+    "OOE"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.marktguru.at/bl/schwechater/innsbruck"
   },
   {
    "id": "schwechater-spar-05-kw51",
@@ -1550,20 +1587,21 @@
    "url": "https://www.marktguru.at/bl/stiegl/salzburg"
   },
   {
-   "id": "stiegl-billa-033-kw51",
+   "id": "stiegl-billa-033-kw53",
    "brand": "Stiegl",
-   "product": "Stiegl Hell oder Goldbräu 0,33 l Einweg",
+   "product": "Stiegl Goldbräu oder Hell 0,33 l Einweg",
    "types": [
-    "Helles",
-    "Märzen"
+    "Märzen",
+    "Helles"
    ],
    "retailer": "BILLA",
    "format": "Einzel",
    "units": 1,
    "volumeL": 0.33,
    "price": 0.86,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "regular": 1.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -1575,25 +1613,23 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/b/stiegl",
-   "regular": 1.29,
-   "container": "Einweg"
+   "url": "https://www.marktguru.at/b/stiegl"
   },
   {
-   "id": "stiegl-billa-20-kw51",
+   "id": "stiegl-billa-05-kw53",
    "brand": "Stiegl",
-   "product": "Stiegl Goldbräu oder Hell 20 × 0,5 l",
+   "product": "Stiegl Goldbräu, ausgewählte Sorten 0,5 l",
    "types": [
-    "Märzen",
-    "Helles"
+    "Märzen"
    ],
    "retailer": "BILLA",
-   "format": "Kiste",
-   "units": 20,
+   "format": "Einzel",
+   "units": 1,
    "volumeL": 0.5,
-   "price": 13.8,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "price": 0.79,
+   "regular": 1.59,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -1605,11 +1641,10 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/b/stiegl",
-   "pack": "Flasche"
+   "url": "https://www.marktguru.at/b/stiegl"
   },
   {
-   "id": "stiegl-billaplus-033-kw51",
+   "id": "stiegl-billaplus-033-kw53",
    "brand": "Stiegl",
    "product": "Stiegl Goldbräu oder Hell 0,33 l Einweg",
    "types": [
@@ -1621,8 +1656,9 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.86,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "regular": 1.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -1634,25 +1670,23 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/b/stiegl",
-   "regular": 1.29,
-   "pack": "Flasche",
-   "container": "Einweg"
+   "url": "https://www.marktguru.at/b/stiegl"
   },
   {
-   "id": "stiegl-billaplus-20-kw51",
+   "id": "stiegl-billaplus-05-kw53",
    "brand": "Stiegl",
-   "product": "Stiegl Goldbräu 20 × 0,5 l",
+   "product": "Stiegl Goldbräu, ausgewählte Sorten 0,5 l",
    "types": [
     "Märzen"
    ],
    "retailer": "BILLA PLUS",
-   "format": "Kiste",
-   "units": 20,
+   "format": "Einzel",
+   "units": 1,
    "volumeL": 0.5,
-   "price": 13.8,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "price": 0.79,
+   "regular": 1.59,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -1664,9 +1698,7 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/rc/billa-plus/bier",
-   "pack": "Flasche",
-   "note": "Auch 6er-Träger"
+   "url": "https://www.marktguru.at/b/stiegl"
   },
   {
    "id": "stiegl-hofer-033-kw53",
@@ -1756,29 +1788,29 @@
    "validFrom": "2026-12-22"
   },
   {
-   "id": "stiegl-maximarkt-20-kw51",
+   "id": "stiegl-mpreis-20-kw51",
    "brand": "Stiegl",
    "product": "Stiegl Goldbräu oder Hell 20 × 0,5 l",
    "types": [
     "Märzen",
     "Helles"
    ],
-   "retailer": "Maximarkt",
+   "retailer": "MPREIS",
    "format": "Kiste",
    "units": 20,
    "volumeL": 0.5,
    "price": 14.8,
-   "regular": 29.6,
-   "validFrom": "2026-12-16",
-   "validTo": "2026-12-24",
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-27",
    "states": [
-    "OOE",
-    "S"
+    "T",
+    "V",
+    "S",
+    "K",
+    "OOE"
    ],
-   "condition": "max. 4 Kisten",
    "pack": "Flasche",
-   "container": "Mehrweg",
-   "url": "https://www.marktguru.at/bl/stiegl/salzburg"
+   "url": "https://www.marktguru.at/bl/stiegl/innsbruck"
   },
   {
    "id": "stiegl-penny-033-kw53",
@@ -1842,6 +1874,31 @@
    "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
   },
   {
+   "id": "stiegl-radler-mpreis-12-kw53",
+   "brand": "Stiegl",
+   "product": "Stiegl Radler Zitrone oder Radler 0,0 % 12 × 0,33 l Einweg",
+   "types": [
+    "Radler",
+    "Alkoholfrei"
+   ],
+   "retailer": "MPREIS",
+   "format": "Tray",
+   "units": 12,
+   "volumeL": 0.33,
+   "price": 8.99,
+   "regular": 15.48,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-06",
+   "states": [
+    "T",
+    "V",
+    "S",
+    "K",
+    "OOE"
+   ],
+   "url": "https://www.marktguru.at/bl/stiegl/innsbruck"
+  },
+  {
    "id": "stiegl-spar-20-kw51",
    "brand": "Stiegl",
    "product": "Stiegl Goldbräu oder Hell 20 × 0,5 l",
@@ -1872,7 +1929,7 @@
    "pack": "Flasche"
   },
   {
-   "id": "wieselburger-billa-033-kw51",
+   "id": "wieselburger-billa-033-kw53",
    "brand": "Wieselburger",
    "product": "Wieselburger Gold 0,33 l Einweg",
    "types": [
@@ -1883,105 +1940,32 @@
    "units": 1,
    "volumeL": 0.33,
    "price": 0.64,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
+   "regular": 1.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
     "B"
    ],
-   "url": "https://www.marktguru.at/b/wieselburger",
-   "regular": 1.29,
-   "container": "Einweg",
-   "note": "Wien, Niederösterreich, nördliches Burgenland"
+   "note": "Wien, Niederösterreich, nördliches Burgenland",
+   "url": "https://www.marktguru.at/b/wieselburger"
   },
   {
-   "id": "wieselburger-billa-20-kw51",
+   "id": "wieselburger-billa-05-kw53",
    "brand": "Wieselburger",
-   "product": "Wieselburger Gold 20 × 0,5 l",
+   "product": "Wieselburger Gold 0,5 l",
    "types": [
     "Märzen"
    ],
    "retailer": "BILLA",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 13.8,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B"
-   ],
-   "url": "https://www.marktguru.at/b/wieselburger",
-   "regular": 20.1,
-   "pack": "Flasche",
-   "note": "Wien, Niederösterreich, nördliches Burgenland"
-  },
-  {
-   "id": "wieselburger-billaplus-033-kw51",
-   "brand": "Wieselburger",
-   "product": "Wieselburger Gold 0,33 l Dose",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "BILLA PLUS",
    "format": "Einzel",
    "units": 1,
-   "volumeL": 0.33,
-   "price": 0.64,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B"
-   ],
-   "url": "https://www.marktguru.at/rc/billa-plus/bier",
-   "regular": 1.29,
-   "pack": "Dose",
-   "container": "Dose",
-   "note": "Wien, Niederösterreich, nördliches Burgenland"
-  },
-  {
-   "id": "wieselburger-billaplus-20-kw51",
-   "brand": "Wieselburger",
-   "product": "Wieselburger Gold 20 × 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "BILLA PLUS",
-   "format": "Kiste",
-   "units": 20,
    "volumeL": 0.5,
-   "price": 13.8,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "states": [
-    "W",
-    "NOE",
-    "B"
-   ],
-   "url": "https://www.marktguru.at/rc/billa-plus/bier",
-   "regular": 20.1,
-   "pack": "Flasche",
-   "note": "Wien, Niederösterreich, nördliches Burgenland; auch 6er-Träger"
-  },
-  {
-   "id": "wieselburger-hofer-20-kw51",
-   "brand": "Wieselburger",
-   "product": "Wieselburger Gold 20 × 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "Hofer",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 13.2,
-   "validFrom": "2026-12-18",
-   "validTo": "2026-12-24",
+   "price": 0.69,
+   "regular": 1.45,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
     "W",
     "NOE",
@@ -1993,9 +1977,104 @@
     "T",
     "V"
    ],
+   "url": "https://www.marktguru.at/b/wieselburger"
+  },
+  {
+   "id": "wieselburger-billa-20-kw53",
+   "brand": "Wieselburger",
+   "product": "Wieselburger Gold 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B"
+   ],
    "pack": "Flasche",
-   "note": "Laut hofer.at Fr/Sa 18.–19.12. und Mo–Do 21.–24.12.",
-   "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+   "note": "Wien, Niederösterreich, nördliches Burgenland; auch 6er-Träger",
+   "url": "https://www.marktguru.at/b/wieselburger"
+  },
+  {
+   "id": "wieselburger-billaplus-033-kw53",
+   "brand": "Wieselburger",
+   "product": "Wieselburger Gold 0,33 l Einweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.64,
+   "regular": 1.29,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B"
+   ],
+   "note": "Wien, Niederösterreich, nördliches Burgenland",
+   "url": "https://www.marktguru.at/b/wieselburger"
+  },
+  {
+   "id": "wieselburger-billaplus-05-kw53",
+   "brand": "Wieselburger",
+   "product": "Wieselburger Gold 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.69,
+   "regular": 1.45,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/b/wieselburger"
+  },
+  {
+   "id": "wieselburger-billaplus-20-kw53",
+   "brand": "Wieselburger",
+   "product": "Wieselburger Gold 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B"
+   ],
+   "pack": "Flasche",
+   "note": "Wien, Niederösterreich, nördliches Burgenland; auch 6er-Träger",
+   "url": "https://www.marktguru.at/b/wieselburger"
   },
   {
    "id": "wieselburger-hofer-20-kw53",
@@ -2198,33 +2277,96 @@
    "note": "Nur gültig in Wien und Niederösterreich"
   },
   {
-   "id": "zipfer-hofer-20-kw51",
+   "id": "zipfer-billa-033-kw53",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 0,33 l Einweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.62,
+   "regular": 1.25,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "OOE",
+    "S",
+    "T"
+   ],
+   "note": "Region bei marktguru nicht angegeben (bei BILLA PLUS nur OÖ, Salzburg und Tirol) – in deiner Filiale prüfen",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
+  },
+  {
+   "id": "zipfer-billa-20-kw53",
    "brand": "Zipfer",
    "product": "Zipfer Märzen 20 × 0,5 l",
    "types": [
     "Märzen"
    ],
-   "retailer": "Hofer",
+   "retailer": "BILLA",
    "format": "Kiste",
    "units": 20,
    "volumeL": 0.5,
    "price": 13.8,
-   "validFrom": "2026-12-18",
-   "validTo": "2026-12-24",
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
    "states": [
-    "W",
-    "NOE",
-    "B",
     "OOE",
     "S",
-    "ST",
-    "K",
-    "T",
-    "V"
+    "T"
    ],
-   "url": "https://www.marktguru.at/b/zipfer",
    "pack": "Flasche",
-   "condition": "Kiste 20 x 0,5 l"
+   "note": "Gültig in Oberösterreich, Salzburg und Tirol; auch 6er-Träger",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
+  },
+  {
+   "id": "zipfer-billaplus-033-kw53",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 0,33 l Einweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.62,
+   "regular": 1.25,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "OOE",
+    "S",
+    "T"
+   ],
+   "note": "Gültig in Oberösterreich, Salzburg und Tirol",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
+  },
+  {
+   "id": "zipfer-billaplus-20-kw53",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "OOE",
+    "S",
+    "T"
+   ],
+   "pack": "Flasche",
+   "note": "Gültig in Oberösterreich, Salzburg und Tirol; auch 6er-Träger",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
   },
   {
    "id": "zipfer-hofer-20-kw53",
@@ -2253,6 +2395,55 @@
    ],
    "pack": "Flasche",
    "url": "https://www.hofer.at/flugblatt/bier-aktionen"
+  },
+  {
+   "id": "zipfer-interspar-033-kw52",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Interspar",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.62,
+   "regular": 1.25,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "T",
+    "S",
+    "OOE"
+   ],
+   "pack": "Flasche",
+   "container": "Flasche",
+   "note": "Gesehen für Linz und Innsbruck; Region nicht angegeben",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
+  },
+  {
+   "id": "zipfer-interspar-20-kw51",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 20 × 0,5 l Mehrweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Interspar",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "regular": 28.0,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "states": [
+    "T",
+    "S",
+    "OOE"
+   ],
+   "pack": "Flasche",
+   "note": "Gesehen für Linz und Innsbruck; auch 6er-Träger: ab 2 Trägern je 4,14 €",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
   },
   {
    "id": "zipfer-lidl-20-kw53",
@@ -2285,6 +2476,169 @@
    "url": "https://www.marktguru.at/b/zipfer"
   },
   {
+   "id": "zipfer-maximarkt-033-kw52",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 0,33 l Einweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Maximarkt",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.62,
+   "regular": 1.25,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "OOE",
+    "S"
+   ],
+   "pack": "Flasche",
+   "container": "Flasche",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
+  },
+  {
+   "id": "zipfer-maximarkt-20-kw52",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Maximarkt",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "regular": 28.0,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "OOE",
+    "S"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
+  },
+  {
+   "id": "zipfer-mpreis-12-kw53",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 12 × 0,33 l Einweg",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "MPREIS",
+   "format": "Tray",
+   "units": 12,
+   "volumeL": 0.33,
+   "price": 8.1,
+   "regular": 16.2,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-06",
+   "states": [
+    "T",
+    "V",
+    "S",
+    "K",
+    "OOE"
+   ],
+   "url": "https://www.marktguru.at/bl/zipfer/innsbruck"
+  },
+  {
+   "id": "zipfer-mpreis-20-kw53",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "MPREIS",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.0,
+   "regular": 28.0,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-06",
+   "states": [
+    "T",
+    "V",
+    "S",
+    "K",
+    "OOE"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.marktguru.at/bl/zipfer/innsbruck"
+  },
+  {
+   "id": "zipfer-spar-033-kw52",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "SPAR",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.62,
+   "regular": 1.25,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "T",
+    "S",
+    "OOE"
+   ],
+   "note": "Gesehen für Linz und Innsbruck; Region nicht angegeben",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
+  },
+  {
+   "id": "zipfer-spar-20-kw51",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "SPAR",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "regular": 28.0,
+   "validFrom": "2026-12-17",
+   "validTo": "2027-01-02",
+   "states": [
+    "T",
+    "S",
+    "OOE"
+   ],
+   "pack": "Flasche",
+   "note": "Nur in Nordtirol, Salzburg und Oberösterreich",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
+  },
+  {
+   "id": "zipfer-urtyp-maximarkt-20-kw52",
+   "brand": "Zipfer",
+   "product": "Zipfer Urtyp 20 × 0,5 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "Maximarkt",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.3,
+   "regular": 28.6,
+   "validFrom": "2026-12-22",
+   "validTo": "2027-01-02",
+   "states": [
+    "OOE",
+    "S"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.marktguru.at/bl/zipfer/linz"
+  },
+  {
    "id": "zwettler-adeg-20-kw51",
    "brand": "Zwettler",
    "product": "Zwettler Export Lager 20 × 0,5 l",
@@ -2313,6 +2667,52 @@
     "T",
     "V"
    ]
+  },
+  {
+   "id": "zwettler-billa-20-kw53",
+   "brand": "Zwettler",
+   "product": "Zwettler Export Lager 20 × 0,5 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "BILLA",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B"
+   ],
+   "pack": "Flasche",
+   "note": "Wien, Niederösterreich, nördliches Burgenland; auch 6er-Träger",
+   "url": "https://www.marktguru.at/b/zwettler"
+  },
+  {
+   "id": "zwettler-billaplus-20-kw53",
+   "brand": "Zwettler",
+   "product": "Zwettler Export Lager 20 × 0,5 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "BILLA PLUS",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.8,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "W",
+    "NOE",
+    "B"
+   ],
+   "pack": "Flasche",
+   "note": "Wien, Niederösterreich, nördliches Burgenland; auch 6er-Träger",
+   "url": "https://www.marktguru.at/b/zwettler"
   },
   {
    "id": "zwettler-penny-20-kw53",
@@ -2384,7 +2784,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin gültig: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Bier nicht ausgeschlossen, Extrem-Aktionen (z. B. Puntigamer 0,59 €) aber schon. Ob das Flugblatt 17.–24.12. Gutscheine enthält, ist nicht bestätigt (geprüft 24.12.).",
+   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin im Programm: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Extrem- und Gratis-Aktionen ausgeschlossen. Ein konkreter Zeitraum ist dort nicht genannt (geprüft 25.12.).",
    "states": [
     "W",
     "NOE",
@@ -2407,7 +2807,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf (geprüft 24.12.). Nach einer technischen Störung der jö App ist der Rabattsammler laut BILLA wieder verfügbar.",
+   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf (geprüft 25.12.).",
    "states": [
     "W",
     "NOE",
@@ -2448,8 +2848,8 @@
   }
  ],
  "meta": {
-  "label": "24. Dezember 2026",
-  "week": "KW 52 · Flugblätter 17.12.–05.01.",
+  "label": "25. Dezember 2026",
+  "week": "KW 52 · Flugblätter 17.12.–06.01.",
   "sources": [
    {
     "name": "marktguru.at",
@@ -2460,8 +2860,8 @@
     "url": "https://www.hofer.at/flugblatt/bier-aktionen"
    },
    {
-    "name": "marktguru.at Lidl",
-    "url": "https://www.marktguru.at/rc/lidl/bier"
+    "name": "marktguru.at Zipfer Linz",
+    "url": "https://www.marktguru.at/bl/zipfer/linz"
    },
    {
     "name": "PENNY Bier & Radler",
