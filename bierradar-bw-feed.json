@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-25T05:41:01+01:00",
+ "generatedAt": "2026-12-26T05:37:05+01:00",
  "deals": [
   {
    "id": "alpirsbacher-helles-rewe-6-kw53",
@@ -45,6 +45,56 @@
    "pack": "Flasche",
    "note": "Gesehen im Netto-Prospekt für Offenburg, Konstanz und Reutlingen; evtl. nicht in allen Filialen; Gebinde aus Preis und Literpreis abgeleitet",
    "url": "https://www.meinprospekt.de/konstanz/angebote/bier"
+  },
+  {
+   "id": "becks-ecenter-20-kw53",
+   "brand": "Beck's",
+   "product": "Beck's Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "E center",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.99,
+   "regular": 19.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Preis aus dem E-center-Prospekt für Leimen, Bretten und Aalen; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "url": "https://www.kaufda.de/E-center/Sortiment/Bier"
+  },
+  {
+   "id": "becks-ecenter-24-kw53",
+   "brand": "Beck's",
+   "product": "Beck's Pils 24 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "E center",
+   "format": "Kiste",
+   "units": 24,
+   "volumeL": 0.33,
+   "price": 10.99,
+   "regular": 19.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Preis aus dem E-center-Prospekt für Leimen, Bretten und Aalen; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "url": "https://www.kaufda.de/E-center/Sortiment/Bier"
   },
   {
    "id": "becks-edeka-05-kw53",
@@ -93,6 +143,31 @@
    "pack": "Flasche",
    "note": "Preis aus dem EDEKA-Prospekt für Achern; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
    "url": "https://www.kaufda.de/Achern/Angebote/Bier"
+  },
+  {
+   "id": "becks-edeka-24-kw53",
+   "brand": "Beck's",
+   "product": "Beck's Pils 24 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "EDEKA",
+   "format": "Kiste",
+   "units": 24,
+   "volumeL": 0.33,
+   "price": 10.99,
+   "regular": 19.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Preis aus dem EDEKA-Prospekt für Leimen, Bretten, Achern und Aalen; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "url": "https://www.kaufda.de/Leimen-Baden/Angebote/Bier"
   },
   {
    "id": "becks-lidl-0568-kw53",
@@ -173,6 +248,32 @@
    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
   },
   {
+   "id": "bitburger-ecenter-20-kw53",
+   "brand": "Bitburger",
+   "product": "Bitburger Premium Pils oder 0,0 % alkoholfrei 20 × 0,5 l",
+   "types": [
+    "Pils",
+    "Alkoholfrei"
+   ],
+   "retailer": "E center",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 9.99,
+   "regular": 17.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Prospektpreis „ab 9,99 €“. Preis aus dem E-center-Prospekt für Heidelberg, Mannheim, Leimen, Achern und Aalen; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "url": "https://www.kaufda.de/E-center/Sortiment/Bier"
+  },
+  {
    "id": "bitburger-edeka-20-kw53",
    "brand": "Bitburger",
    "product": "Bitburger Premium Pils oder 0,0 % alkoholfrei 20 × 0,5 l",
@@ -242,6 +343,31 @@
    ],
    "note": "Gesehen im Penny-Prospekt für Offenburg und Baden-Baden; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
    "url": "https://www.meinprospekt.de/offenburg/angebote/bier"
+  },
+  {
+   "id": "bitburger-kaufland-20-kw53",
+   "brand": "Bitburger",
+   "product": "Bitburger Premium Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 9.99,
+   "regular": 17.79,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Gesehen im Kaufland-Prospekt für Offenburg, Baden-Baden, Bretten, Leimen und Aalen; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "url": "https://www.kaufda.de/Kaufland/Sortiment/Bier"
   },
   {
    "id": "bitburger-netto-05-kw53",
@@ -403,6 +529,30 @@
    "pack": "Flasche",
    "note": "App-Preis; Preis ohne App nicht angegeben. Gesehen im Netto-Prospekt für Mannheim; evtl. nicht in allen Filialen; Gebinde aus Preis und Literpreis abgeleitet",
    "url": "https://www.meinprospekt.de/mannheim/angebote/bier"
+  },
+  {
+   "id": "erdinger-kaufland-20-kw53",
+   "brand": "Erdinger",
+   "product": "Erdinger Weißbier 20 × 0,5 l",
+   "types": [
+    "Weizen"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 12.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Gesehen im Kaufland-Prospekt für Mannheim, Offenburg und Baden-Baden; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "url": "https://www.kaufda.de/Kaufland/Sortiment/Bier"
   },
   {
    "id": "franziskaner-netto-20-kw53",
@@ -1042,6 +1192,31 @@
    "url": "https://www.meinprospekt.de/freiburg-breisgau/angebote/bier"
   },
   {
+   "id": "spaten-hell-kaufland-20-kw53",
+   "brand": "Spaten",
+   "product": "Spaten Münchner Hell 20 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Kaufland",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.99,
+   "regular": 18.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Prospektpreis „ab 13,99 €“. Gesehen im Kaufland-Prospekt für Heidelberg und Achern; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
+   "url": "https://www.kaufda.de/Kaufland/Sortiment/Bier"
+  },
+  {
    "id": "stuttgarter-hofbraeu-radler-penny-05-kw53",
    "brand": "Stuttgarter Hofbräu",
    "product": "Stuttgarter Hofbräu Naturtrübes Radler 0,5 l",
@@ -1273,7 +1448,7 @@
   }
  ],
  "meta": {
-  "label": "25. Dezember 2026",
+  "label": "26. Dezember 2026",
   "week": "KW 52 · Prospekte 21.12.–03.01.",
   "sources": [
    {
@@ -1289,8 +1464,8 @@
     "url": "https://www.kaufda.de/Mannheim/Angebote/Bier"
    },
    {
-    "name": "Norma-Prospekt KW 53 (discounto.de)",
-    "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
+    "name": "kaufda.de Kaufland Bier",
+    "url": "https://www.kaufda.de/Kaufland/Sortiment/Bier"
    }
   ],
   "active": true

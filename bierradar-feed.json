@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25T05:41:01+01:00",
+ "generatedAt": "2026-12-26T05:37:05+01:00",
  "deals": [
   {
    "id": "corona-interspar-0355-kw51",
@@ -2784,7 +2784,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin im Programm: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Extrem- und Gratis-Aktionen ausgeschlossen. Ein konkreter Zeitraum ist dort nicht genannt (geprüft 25.12.).",
+   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin im Programm: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Extrem- und Gratis-Aktionen ausgeschlossen. Ein konkreter Zeitraum ist dort nicht genannt (geprüft 26.12.).",
    "states": [
     "W",
     "NOE",
@@ -2807,7 +2807,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf (geprüft 25.12.).",
+   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf; laut BILLA zeitweise wegen App-Störung nicht einlösbar – dann an der Kassa nach einem Kulanz-Gutschein fragen (geprüft 26.12.).",
    "states": [
     "W",
     "NOE",
@@ -2848,7 +2848,7 @@
   }
  ],
  "meta": {
-  "label": "25. Dezember 2026",
+  "label": "26. Dezember 2026",
   "week": "KW 52 · Flugblätter 17.12.–06.01.",
   "sources": [
    {
