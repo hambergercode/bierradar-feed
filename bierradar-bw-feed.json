@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-26T05:37:05+01:00",
+ "generatedAt": "2026-12-27T05:37:40+01:00",
  "deals": [
   {
    "id": "alpirsbacher-helles-rewe-6-kw53",
@@ -319,8 +319,9 @@
     "FR",
     "TUE"
    ],
-   "note": "5-l-Partyfass; Lidl-Prospekt KW 53",
-   "url": "https://www.kaufda.de/Lidl/Sortiment/Bier"
+   "note": "5-l-Partyfass; Lidl-Prospekt KW 53. marktguru nennt „nur online verfügbar“ – Angebot in deiner Filiale prüfen",
+   "url": "https://www.kaufda.de/Lidl/Sortiment/Bier",
+   "regular": 11.49
   },
   {
    "id": "bitburger-herb-penny-05-kw53",
@@ -1077,6 +1078,31 @@
    "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
   },
   {
+   "id": "rothaus-edeka-6-kw53",
+   "brand": "Rothaus",
+   "product": "Rothaus Tannenzäpfle (auch alkoholfrei) 6 × 0,33 l",
+   "types": [
+    "Pils",
+    "Alkoholfrei"
+   ],
+   "retailer": "EDEKA",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.33,
+   "price": 4.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "url": "https://www.marktguru.de/bl/rothaus/freiburg",
+   "pack": "Flasche",
+   "note": "Auch alkoholfrei und weitere Sorten. Preis gesehen für EDEKA-Märkte in Karlsruhe, Stuttgart und Freiburg; regional unterschiedlich"
+  },
+  {
    "id": "rothaus-netto-24-kw53",
    "brand": "Rothaus",
    "product": "Rothaus Tannenzäpfle 24 × 0,33 l",
@@ -1144,6 +1170,48 @@
    "pack": "Flasche",
    "note": "Prospektpreis „ab 13,99 €“. Gesehen im Penny-Prospekt für Ulm und Reutlingen; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
    "url": "https://www.meinprospekt.de/ulm/angebote/bier"
+  },
+  {
+   "id": "rothaus-scheck-in-6-kw53",
+   "brand": "Rothaus",
+   "product": "Rothaus Tannenzäpfle 6 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Scheck-in Center",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.33,
+   "price": 4.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "KA"
+   ],
+   "url": "https://www.marktguru.de/bl/rothaus/karlsruhe",
+   "pack": "Flasche",
+   "note": "Gesehen für Karlsruhe"
+  },
+  {
+   "id": "rothaus-trinkgut-6-kw53",
+   "brand": "Rothaus",
+   "product": "Rothaus Tannenzäpfle 6 × 0,33 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "trinkgut",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.33,
+   "price": 4.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "KA"
+   ],
+   "url": "https://www.marktguru.de/bl/rothaus/karlsruhe",
+   "pack": "Flasche",
+   "note": "Gesehen für Karlsruhe (Hertzstraße)"
   },
   {
    "id": "schwaben-braeu-netto-20-kw53",
@@ -1448,24 +1516,24 @@
   }
  ],
  "meta": {
-  "label": "26. Dezember 2026",
+  "label": "27. Dezember 2026",
   "week": "KW 52 · Prospekte 21.12.–03.01.",
   "sources": [
    {
-    "name": "meinprospekt.de Karlsruhe Bier",
-    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
+    "name": "meinprospekt.de Mannheim Bier",
+    "url": "https://www.meinprospekt.de/mannheim/angebote/bier"
    },
    {
-    "name": "meinprospekt.de Offenburg Bier",
-    "url": "https://www.meinprospekt.de/offenburg/angebote/bier"
+    "name": "kaufda.de Freiburg Bier",
+    "url": "https://www.kaufda.de/Freiburg-im-Breisgau/Angebote/Bier"
    },
    {
-    "name": "kaufda.de Mannheim Bier",
-    "url": "https://www.kaufda.de/Mannheim/Angebote/Bier"
+    "name": "kaufda.de Heilbronn Bier",
+    "url": "https://www.kaufda.de/Heilbronn/Angebote/Bier"
    },
    {
-    "name": "kaufda.de Kaufland Bier",
-    "url": "https://www.kaufda.de/Kaufland/Sortiment/Bier"
+    "name": "marktguru.de Rothaus Karlsruhe",
+    "url": "https://www.marktguru.de/bl/rothaus/karlsruhe"
    }
   ],
   "active": true

@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T05:37:05+01:00",
+ "generatedAt": "2026-12-27T05:37:49+01:00",
  "deals": [
   {
    "id": "corona-interspar-0355-kw51",
@@ -224,7 +224,7 @@
     "V"
    ],
    "pack": "Flasche",
-   "note": "Nur in ADEG Aktiv Märkten",
+   "note": "ADEG Aktiv Märkte und Nahversorger",
    "url": "https://www.marktguru.at/b/goesser"
   },
   {
@@ -434,6 +434,36 @@
    "url": "https://www.marktguru.at/b/goesser",
    "regular": 1.29,
    "pack": "Flasche"
+  },
+  {
+   "id": "goesser-lidl-05-kw53",
+   "brand": "Gösser",
+   "product": "Gösser Märzen 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Lidl",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.69,
+   "validFrom": "2026-12-30",
+   "validTo": "2026-12-31",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/lidl/bier",
+   "regular": 1.49,
+   "condition": "nur mit der Lidl Plus App",
+   "note": "marktguru nennt 29.–31.12.; Beginn dort meist einen Tag zu früh, daher ab Mi 30.12."
   },
   {
    "id": "goesser-mpreis-6-kw51",
@@ -1023,7 +1053,10 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/b/ottakringer"
+   "url": "https://www.billa.at/unsere-aktionen/aktionen",
+   "condition": "12+12 gratis",
+   "pack": "Dose",
+   "note": "Preis je Dose beim Kauf von 24 Stück (einzeln 1,39 €); höchstens 5 Trays zu 24 Dosen; Extrem-Aktion, nicht mit Rabattgutscheinen kombinierbar"
   },
   {
    "id": "ottakringer-billaplus-033-kw53",
@@ -1079,7 +1112,10 @@
     "T",
     "V"
    ],
-   "url": "https://www.marktguru.at/b/ottakringer"
+   "url": "https://www.billa.at/unsere-aktionen/aktionen",
+   "condition": "12+12 gratis",
+   "pack": "Dose",
+   "note": "Preis je Dose beim Kauf von 24 Stück (einzeln 1,39 €); höchstens 5 Trays zu 24 Dosen; Extrem-Aktion, nicht mit Rabattgutscheinen kombinierbar"
   },
   {
    "id": "puntigamer-billa-20-kw53",
@@ -1235,6 +1271,34 @@
    "url": "https://www.marktguru.at/rc/interspar/bier",
    "regular": 29.8,
    "pack": "Flasche"
+  },
+  {
+   "id": "puntigamer-lidl-12-kw53",
+   "brand": "Puntigamer",
+   "product": "Puntigamer Das Bierige Bier 12 × 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Lidl",
+   "format": "Tray",
+   "units": 12,
+   "volumeL": 0.33,
+   "price": 8.99,
+   "validFrom": "2026-12-30",
+   "validTo": "2026-12-31",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/lidl/bier",
+   "note": "Mit Lidl Plus App 8,29 €. marktguru nennt 29.–31.12.; Beginn dort meist einen Tag zu früh, daher ab Mi 30.12."
   },
   {
    "id": "puntigamer-lidl-20-kw53",
@@ -1786,6 +1850,28 @@
    "note": "Stiegl Hell nicht in Vorarlberg",
    "url": "https://www.marktguru.at/b/stiegl",
    "validFrom": "2026-12-22"
+  },
+  {
+   "id": "stiegl-lagerhaus-20-kw53",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu oder Hell 20 × 0,5 l",
+   "types": [
+    "Märzen",
+    "Helles"
+   ],
+   "retailer": "Lagerhaus",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 15.8,
+   "validTo": "2026-12-31",
+   "states": [
+    "NOE"
+   ],
+   "url": "https://aktionsradar.at/kategorie/bier",
+   "regular": 30.2,
+   "pack": "Flasche",
+   "note": "Gesehen für Korneuburg. Region im Lagerhaus-Flugblatt nicht angegeben – Angebot in deiner Filiale prüfen"
   },
   {
    "id": "stiegl-mpreis-20-kw51",
@@ -2446,6 +2532,36 @@
    "url": "https://www.marktguru.at/bl/zipfer/linz"
   },
   {
+   "id": "zipfer-lidl-033-kw53",
+   "brand": "Zipfer",
+   "product": "Zipfer Märzen 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Lidl",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.69,
+   "validFrom": "2026-12-30",
+   "validTo": "2026-12-31",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/rc/lidl/bier",
+   "regular": 1.25,
+   "condition": "nur mit der Lidl Plus App",
+   "note": "marktguru nennt 29.–31.12.; Beginn dort meist einen Tag zu früh, daher ab Mi 30.12."
+  },
+  {
    "id": "zipfer-lidl-20-kw53",
    "brand": "Zipfer",
    "product": "Zipfer Märzen 20 × 0,5 l",
@@ -2784,7 +2900,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin im Programm: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Extrem- und Gratis-Aktionen ausgeschlossen. Ein konkreter Zeitraum ist dort nicht genannt (geprüft 26.12.).",
+   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin im Programm: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Extrem- und Gratis-Aktionen ausgeschlossen. Ein konkreter Zeitraum ist dort nicht genannt (geprüft 27.12.).",
    "states": [
     "W",
     "NOE",
@@ -2807,7 +2923,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf; laut BILLA zeitweise wegen App-Störung nicht einlösbar – dann an der Kassa nach einem Kulanz-Gutschein fragen (geprüft 26.12.).",
+   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf; die App-Störung ist laut BILLA behoben, die jö App braucht ein Update (Version 5.6.1). Falls das Einlösen nicht klappt, an der Kassa nach einem Kulanz-Gutschein fragen (geprüft 27.12.).",
    "states": [
     "W",
     "NOE",
@@ -2848,7 +2964,7 @@
   }
  ],
  "meta": {
-  "label": "26. Dezember 2026",
+  "label": "27. Dezember 2026",
   "week": "KW 52 · Flugblätter 17.12.–06.01.",
   "sources": [
    {
@@ -2860,12 +2976,12 @@
     "url": "https://www.hofer.at/flugblatt/bier-aktionen"
    },
    {
-    "name": "marktguru.at Zipfer Linz",
-    "url": "https://www.marktguru.at/bl/zipfer/linz"
-   },
-   {
     "name": "PENNY Bier & Radler",
     "url": "https://www.penny.at/kategorie/bier-und-radler-13026"
+   },
+   {
+    "name": "BILLA Aktionen",
+    "url": "https://www.billa.at/unsere-aktionen/aktionen"
    }
   ]
  }
