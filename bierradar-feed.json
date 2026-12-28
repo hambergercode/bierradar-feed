@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T05:37:49+01:00",
+ "generatedAt": "2026-12-28T05:38:32+01:00",
  "deals": [
   {
    "id": "corona-interspar-0355-kw51",
@@ -464,30 +464,6 @@
    "regular": 1.49,
    "condition": "nur mit der Lidl Plus App",
    "note": "marktguru nennt 29.–31.12.; Beginn dort meist einen Tag zu früh, daher ab Mi 30.12."
-  },
-  {
-   "id": "goesser-mpreis-6-kw51",
-   "brand": "Gösser",
-   "product": "Gösser Märzen 6 × 0,5 l",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "MPREIS",
-   "format": "Tray",
-   "units": 6,
-   "volumeL": 0.5,
-   "price": 4.47,
-   "regular": 8.94,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-27",
-   "states": [
-    "T",
-    "V",
-    "S",
-    "K",
-    "OOE"
-   ],
-   "url": "https://www.marktguru.at/bl/goesser/innsbruck"
   },
   {
    "id": "goesser-spar-033-kw51",
@@ -1488,35 +1464,6 @@
    "url": "https://www.marktguru.at/bl/puntigamer/graz"
   },
   {
-   "id": "schwechater-mpreis-05-kw51",
-   "brand": "Schwechater",
-   "product": "Schwechater Märzen 0,5 l Dose",
-   "types": [
-    "Märzen"
-   ],
-   "retailer": "MPREIS",
-   "format": "Einzel",
-   "units": 1,
-   "volumeL": 0.5,
-   "price": 0.69,
-   "regular": 1.38,
-   "validFrom": "2026-12-16",
-   "validTo": "2026-12-27",
-   "states": [
-    "T",
-    "V",
-    "S",
-    "K",
-    "OOE"
-   ],
-   "condition": "12+12 gratis",
-   "pack": "Dose",
-   "container": "Einweg",
-   "note": "Nur mit der MPREIS App; Preis je Dose beim Kauf von 24 Stück. Zeitraum laut marktguru; Einweg",
-   "url": "https://www.marktguru.at/bl/schwechater/innsbruck",
-   "retailerUrl": "https://www.mpreis.at/aktionen/aktuell/flugblatt-aktionen"
-  },
-  {
    "id": "schwechater-mpreis-05-kw53",
    "brand": "Schwechater",
    "product": "Schwechater Bier 0,5 l Einweg",
@@ -1874,31 +1821,6 @@
    "note": "Gesehen für Korneuburg. Region im Lagerhaus-Flugblatt nicht angegeben – Angebot in deiner Filiale prüfen"
   },
   {
-   "id": "stiegl-mpreis-20-kw51",
-   "brand": "Stiegl",
-   "product": "Stiegl Goldbräu oder Hell 20 × 0,5 l",
-   "types": [
-    "Märzen",
-    "Helles"
-   ],
-   "retailer": "MPREIS",
-   "format": "Kiste",
-   "units": 20,
-   "volumeL": 0.5,
-   "price": 14.8,
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-27",
-   "states": [
-    "T",
-    "V",
-    "S",
-    "K",
-    "OOE"
-   ],
-   "pack": "Flasche",
-   "url": "https://www.marktguru.at/bl/stiegl/innsbruck"
-  },
-  {
    "id": "stiegl-penny-033-kw53",
    "brand": "Stiegl",
    "product": "Stiegl Goldbräu 0,33 l Flasche",
@@ -2013,6 +1935,29 @@
    "url": "https://www.marktguru.at/b/stiegl",
    "regular": 29.6,
    "pack": "Flasche"
+  },
+  {
+   "id": "stiegl-tundg-20-kw01",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu oder Hell 20 × 0,5 l",
+   "types": [
+    "Märzen",
+    "Helles"
+   ],
+   "retailer": "T&G",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.7,
+   "regular": 29.6,
+   "validFrom": "2027-01-07",
+   "validTo": "2027-01-13",
+   "states": [
+    "T"
+   ],
+   "pack": "Flasche",
+   "note": "Gesehen für Innsbruck/Tirol. marktguru nennt 6.–13.1.; Beginn dort meist einen Tag zu früh, daher ab Do 7.1.",
+   "url": "https://www.marktguru.at/bl/stiegl/innsbruck"
   },
   {
    "id": "wieselburger-billa-033-kw53",
@@ -2752,7 +2697,8 @@
     "S"
    ],
    "pack": "Flasche",
-   "url": "https://www.marktguru.at/bl/zipfer/linz"
+   "url": "https://www.marktguru.at/bl/zipfer/linz",
+   "note": "Ab 28.12. höchstens 4 Kisten"
   },
   {
    "id": "zwettler-adeg-20-kw51",
@@ -2900,7 +2846,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin im Programm: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Extrem- und Gratis-Aktionen ausgeschlossen. Ein konkreter Zeitraum ist dort nicht genannt (geprüft 27.12.).",
+   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin im Programm: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Extrem- und Gratis-Aktionen ausgeschlossen. Ein konkreter Zeitraum ist dort nicht genannt (geprüft 28.12.).",
    "states": [
     "W",
     "NOE",
@@ -2923,7 +2869,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf; die App-Störung ist laut BILLA behoben, die jö App braucht ein Update (Version 5.6.1). Falls das Einlösen nicht klappt, an der Kassa nach einem Kulanz-Gutschein fragen (geprüft 27.12.).",
+   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf; die App-Störung ist laut BILLA behoben, die jö App braucht ein Update (Version 5.6.1). Falls das Einlösen nicht klappt, an der Kassa nach einem Kulanz-Gutschein fragen (geprüft 28.12.).",
    "states": [
     "W",
     "NOE",
@@ -2964,8 +2910,8 @@
   }
  ],
  "meta": {
-  "label": "27. Dezember 2026",
-  "week": "KW 52 · Flugblätter 17.12.–06.01.",
+  "label": "28. Dezember 2026",
+  "week": "KW 53 · Flugblätter 17.12.–13.01.",
   "sources": [
    {
     "name": "marktguru.at",
