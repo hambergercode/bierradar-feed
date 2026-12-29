@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-28T05:38:32+01:00",
+ "generatedAt": "2026-12-29T05:39:01+01:00",
  "deals": [
   {
    "id": "alpirsbacher-helles-rewe-6-kw53",
@@ -244,6 +244,32 @@
    "note": "Laut Lidl-Prospekt Mi 30.12. bis Sa 2.1.",
    "container": "Dose",
    "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:lidl/naechste-woche/"
+  },
+  {
+   "id": "becks-norma-0568-kw01",
+   "brand": "Beck's",
+   "product": "Beck's Pils XXL 0,568 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Norma",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.568,
+   "price": 0.79,
+   "regular": 1.09,
+   "validFrom": "2027-01-06",
+   "validTo": "2027-01-09",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Dose",
+   "note": "Norma-Prospekt KW 1 (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
+   "container": "Dose",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
   },
   {
    "id": "becks-norma-6-kw53",
@@ -830,6 +856,32 @@
    "pack": "Flasche"
   },
   {
+   "id": "corona-norma-6-kw01",
+   "brand": "Corona",
+   "product": "Corona Extra oder 0,0 % alkoholfrei 6 × 0,355 l",
+   "types": [
+    "Lager",
+    "Alkoholfrei"
+   ],
+   "retailer": "Norma",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.355,
+   "price": 5.99,
+   "regular": 7.59,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Norma-Prospekt KW 1 (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
+  },
+  {
    "id": "corona-penny-12-kw53",
    "brand": "Corona",
    "product": "Corona Extra 12 × 0,355 l",
@@ -1334,6 +1386,28 @@
    "note": "Samstagskracher, nur am Sa 2.1. Gesehen für Mannheim, Stuttgart und Ulm; in Freiburg, Offenburg, Konstanz und Reutlingen nennt der Netto-Prospekt 11,99 €",
    "url": "https://www.meinprospekt.de/stuttgart/angebote/bier",
    "retailerUrl": "https://www.discounto.de/Prospekte/Anbieter:Netto-Marken-Discount/naechste-woche/"
+  },
+  {
+   "id": "krombacher-penny-6-kw53",
+   "brand": "Krombacher",
+   "product": "Krombacher Pils (auch alkoholfrei) 6 × 0,5 l",
+   "types": [
+    "Pils",
+    "Alkoholfrei"
+   ],
+   "retailer": "Penny",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.5,
+   "price": 3.99,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "RNK"
+   ],
+   "pack": "Flasche",
+   "note": "Gesehen für Mannheim; regional unterschiedlich",
+   "url": "https://www.marktguru.de/bl/krombacher/mannheim"
   },
   {
    "id": "krombacher-rewe-05-kw53",
@@ -1878,6 +1952,31 @@
    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
   },
   {
+   "id": "tyskie-norma-20-kw01",
+   "brand": "Tyskie",
+   "product": "Tyskie Gronie Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Norma",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.8,
+   "regular": 18.8,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Einzelflasche 0,69 €. Norma-Prospekt KW 1 (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
+  },
+  {
    "id": "veltins-rewe-20-kw53",
    "brand": "Veltins",
    "product": "Veltins Pilsener 20 × 0,5 l",
@@ -1998,6 +2097,32 @@
    "pack": "Flasche",
    "note": "Gesehen im Netto-Prospekt für Stuttgart und Ulm; evtl. nicht in allen Filialen; Gebinde aus Preis und Literpreis abgeleitet",
    "url": "https://www.meinprospekt.de/ulm/angebote/bier"
+  },
+  {
+   "id": "weltenburger-alkoholfrei-norma-6-kw01",
+   "brand": "Weltenburger",
+   "product": "Weltenburger Kloster Hell Alkoholfrei 6 × 0,5 l",
+   "types": [
+    "Helles",
+    "Alkoholfrei"
+   ],
+   "retailer": "Norma",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.5,
+   "price": 4.99,
+   "regular": 5.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "pack": "Flasche",
+   "note": "Norma-Prospekt KW 1 (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
+   "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
   }
  ],
  "promos": [
@@ -2081,8 +2206,8 @@
   }
  ],
  "meta": {
-  "label": "28. Dezember 2026",
-  "week": "KW 53 · Prospekte 28.12.–03.01.",
+  "label": "29. Dezember 2026",
+  "week": "KW 53 · Prospekte 28.12.–09.01.",
   "sources": [
    {
     "name": "meinprospekt.de Mannheim Bier",
@@ -2097,8 +2222,8 @@
     "url": "https://www.discounto.de/Angebot-Kategorie/Bier/"
    },
    {
-    "name": "kaufda.de Freiburg Bier",
-    "url": "https://www.kaufda.de/Freiburg-im-Breisgau/Angebote/Bier"
+    "name": "discounto.de Norma-Prospekt",
+    "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
    }
   ],
   "active": true

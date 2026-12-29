@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-28T05:38:32+01:00",
+ "generatedAt": "2026-12-29T05:39:01+01:00",
  "deals": [
   {
    "id": "corona-interspar-0355-kw51",
@@ -91,7 +91,8 @@
    "pack": "Dose",
    "container": "Dose",
    "url": "https://www.penny.at/produkte/maerzen-78543830",
-   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026",
+   "regular": 1.15
   },
   {
    "id": "fohrenburger-interspar-033-kw52",
@@ -195,7 +196,8 @@
    "pack": "Dose",
    "container": "Dose",
    "url": "https://www.penny.at/produkte/gambrinus-78559017",
-   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026",
+   "regular": 0.55
   },
   {
    "id": "goesser-adeg-20-kw52",
@@ -610,7 +612,8 @@
    "pack": "Flasche",
    "container": "Flasche",
    "url": "https://www.penny.at/produkte/heineken-78114476",
-   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026",
+   "regular": 1.67
   },
   {
    "id": "hirter-adeg-20-kw52",
@@ -857,6 +860,35 @@
    ],
    "pack": "Flasche",
    "url": "https://www.marktguru.at/bl/kaiser/innsbruck"
+  },
+  {
+   "id": "kuehles-blondes-hofer-033-kw01",
+   "brand": "Ottakringer",
+   "product": "Ottakringer Kühles Blondes Märzen 0,33 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.33,
+   "price": 0.54,
+   "regular": 1.09,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-07",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "url": "https://www.marktguru.at/b/ottakringer",
+   "retailerUrl": "https://katalog.hofer.at/flipbook_kw01_27_0"
   },
   {
    "id": "kuehles-blondes-hofer-20-kw53",
@@ -1412,7 +1444,8 @@
    "pack": "Dose",
    "container": "Dose",
    "url": "https://www.penny.at/produkte/puntigamer-78542228",
-   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026",
+   "regular": 1.55
   },
   {
    "id": "puntigamer-spar-033-kw52",
@@ -1740,6 +1773,35 @@
    "url": "https://www.hofer.at/flugblatt/bier-aktionen"
   },
   {
+   "id": "stiegl-hofer-20-kw01",
+   "brand": "Stiegl",
+   "product": "Stiegl Goldbräu 20 × 0,5 l",
+   "types": [
+    "Märzen"
+   ],
+   "retailer": "Hofer",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.8,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-07",
+   "states": [
+    "W",
+    "NOE",
+    "B",
+    "OOE",
+    "S",
+    "ST",
+    "K",
+    "T",
+    "V"
+   ],
+   "pack": "Flasche",
+   "url": "https://www.marktguru.at/rc/hofer/bier",
+   "retailerUrl": "https://katalog.hofer.at/flipbook_kw01_27_0"
+  },
+  {
    "id": "stiegl-hofer-20-kw53",
    "brand": "Stiegl",
    "product": "Stiegl Goldbräu 20 × 0,5 l",
@@ -1848,7 +1910,8 @@
    "pack": "Flasche",
    "container": "Flasche",
    "url": "https://www.penny.at/produkte/goldbraeu-78623778",
-   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026"
+   "retailerUrl": "https://www.penny.at/kategorie/bier-und-radler-13026",
+   "regular": 1.29
   },
   {
    "id": "stiegl-penny-20-kw52",
@@ -2846,7 +2909,7 @@
    "title": "25 %-Rabattgutscheine",
    "short": "an der Kassa einlösbar, Kiste oder Tray zählt als ein Stück",
    "detail": "25 %-Rabatt-Gutscheine aus dem Flugblatt bzw. der jö äpp an der Kassa einlösen: max. 4 Gutscheine pro Einkauf und Aktionszeitraum, je 1 pro Produkt/Gebinde, einmalig; auch auf IMMER CLEVER PREISE. Bei Bier zählt ein Gebinde (Kiste, Tray, Träger) als ein Produkt. Nicht kombinierbar mit anderen Rabatten sowie Gratis- und Extrem-Aktionen (1+1 usw.).",
-   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin im Programm: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Extrem- und Gratis-Aktionen ausgeschlossen. Ein konkreter Zeitraum ist dort nicht genannt (geprüft 28.12.).",
+   "note": "Rabatt-Gutscheine laut BILLA-Aktionsseite weiterhin im Programm: max. 4 pro Einkauf und Aktionszeitraum, auch auf IMMER CLEVER PREISE; Extrem- und Gratis-Aktionen ausgeschlossen. Ein konkreter Zeitraum ist dort nicht genannt (geprüft 29.12.).",
    "states": [
     "W",
     "NOE",
@@ -2869,7 +2932,7 @@
    "title": "jö Rabattsammler bis −20 %",
    "short": "auf den ganzen Einkauf bis 250 €, 1× im Monat",
    "detail": "Einmal pro Monat bis zu 20 % auf einen ganzen Einkauf bis 250 €, gegen Ös im jö Bonus Club. Nicht mit anderen Rabatten kombinierbar; ausgenommen sind u. a. Extrem- und Gratis-Aktionen (z. B. 1+1) und Pfand.",
-   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf; die App-Störung ist laut BILLA behoben, die jö App braucht ein Update (Version 5.6.1). Falls das Einlösen nicht klappt, an der Kassa nach einem Kulanz-Gutschein fragen (geprüft 28.12.).",
+   "note": "Laut BILLA weiterhin 1× im Monat einlösbar, gültig bis auf Widerruf; die App-Störung ist laut BILLA behoben, die jö App braucht ein Update (Version 5.6.1). Falls das Einlösen nicht klappt, an der Kassa nach einem Kulanz-Gutschein fragen (geprüft 29.12.).",
    "states": [
     "W",
     "NOE",
@@ -2910,7 +2973,7 @@
   }
  ],
  "meta": {
-  "label": "28. Dezember 2026",
+  "label": "29. Dezember 2026",
   "week": "KW 53 · Flugblätter 17.12.–13.01.",
   "sources": [
    {
