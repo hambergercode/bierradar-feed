@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2026-12-29T05:39:01+01:00",
+ "generatedAt": "2026-12-30T05:39:12+01:00",
  "deals": [
   {
    "id": "alpirsbacher-helles-rewe-6-kw53",
@@ -1363,6 +1363,30 @@
    "url": "https://www.meinprospekt.de/baden-baden/angebote/bier"
   },
   {
+   "id": "kiliansbraeu-edeka-05-kw53",
+   "brand": "Kiliansbräu",
+   "product": "Kiliansbräu Hell 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "EDEKA",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "validFrom": "2026-12-28",
+   "validTo": "2027-01-02",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "note": "Einwegpfand 0,25 €. Preis gesehen für EDEKA in Heilbronn; regional unterschiedlich",
+   "url": "https://www.marktguru.de/bl/becks/heilbronn",
+   "container": "Einweg"
+  },
+  {
    "id": "krombacher-netto-20-kw53",
    "brand": "Krombacher",
    "product": "Krombacher Pils 20 × 0,5 l",
@@ -1965,7 +1989,7 @@
    "price": 13.8,
    "regular": 18.8,
    "validFrom": "2027-01-04",
-   "validTo": "2027-01-09",
+   "validTo": "2027-01-10",
    "states": [
     "STU",
     "KA",
@@ -2206,8 +2230,8 @@
   }
  ],
  "meta": {
-  "label": "29. Dezember 2026",
-  "week": "KW 53 · Prospekte 28.12.–09.01.",
+  "label": "30. Dezember 2026",
+  "week": "KW 53 · Prospekte 28.12.–10.01.",
   "sources": [
    {
     "name": "meinprospekt.de Mannheim Bier",
