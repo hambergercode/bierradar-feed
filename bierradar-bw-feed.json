@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "region": "BW",
- "generatedAt": "2027-01-01T05:39:23+01:00",
+ "generatedAt": "2027-01-02T05:42:10+01:00",
  "deals": [
   {
    "id": "alpirsbacher-helles-rewe-6-kw53",
@@ -298,6 +298,27 @@
    "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
   },
   {
+   "id": "becks-penny-6-kw01",
+   "brand": "Beck's",
+   "product": "Beck's Pils 6 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Penny",
+   "format": "Tray",
+   "units": 6,
+   "volumeL": 0.5,
+   "price": 3.95,
+   "regular": 5.9,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "FR"
+   ],
+   "note": "Gesehen im Penny-Prospekt für Offenburg; regional unterschiedlich",
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier"
+  },
+  {
    "id": "becks-rewe-20-kw53",
    "brand": "Beck's",
    "product": "Beck's Pils 20 × 0,5 l",
@@ -527,6 +548,31 @@
    "regular": 11.49
   },
   {
+   "id": "bitburger-herb-netto-20-kw01",
+   "brand": "Bitburger",
+   "product": "Bitburger Herb Alkoholfrei 0,0 % 20 × 0,5 l",
+   "types": [
+    "Alkoholfrei"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.99,
+   "regular": 17.79,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "note": "Gesehen im Netto-Prospekt für u. a. Mannheim, Karlsruhe, Stuttgart, Offenburg und Ulm; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/mannheim/angebote/bier",
+   "pack": "Flasche"
+  },
+  {
    "id": "bitburger-herb-penny-05-kw53",
    "brand": "Bitburger",
    "product": "Bitburger Premium Pils oder 0,0 % Herb 0,5 l",
@@ -645,6 +691,30 @@
    "pack": "Flasche",
    "note": "Nur am Sa 2.1. (marktguru nennt 1.–2.1.; 1.1. ist Feiertag). Gesehen für Mannheim, Karlsruhe, Baden-Baden, Ludwigsburg und Heilbronn; evtl. nicht in allen Filialen",
    "url": "https://www.marktguru.de/bl/bitburger/mannheim"
+  },
+  {
+   "id": "bitburger-netto-20-kw01",
+   "brand": "Bitburger",
+   "product": "Bitburger Premium Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.99,
+   "regular": 17.79,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "RNK",
+    "KA",
+    "STU"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Mannheim, Heidelberg, Weinheim, Karlsruhe, Baden-Baden, Pforzheim, Ludwigsburg und Heilbronn; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/mannheim/angebote/bier",
+   "pack": "Flasche"
   },
   {
    "id": "bitburger-netto-20-kw53",
@@ -976,6 +1046,30 @@
    "regular": 20.99
   },
   {
+   "id": "erdinger-netto-20-kw01",
+   "brand": "Erdinger",
+   "product": "Erdinger Weißbier Hell 20 × 0,5 l",
+   "types": [
+    "Weizen"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "regular": 20.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "RNK",
+    "KA",
+    "STU"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Heidelberg, Karlsruhe, Baden-Baden und Heilbronn; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier",
+   "pack": "Flasche"
+  },
+  {
    "id": "franziskaner-edeka-20-kw53",
    "brand": "Franziskaner",
    "product": "Franziskaner Weissbier Naturtrüb (auch alkoholfrei) 20 × 0,5 l",
@@ -1189,6 +1283,28 @@
    "url": "https://www.meinprospekt.de/offenburg/angebote/bier"
   },
   {
+   "id": "heineken-netto-20-kw01",
+   "brand": "Heineken",
+   "product": "Heineken Premium Beer 20 × 0,4 l",
+   "types": [
+    "Lager"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.4,
+   "price": 14.99,
+   "regular": 20.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "FR"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Offenburg und Konstanz; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "pack": "Flasche"
+  },
+  {
    "id": "heineken-rewe-20-kw53",
    "brand": "Heineken",
    "product": "Heineken Premium Beer 20 × 0,4 l",
@@ -1389,6 +1505,29 @@
    "container": "Einweg"
   },
   {
+   "id": "krombacher-netto-20-kw01",
+   "brand": "Krombacher",
+   "product": "Krombacher Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.99,
+   "regular": 17.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "RNK",
+    "KA"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Heidelberg, Karlsruhe und Baden-Baden; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier",
+   "pack": "Flasche"
+  },
+  {
    "id": "krombacher-netto-20-kw53",
    "brand": "Krombacher",
    "product": "Krombacher Pils 20 × 0,5 l",
@@ -1457,6 +1596,28 @@
    ],
    "note": "Preis aus dem REWE-Prospekt „Dein Markt“ (gesehen für u. a. Karlsruhe, Stuttgart, Freiburg, Ulm und Mannheim); regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
    "url": "https://www.meinprospekt.de/karlsruhe/angebote/bier"
+  },
+  {
+   "id": "licher-netto-20-kw01",
+   "brand": "Licher",
+   "product": "Licher Premium Pilsener 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 11.99,
+   "regular": 16.49,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "RNK"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Mannheim und Weinheim; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/mannheim/angebote/bier",
+   "pack": "Flasche"
   },
   {
    "id": "moenchshof-kaufland-20-kw53",
@@ -1528,6 +1689,31 @@
    "pack": "Flasche",
    "note": "Region nicht angegeben; regional unterschiedlich – Angebot in deiner Filiale prüfen",
    "url": "https://www.discounto.de/Angebot/OBERBRAeU-Hell-Ka-20-x-0-5-l-Fl-10209363/"
+  },
+  {
+   "id": "oberdorfer-netto-20-kw01",
+   "brand": "Oberdorfer",
+   "product": "Oberdorfer Helles 20 × 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "regular": 18.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "STU",
+    "KA",
+    "FR",
+    "TUE"
+   ],
+   "note": "Gesehen im Netto-Prospekt für u. a. Mannheim, Karlsruhe, Stuttgart, Offenburg und Ulm; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/mannheim/angebote/bier",
+   "pack": "Flasche"
   },
   {
    "id": "oettinger-kaufland-20-kw53",
@@ -1752,6 +1938,29 @@
    "note": "Auch alkoholfrei und weitere Sorten. Preis gesehen für EDEKA-Märkte in Karlsruhe, Stuttgart und Freiburg; regional unterschiedlich"
   },
   {
+   "id": "rothaus-netto-20-kw01",
+   "brand": "Rothaus",
+   "product": "Rothaus Pils 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 14.99,
+   "regular": 18.49,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "STU",
+    "TUE"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Ravensburg und Aalen; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/ravensburg/angebote/bier",
+   "pack": "Flasche"
+  },
+  {
    "id": "rothaus-netto-24-kw53",
    "brand": "Rothaus",
    "product": "Rothaus Tannenzäpfle 24 × 0,33 l",
@@ -1864,6 +2073,28 @@
    "note": "Gesehen für Karlsruhe (Hertzstraße)"
   },
   {
+   "id": "schoefferhofer-netto-20-kw01",
+   "brand": "Schöfferhofer",
+   "product": "Schöfferhofer Hefeweizen naturtrüb 20 × 0,5 l",
+   "types": [
+    "Weizen"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 13.99,
+   "regular": 17.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "RNK"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Weinheim; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/weinheim/angebote/bier",
+   "pack": "Flasche"
+  },
+  {
    "id": "schwaben-braeu-netto-20-kw53",
    "brand": "Schwaben Bräu",
    "product": "Schwaben Bräu Das Echte 20 × 0,5 l",
@@ -1935,6 +2166,75 @@
    "url": "https://www.discounto.de/Angebot/SPATEN-Muenchner-Hell-Ka-20-x-0-5-l-Fl-10197332/"
   },
   {
+   "id": "spaten-hell-penny-05-kw01",
+   "brand": "Spaten",
+   "product": "Spaten Münchner Hell 0,5 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.5,
+   "price": 0.79,
+   "regular": 1.09,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "FR"
+   ],
+   "note": "Gesehen im Penny-Prospekt für Offenburg; regional unterschiedlich; Einwegpfand 0,25 €",
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier"
+  },
+  {
+   "id": "stuttgarter-hofbraeu-netto-20-kw01",
+   "brand": "Stuttgarter Hofbräu",
+   "product": "Stuttgarter Hofbräu Pilsner 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.99,
+   "regular": 15.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "STU",
+    "KA",
+    "TUE"
+   ],
+   "note": "In Südbaden und Reutlingen 12,99 €. Gesehen im Netto-Prospekt für Aalen, Baden-Baden und Ravensburg; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/baden-baden/angebote/bier",
+   "pack": "Flasche"
+  },
+  {
+   "id": "stuttgarter-hofbraeu-netto-sued-20-kw01",
+   "brand": "Stuttgarter Hofbräu",
+   "product": "Stuttgarter Hofbräu Pilsner oder Alkoholfrei 20 × 0,5 l",
+   "types": [
+    "Pils",
+    "Alkoholfrei"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 12.99,
+   "regular": 15.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "FR",
+    "TUE"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Offenburg, Konstanz, Villingen-Schwenningen und Reutlingen; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier",
+   "pack": "Flasche"
+  },
+  {
    "id": "stuttgarter-hofbraeu-radler-penny-05-kw53",
    "brand": "Stuttgarter Hofbräu",
    "product": "Stuttgarter Hofbräu Naturtrübes Radler 0,5 l",
@@ -1953,6 +2253,27 @@
    ],
    "note": "Gesehen im Penny-Prospekt für Ulm und Reutlingen; regional unterschiedlich; Gebinde aus Preis und Literpreis abgeleitet",
    "url": "https://www.meinprospekt.de/ulm/angebote/bier"
+  },
+  {
+   "id": "tuborg-penny-0568-kw01",
+   "brand": "Tuborg",
+   "product": "Tuborg XXL Pilsener 0,568 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Penny",
+   "format": "Einzel",
+   "units": 1,
+   "volumeL": 0.568,
+   "price": 0.89,
+   "regular": 1.05,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "FR"
+   ],
+   "note": "Gesehen im Penny-Prospekt für Offenburg; regional unterschiedlich; Einwegpfand 0,25 €",
+   "url": "https://www.meinprospekt.de/offenburg/angebote/bier"
   },
   {
    "id": "turmblaeser-netto-20-kw53",
@@ -2027,6 +2348,28 @@
    "pack": "Flasche",
    "note": "Einzelflasche 0,69 €. Norma-Prospekt KW 1 (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
    "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
+  },
+  {
+   "id": "veltins-netto-20-kw01",
+   "brand": "Veltins",
+   "product": "Veltins Pilsener 20 × 0,5 l",
+   "types": [
+    "Pils"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.5,
+   "price": 10.99,
+   "regular": 17.99,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "RNK"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Weinheim; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/weinheim/angebote/bier",
+   "pack": "Flasche"
   },
   {
    "id": "veltins-rewe-20-kw53",
@@ -2175,6 +2518,30 @@
    "pack": "Flasche",
    "note": "Norma-Prospekt KW 1 (gelesen in einer Nicht-BW-Ausgabe; BW-Ausgabe nicht geprüft)",
    "url": "https://www.discounto.de/Prospekte/Anbieter:norma/naechste-woche/"
+  },
+  {
+   "id": "wulle-netto-20-kw01",
+   "brand": "Wulle",
+   "product": "Wulle Vollbier Hell 20 × 0,33 l",
+   "types": [
+    "Helles"
+   ],
+   "retailer": "Netto Marken-Discount",
+   "format": "Kiste",
+   "units": 20,
+   "volumeL": 0.33,
+   "price": 12.99,
+   "regular": 17.29,
+   "validFrom": "2027-01-04",
+   "validTo": "2027-01-09",
+   "states": [
+    "STU",
+    "FR",
+    "TUE"
+   ],
+   "note": "Gesehen im Netto-Prospekt für Aalen, Offenburg, Konstanz, Villingen-Schwenningen, Reutlingen, Ulm und Ravensburg; evtl. nicht in allen Filialen",
+   "url": "https://www.meinprospekt.de/ulm/angebote/bier",
+   "pack": "Flasche"
   }
  ],
  "promos": [
@@ -2258,7 +2625,7 @@
   }
  ],
  "meta": {
-  "label": "1. Januar 2027",
+  "label": "2. Januar 2027",
   "week": "KW 53 · Prospekte 28.12.–10.01.",
   "sources": [
    {
